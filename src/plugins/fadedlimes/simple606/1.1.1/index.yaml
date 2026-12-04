@@ -1,0 +1,52 @@
+name: Simple 606
+author: Autumn
+description: Synthesized TR-606 style drum machine with pads, step sequencer, mixer and effects.
+license: mit
+type: instrument
+tags:
+  - Drum Machine
+  - Drums
+  - Sequencer
+  - TR-606
+  - Emulation
+url: https://github.com/FadedLimes/Simple606
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/fadedlimes/simple606/simple606.jpg
+date: '2026-10-19T08:06:33Z'
+changes: |-
+  - Bigger GUI and font size for high resolution monitors.
+  - Multi-step drag-paint in the sequencer, with Ctrl/Cmd single-row lock.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - elf
+    type: archive
+    size: 8739324
+    sha256: df207a3679ac503d7ca539e682cfd40c8d6a07b4c1de81430d71de8da5bce631
+    url: https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Linux.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - app
+    type: archive
+    size: 13511940
+    sha256: 7fcbb4f8e3df125714c28e84ec6bace5ac05167c65f5307f45267425e963b67e
+    url: https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-macOS.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - exe
+    type: archive
+    size: 6070677
+    sha256: e67f9ef75dfa0926f6b093ac0c7c8ccfe09fde744cc05762bc51a52e46628caf
+    url: https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Windows.zip
