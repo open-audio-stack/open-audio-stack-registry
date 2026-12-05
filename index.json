@@ -19887,14 +19887,14 @@
               "size": 481838512,
               "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
               "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
-              "downloads": 12946
+              "downloads": 12947
             }
           ],
           "verified": true,
-          "downloads": 12946
+          "downloads": 12947
         }
       },
-      "downloads": 12946
+      "downloads": 12947
     },
     "sfzinstruments/bear-sax": {
       "slug": "sfzinstruments/bear-sax",
@@ -51843,7 +51843,8 @@
               "type": "installer",
               "size": 30195512,
               "sha256": "1cb56e45c420cefec89fba4d170e6661604ed5ec59dfb05ea459b241ef4608b8",
-              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.deb"
+              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.deb",
+              "downloads": 50
             },
             {
               "systems": [
@@ -51862,7 +51863,8 @@
               "type": "installer",
               "size": 7926432,
               "sha256": "5d776ea4fc0bfb868e6632f127b54a754130b16135869e391bb57d3a578f4d7e",
-              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.exe"
+              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.exe",
+              "downloads": 36
             },
             {
               "systems": [
@@ -51883,12 +51885,15 @@
               "type": "installer",
               "size": 45504935,
               "sha256": "5ff5059785a038200f2012dbaf19cf3e7ee00f7a6e7a95834e4de03ceb93a950",
-              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.pkg"
+              "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.pkg",
+              "downloads": 57
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 143
         }
-      }
+      },
+      "downloads": 143
     },
     "figbug/papu": {
       "slug": "figbug/papu",
@@ -60025,8 +60030,7 @@
               "type": "archive",
               "size": 34107648,
               "sha256": "78ddcb8e9ba0cc51ddfd00c03a79a57d7ef559e2392f6f7239310ca03f156f90",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap",
-              "downloads": 32
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap"
             },
             {
               "systems": [
@@ -60043,8 +60047,7 @@
               "type": "archive",
               "size": 26930753,
               "sha256": "2995d44ee2ebc27034af19d607485d85cee92b53bcb7e0ffacf6276f8a917084",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz",
-              "downloads": 67
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz"
             },
             {
               "systems": [
@@ -60062,8 +60065,7 @@
               "type": "archive",
               "size": 51582369,
               "sha256": "527c612c5407f9bd762ee7b662db68383acc775f873c40361e723ff4c716be26",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip",
-              "downloads": 24
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip"
             },
             {
               "systems": [
@@ -60081,8 +60083,7 @@
               "type": "archive",
               "size": 51582369,
               "sha256": "933e4467cf43658de55811e1c8a9a65fbbe730db15135f0ca7407827802b2093",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip",
-              "downloads": 27
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip"
             },
             {
               "systems": [
@@ -60099,8 +60100,7 @@
               "type": "archive",
               "size": 30971904,
               "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap",
-              "downloads": 8
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap"
             },
             {
               "systems": [
@@ -60117,12 +60117,10 @@
               "type": "archive",
               "size": 30971904,
               "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3",
-              "downloads": 21
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3"
             }
           ],
-          "verified": true,
-          "downloads": 179
+          "verified": true
         },
         "3.0.0": {
           "name": "NEAMPMOD The Tweed",
@@ -60249,8 +60247,7 @@
           ],
           "verified": true
         }
-      },
-      "downloads": 179
+      }
     },
     "danielrudrich/abcomparisonplugin": {
       "slug": "danielrudrich/abcomparisonplugin",
@@ -70202,6 +70199,161 @@
           "verified": true
         }
       }
+    },
+    "aidadsp/aida-x": {
+      "slug": "aidadsp/aida-x",
+      "version": "1.1.0",
+      "versions": {
+        "1.1.0": {
+          "name": "AIDA-X",
+          "author": "Aida DSP",
+          "description": "AIDA-X, an Amp Model Player leveraging AI",
+          "license": "gpl-3.0",
+          "type": "effect",
+          "tags": [
+            "Guitar",
+            "Amp",
+            "Emulation",
+            "AIDA-X"
+          ],
+          "url": "https://github.com/AidaDSP/aida-x",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/aidadsp/aida-x/aida-x.jpg",
+          "date": "2024-02-01T11:22:37Z",
+          "changes": "- Fix loading small IR files\r\n- Make DC blocker optional, on by default\r\n- Support for models with 24 and 80 `hidden_size` \r\n- Turn anti-aliasing LPF off when at 0%\r\n- Update DPF for general plugin format fixes",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "archive",
+              "size": 1739364,
+              "sha256": "bf9dc137d50bf569ec5243c6ccd81eee983699e1470044a980eeb3717bc55d28",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-linux-arm64.tar.xz",
+              "downloads": 848
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "arm32"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "archive",
+              "size": 1643172,
+              "sha256": "2772a71b9a51bb5df95513f2f49758b094ced30a39177aa756004dbe293987ba",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-linux-armhf.tar.xz",
+              "downloads": 54
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "archive",
+              "size": 1966228,
+              "sha256": "292b94f635e8adec95f23280fc94f1b6dd954b8a9440f3e51b7e9faa8bdbe543",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-linux-x86_64.tar.xz",
+              "downloads": 2493
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "installer",
+              "size": 15297716,
+              "sha256": "cea68478ed1923e79e7285d75a90fe8074dafc1a8884ee0ba7c9d1c92814a226",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-macos-universal-10.15.dmg",
+              "downloads": 2517
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "installer",
+              "size": 7559426,
+              "sha256": "91517838e5f741084741a0947a625f9367145b2eb1f14b0e7d693300ef7a73b5",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-win64-installer.exe",
+              "downloads": 5007
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "vst",
+                "clap",
+                "lv2"
+              ],
+              "type": "archive",
+              "size": 7620387,
+              "sha256": "648612e80a598b17778374e42c54fdddd4199a844f7b290ad38f6b3256551425",
+              "url": "https://github.com/AidaDSP/AIDA-X/releases/download/1.1.0/AIDA-X-1.1.0-win64.zip",
+              "downloads": 968
+            }
+          ],
+          "verified": true,
+          "downloads": 11887
+        }
+      },
+      "downloads": 11887
     },
     "aaronaanderson/terrain": {
       "slug": "aaronaanderson/terrain",
