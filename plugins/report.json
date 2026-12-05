@@ -3981,6 +3981,16 @@
       ]
     }
   },
+  "linuxmao-org/vl1-emulator": {
+    "1.1.0": {
+      "recs": [
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        }
+      ]
+    }
+  },
   "lbartoletti/beatit": {
     "0.0.1": {
       "recs": [
