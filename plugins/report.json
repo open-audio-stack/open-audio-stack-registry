@@ -1755,6 +1755,20 @@
       ]
     }
   },
+  "sessionloops/pitchnet": {
+    "1.0.2": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "not a supported format"
+        },
+        {
+          "field": "type",
+          "rec": "should match url field"
+        }
+      ]
+    }
+  },
   "sdatkinson/neural-amp-modeler": {
     "0.7.13": {
       "recs": [
