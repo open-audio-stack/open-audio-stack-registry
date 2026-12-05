@@ -1,0 +1,71 @@
+name: VL1 Emulator
+author: PolyValens
+description: Emulator of the Casio VL-Tone VL-1 mini synthesizer and its rhythms, based on source code by PolyValens.
+license: cc0-1.0
+type: instrument
+tags:
+  - Instrument
+  - Synth
+  - Emulation
+  - Casio VL-1
+url: https://github.com/linuxmao-org/VL1-emulator
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/linuxmao-org/vl1-emulator/vl1-emulator.jpg
+date: '2020-01-15T14:03:45Z'
+changes: 1.1.0.0 release of VL1 Emulator, improved by Jean Pierre Cimalando and contributors.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+      - lv2
+    type: installer
+    size: 360724
+    sha256: 961b068c7d3276033a7232d4d74036c249ad425f745eef48af6251df11b56ec1
+    url: https://github.com/linuxmao-org/VL1-emulator/releases/download/v1.1.0.0/VL1-1.1.0.0-linux64.deb
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+      - lv2
+    type: archive
+    size: 705021
+    sha256: 8945ce06f6129527223ff3670e4e91943a86ffa5ec042a4d0e6bdf772bbc294b
+    url: https://github.com/linuxmao-org/VL1-emulator/releases/download/v1.1.0.0/VL1-1.1.0.0-linux64.zip
+  - systems:
+      - type: mac
+    architectures:
+      - x64
+      - x32
+    contains:
+      - vst
+      - lv2
+    type: archive
+    size: 6194269
+    sha256: d217aae32c62467dbb7f3ceb76e49bb448d74d8f69611492f8208efbb10633dc
+    url: https://github.com/linuxmao-org/VL1-emulator/releases/download/v1.1.0.0/VL1-1.1.0.0-macos.zip
+  - systems:
+      - type: win
+    architectures:
+      - x32
+    contains:
+      - dll
+      - lv2
+    type: archive
+    size: 2196119
+    sha256: f95ed17a9c8edbe973f3858a8edd61078b92261b1fdd2c05dff946501434f4b1
+    url: https://github.com/linuxmao-org/VL1-emulator/releases/download/v1.1.0.0/VL1-1.1.0.0-win32.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - dll
+      - lv2
+    type: archive
+    size: 2461157
+    sha256: 2fabce7cfd120ed262633b02777b61f32821cef41462050e54c6cd4d55b7123b
+    url: https://github.com/linuxmao-org/VL1-emulator/releases/download/v1.1.0.0/VL1-1.1.0.0-win64.zip
