@@ -1,4 +1,94 @@
 {
+  "andreademurtas/galdr": {
+    "slug": "andreademurtas/galdr",
+    "version": "1.1.0",
+    "versions": {
+      "1.1.0": {
+        "name": "Galdr",
+        "author": "Andrea De Murtas",
+        "description": "Synthesizer plugin made with black metal and other dark music in mind.",
+        "license": "gpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "Synthesizer",
+          "Black Metal",
+          "Dark Ambient"
+        ],
+        "url": "https://github.com/andreademurtas/galdr",
+        "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/andreademurtas/galdr/galdr.flac",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/andreademurtas/galdr/galdr.jpg",
+        "date": "2026-08-09T23:10:53Z",
+        "changes": "v1.1.0 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 8107214,
+            "sha256": "d885a75bdd3905774ab657dd8b549e56c6a2ad8401869d078dd3c230fce1863e",
+            "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-Linux.tar.gz",
+            "downloads": 500
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "app"
+            ],
+            "type": "archive",
+            "size": 17117463,
+            "sha256": "2f39c8a8279801b1ab7dbf4bfe29b34be3f08dcf52a1c5f9b50611e229166a2a",
+            "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-macOS.tar.gz",
+            "downloads": 1301
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 9896534,
+            "sha256": "7969bacb2db75ce19df79a96c9d3d6d8b9e0dd2bf579a320a4651b76fb1b5bb9",
+            "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-Windows.zip",
+            "downloads": 2601
+          }
+        ],
+        "verified": true,
+        "downloads": 4402
+      }
+    },
+    "downloads": 4402
+  },
   "andreademurtas/gala": {
     "slug": "andreademurtas/gala",
     "version": "1.1.0",
