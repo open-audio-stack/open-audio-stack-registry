@@ -1,0 +1,180 @@
+{
+  "slug": "tehguitarist/noamp-low-rider-di",
+  "version": "1.0.4",
+  "versions": {
+    "1.0.4": {
+      "name": "NoAmp Low Rider DI",
+      "author": "tehguitarist",
+      "description": "Circuit-modelled bass DI and preamp based on three revisions of the SansAmp Bass Driver DI.",
+      "license": "agpl-3.0",
+      "type": "effect",
+      "tags": [
+        "Bass Guitar",
+        "Preamp",
+        "Di Box",
+        "Circuit Modeling",
+        "SansAmp Bass Driver DI",
+        "Emulation"
+      ],
+      "url": "https://github.com/tehguitarist/noamp-low-rider-di",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/tehguitarist/noamp-low-rider-di/noamp-low-rider-di.jpg",
+      "date": "2026-11-24T03:36:10Z",
+      "changes": "- Added LV2 plugin format for Linux.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2"
+          ],
+          "type": "installer",
+          "size": 38399048,
+          "sha256": "1abc17631101ef07a9e43b3e74c0a554baea8f66121e81ac35b0d6d7b0ea8a25",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4-Installer.deb",
+          "downloads": 18
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2"
+          ],
+          "type": "archive",
+          "size": 39601798,
+          "sha256": "de17c8a2309a6a94a31882ff4e2495c2aa603a3c37fa89470381a4c0c6ae4a83",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4.zip",
+          "downloads": 65
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "installer",
+          "size": 38723552,
+          "sha256": "e6c9d5aeb19cf1c11fd35a63aa33633aa2cb04e959db008e767229fb7ae690c4",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4-Installer.pkg",
+          "downloads": 20
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "archive",
+          "size": 38708333,
+          "sha256": "239063d7718fd09002f0b8937ef85f1b10ee501fe14dba67f1b53a48a8352dc3",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4.zip",
+          "downloads": 23
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "installer",
+          "size": 38067617,
+          "sha256": "07fdcc201fd7c00afa66a0184640102cd265e6b6ab14524c69419760a8cfc120",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4-Installer.pkg",
+          "downloads": 39
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "archive",
+          "size": 38054022,
+          "sha256": "8b916aec07780da14b690d30faab5fd5477868beaba7db5b261dcb2d00fbce8b",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip",
+          "downloads": 27
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "installer",
+          "size": 19707401,
+          "sha256": "8c0ed0c4690052f0dbb1cb87c82a88091573ceb2a5dd4888f5aee4630da4efcb",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4-Installer.exe",
+          "downloads": 65
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 20742448,
+          "sha256": "51ba378452f360e4e5f2b6dd6e794ba47146c7f8b7f6964bd9fa720854bf1546",
+          "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
+          "downloads": 57
+        }
+      ],
+      "verified": true,
+      "downloads": 314
+    }
+  },
+  "downloads": 314
+}
