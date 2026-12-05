@@ -1,0 +1,86 @@
+{
+  "name": "Gala",
+  "author": "Andrea De Murtas",
+  "description": "Vocal processor for screamed and shrieked vocals: gate, de-esser, formants, drive, doubler and ambience in one chain.",
+  "license": "gpl-3.0",
+  "type": "effect",
+  "tags": [
+    "Vocal",
+    "Distortion",
+    "Formant",
+    "Gate",
+    "De-Esser",
+    "Doubler",
+    "Metal"
+  ],
+  "url": "https://github.com/andreademurtas/gala",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/andreademurtas/gala/gala.jpg",
+  "date": "2026-08-09T23:43:04Z",
+  "changes": "- Version 1.1.0 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 7615448,
+      "sha256": "e40c46b25d565f3dbd5024e5b913c0f2bef9c8268d066c708621350267c597c4",
+      "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-Linux.tar.gz",
+      "downloads": 239
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "clap",
+        "app"
+      ],
+      "type": "archive",
+      "size": 16010483,
+      "sha256": "0a89aebcf57f1db3001cc0542017b4f30aaaa393c8478d8da617d14a48a50bdb",
+      "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-macOS.tar.gz",
+      "downloads": 209
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 9404038,
+      "sha256": "f158ef1c1ad7cdc7a03d49e56bb09a63920ae9733ce6382681fb37ebb08dd150",
+      "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-Windows.zip",
+      "downloads": 443
+    }
+  ],
+  "verified": true,
+  "downloads": 891
+}

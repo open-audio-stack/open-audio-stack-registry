@@ -11397,7 +11397,7 @@
             "size": 223339140,
             "sha256": "a6e55064487f624147d515b9ae5fc79a568b69746675b2083abde628ca7bb151",
             "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb",
-            "downloads": 53015
+            "downloads": 53021
           },
           {
             "systems": [
@@ -11483,7 +11483,7 @@
           }
         ],
         "verified": true,
-        "downloads": 909231
+        "downloads": 909237
       },
       "1.3.1": {
         "name": "Surge XT",
@@ -11610,7 +11610,7 @@
         "downloads": 84795
       }
     },
-    "downloads": 994026
+    "downloads": 994032
   },
   "surge-synthesizer/ob-xf": {
     "slug": "surge-synthesizer/ob-xf",
@@ -47544,7 +47544,8 @@
             "type": "installer",
             "size": 80863650,
             "sha256": "0fefeab85d531e4f7d71a4e8fa2080abc358ce3f7e2ce7e61c6a1c8b5c76d968",
-            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.deb"
+            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.deb",
+            "downloads": 61
           },
           {
             "systems": [
@@ -47564,7 +47565,8 @@
             "type": "installer",
             "size": 55382432,
             "sha256": "178d9e9f961746e429c32584de7f135bb59e6338a83066b3ae541e3ab0313889",
-            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.exe"
+            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.exe",
+            "downloads": 91
           },
           {
             "systems": [
@@ -47586,10 +47588,12 @@
             "type": "installer",
             "size": 96232496,
             "sha256": "490cd4d3a47ed6a40ed08174a64826de0d4486c30996d3e830595b653aeab6ac",
-            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.pkg"
+            "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.pkg",
+            "downloads": 70
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 222
       },
       "1.0.32": {
         "name": "Wavetable",
@@ -47676,7 +47680,7 @@
         "downloads": 193
       }
     },
-    "downloads": 193
+    "downloads": 415
   },
   "figbug/voc": {
     "slug": "figbug/voc",
@@ -50722,8 +50726,7 @@
             "type": "archive",
             "size": 61461879,
             "sha256": "9de4513102de9e805b526564878e722842c8a8cf02b72fe445578a280e2952e7",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-aarch64-v1.3.zip",
-            "downloads": 177
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-aarch64-v1.3.zip"
           },
           {
             "systems": [
@@ -50743,8 +50746,7 @@
             "type": "archive",
             "size": 56544998,
             "sha256": "3c353834ae66f35e1c3bf67999abe6cca07507f73f6af558084c97fa2f2eb2af",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-armhf-v1.3.zip",
-            "downloads": 60
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-armhf-v1.3.zip"
           },
           {
             "systems": [
@@ -50764,8 +50766,7 @@
             "type": "archive",
             "size": 65727043,
             "sha256": "acb77f1eb5b87ae1326a005ec243654e9f292c7f40727069af745fbfa67b8320",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-i386-v1.3.zip",
-            "downloads": 69
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-i386-v1.3.zip"
           },
           {
             "systems": [
@@ -50785,8 +50786,7 @@
             "type": "archive",
             "size": 75458065,
             "sha256": "367e43ae7c36db3feb740f059b704980c8fc5376f93114a7c03c353c8db67f34",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-x86_64-v1.3.zip",
-            "downloads": 870
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-linux-x86_64-v1.3.zip"
           },
           {
             "systems": [
@@ -50807,8 +50807,7 @@
             "type": "archive",
             "size": 76496789,
             "sha256": "27827c0725d1544372d899e9255c9230696108facd048c83f1043c1a51ed765a",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-macOS-intel-v1.3.zip",
-            "downloads": 113
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-macOS-intel-v1.3.zip"
           },
           {
             "systems": [
@@ -50830,8 +50829,7 @@
             "type": "archive",
             "size": 148892899,
             "sha256": "5b1424202d5b583772809712a090f7971b30d09ca36b6b5124a3f948fc920535",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-macOS-universal-v1.3.zip",
-            "downloads": 261
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-macOS-universal-v1.3.zip"
           },
           {
             "systems": [
@@ -50851,8 +50849,7 @@
             "type": "archive",
             "size": 76812735,
             "sha256": "4fc4717eab09c490e99ae5ff10ebcf89754babee1d66d8b191da994aa2aa00c1",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-win32-v1.3.zip",
-            "downloads": 404
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-win32-v1.3.zip"
           },
           {
             "systems": [
@@ -50872,15 +50869,12 @@
             "type": "archive",
             "size": 79282677,
             "sha256": "1d7cfe9d06d50b091b7dc649f295beb50b4ffff5f493ddaa07c160e35741b7f0",
-            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-win64-v1.3.zip",
-            "downloads": 2347
+            "url": "https://github.com/DISTRHO/Ildaeil/releases/download/v1.3/Ildaeil-win64-v1.3.zip"
           }
         ],
-        "verified": true,
-        "downloads": 4301
+        "verified": true
       }
-    },
-    "downloads": 4301
+    }
   },
   "distrho/dpf-plugins": {
     "slug": "distrho/dpf-plugins",
@@ -55986,7 +55980,8 @@
             "type": "archive",
             "size": 21365563,
             "sha256": "7841b324a2737eb19556d74844c807f0ec0088c7d1a41c5f3fe0331a631496d2",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-macos.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-macos.zip",
+            "downloads": 34
           },
           {
             "systems": [
@@ -56003,7 +55998,8 @@
             "type": "archive",
             "size": 948501,
             "sha256": "ad51d5a9ceefe71f22898de917809c0776fa10d169a225633d93824878cedc24",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduo-new.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduo-new.zip",
+            "downloads": 19
           },
           {
             "systems": [
@@ -56020,7 +56016,8 @@
             "type": "archive",
             "size": 936874,
             "sha256": "22fee53633230d427febabc9771db10becf41451c4d36eef095ab71b93de8216",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduox-new.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduox-new.zip",
+            "downloads": 17
           },
           {
             "systems": [
@@ -56037,7 +56034,8 @@
             "type": "archive",
             "size": 936502,
             "sha256": "1cfd195cf747513a5a8462fba6d927f21a2dd534451884e4c951d51f4abb9093",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-moddwarf-new.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-moddwarf-new.zip",
+            "downloads": 21
           },
           {
             "systems": [
@@ -56056,7 +56054,8 @@
             "type": "archive",
             "size": 8026940,
             "sha256": "601a25d3488f7c9eecd914627c0911757daa91597adf8e3e1395ea42b6c39105",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-ubuntu.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-ubuntu.zip",
+            "downloads": 38
           },
           {
             "systems": [
@@ -56075,10 +56074,12 @@
             "type": "archive",
             "size": 7395470,
             "sha256": "fbde5ba6730c9ed9127fdd10de0fb498f98e6da3a158e33db8a407f9e614c81a",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-windows.zip"
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-windows.zip",
+            "downloads": 57
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 186
       },
       "0.1.3": {
         "name": "dm-DS1",
@@ -56216,7 +56217,7 @@
         "downloads": 282
       }
     },
-    "downloads": 282
+    "downloads": 468
   },
   "davemollen/dm-bigmuff": {
     "slug": "davemollen/dm-bigmuff",
@@ -59243,8 +59244,7 @@
             "type": "installer",
             "size": 4844170,
             "sha256": "022cbcac36a1abdc54e555c0ba25f18a233cc18a542e61f9daf715e37aedbdd4",
-            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.exe",
-            "downloads": 15
+            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.exe"
           },
           {
             "systems": [
@@ -59264,15 +59264,12 @@
             "type": "installer",
             "size": 11060324,
             "sha256": "740377526c69ed5ee16eef3cc5ba1e2a72e4977b1a8d99f440c5a420531f9317",
-            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.pkg",
-            "downloads": 42
+            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.pkg"
           }
         ],
-        "verified": true,
-        "downloads": 57
+        "verified": true
       }
-    },
-    "downloads": 57
+    }
   },
   "calgoheen/cflanger": {
     "slug": "calgoheen/cflanger",
@@ -64982,6 +64979,99 @@
       }
     },
     "downloads": 86
+  },
+  "andreademurtas/gala": {
+    "slug": "andreademurtas/gala",
+    "version": "1.1.0",
+    "versions": {
+      "1.1.0": {
+        "name": "Gala",
+        "author": "Andrea De Murtas",
+        "description": "Vocal processor for screamed and shrieked vocals: gate, de-esser, formants, drive, doubler and ambience in one chain.",
+        "license": "gpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Vocal",
+          "Distortion",
+          "Formant",
+          "Gate",
+          "De-Esser",
+          "Doubler",
+          "Metal"
+        ],
+        "url": "https://github.com/andreademurtas/gala",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/andreademurtas/gala/gala.jpg",
+        "date": "2026-08-09T23:43:04Z",
+        "changes": "- Version 1.1.0 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 7615448,
+            "sha256": "e40c46b25d565f3dbd5024e5b913c0f2bef9c8268d066c708621350267c597c4",
+            "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-Linux.tar.gz",
+            "downloads": 239
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "app"
+            ],
+            "type": "archive",
+            "size": 16010483,
+            "sha256": "0a89aebcf57f1db3001cc0542017b4f30aaaa393c8478d8da617d14a48a50bdb",
+            "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-macOS.tar.gz",
+            "downloads": 209
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 9404038,
+            "sha256": "f158ef1c1ad7cdc7a03d49e56bb09a63920ae9733ce6382681fb37ebb08dd150",
+            "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-Windows.zip",
+            "downloads": 443
+          }
+        ],
+        "verified": true,
+        "downloads": 891
+      }
+    },
+    "downloads": 891
   },
   "anclark/minaton-xt": {
     "slug": "anclark/minaton-xt",
