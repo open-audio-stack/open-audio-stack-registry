@@ -1,0 +1,83 @@
+{
+  "sirsipe/anville-sampler": {
+    "slug": "sirsipe/anville-sampler",
+    "version": "1.1.0",
+    "versions": {
+      "1.1.0": {
+        "name": "SMS Anville Sampler",
+        "author": "SudoMetalStudio",
+        "description": "Stereo chopping sampler: record or import audio, chop it into pads and play them over MIDI.",
+        "license": "agpl-3.0",
+        "type": "sampler",
+        "tags": [
+          "Sampler",
+          "Instrument",
+          "Chopping"
+        ],
+        "url": "https://github.com/sirsipe/SMS-Plugins",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/sirsipe/anville-sampler/anville-sampler.jpg",
+        "date": "2026-11-03T20:45:28Z",
+        "changes": "- Samples stored as 32-bit float, up to 96kHz\n- High quality sinc resampling replaces linear resampling\n- Dynamic RAM allocation replaces the fixed 8 minute limit",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 6237378,
+            "sha256": "e739905a3af6fbced3ff86c43b1f87702bae5bad1be09befb19b578b91522877",
+            "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-lv2.zip",
+            "downloads": 90
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 6204463,
+            "sha256": "fc2426e5f4cabc033dc077502eb0f3ebab348d17567296db4483b851877155ce",
+            "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-vst3.zip",
+            "downloads": 163
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 6023324,
+            "sha256": "ae3fa4dbd1beae31347e9bf428c96156ae8fea844d0bf7b185e48ed2318c1278",
+            "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Windows-x64-vst3.zip",
+            "downloads": 491
+          }
+        ],
+        "verified": true,
+        "downloads": 744
+      }
+    },
+    "downloads": 744
+  }
+}

@@ -268,7 +268,8 @@
           ],
           "size": 5058513,
           "type": "archive",
-          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-linux-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-linux-v1.1.8.zip",
+          "downloads": 456
         },
         {
           "architectures": [
@@ -287,7 +288,8 @@
           ],
           "size": 12375325,
           "type": "archive",
-          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-macos-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-macos-v1.1.8.zip",
+          "downloads": 750
         },
         {
           "systems": [
@@ -305,11 +307,13 @@
           "type": "archive",
           "size": 5504311,
           "sha256": "a40896657890c5ca94db5c188d7fbb038a363c65d2a16a79fc69fb309ccd827f",
-          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-win-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/gate12/releases/download/v1.1.8/gate12-win-v1.1.8.zip",
+          "downloads": 1988
         }
       ],
-      "verified": true
+      "verified": true,
+      "downloads": 3194
     }
   },
-  "downloads": 6535
+  "downloads": 9729
 }
