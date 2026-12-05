@@ -1239,6 +1239,16 @@
       ]
     }
   },
+  "swesterfeld/spectmorph": {
+    "1.0.0-beta3": {
+      "recs": [
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        }
+      ]
+    }
+  },
   "swesterfeld/liquidsfz": {
     "0.4.2": {
       "recs": [
