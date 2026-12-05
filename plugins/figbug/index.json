@@ -384,7 +384,7 @@
             "size": 42695898,
             "sha256": "729a4c62de95fdb40bbf00823a03fce83e41dae4e62a4c781f2c2279f14e59e0",
             "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.deb",
-            "downloads": 10
+            "downloads": 11
           },
           {
             "systems": [
@@ -430,7 +430,7 @@
           }
         ],
         "verified": true,
-        "downloads": 44
+        "downloads": 45
       },
       "1.1.10": {
         "name": "SN76489",
@@ -516,7 +516,7 @@
         "downloads": 385
       }
     },
-    "downloads": 429
+    "downloads": 430
   },
   "figbug/sid": {
     "slug": "figbug/sid",
@@ -556,7 +556,8 @@
             "type": "installer",
             "size": 42790386,
             "sha256": "68684f39a5806de4ee1deb3aa3aba8f5f63985691afd6bc592d543140774e25e",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.deb"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.deb",
+            "downloads": 12
           },
           {
             "systems": [
@@ -575,7 +576,8 @@
             "type": "installer",
             "size": 7363688,
             "sha256": "cc1bf87daed0276cca5c2481690ea7b08f61f187e7cfd946291b385c584cee79",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.exe"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.exe",
+            "downloads": 16
           },
           {
             "systems": [
@@ -596,10 +598,12 @@
             "type": "installer",
             "size": 47523984,
             "sha256": "4c9ce63e97b588d21fc33853ea0524cdf60846862335d43dfed5f413413fa596",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.pkg"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.pkg",
+            "downloads": 12
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 40
       },
       "1.1.10": {
         "name": "SID",
@@ -685,7 +689,7 @@
         "downloads": 146
       }
     },
-    "downloads": 146
+    "downloads": 186
   },
   "figbug/rp2a03": {
     "slug": "figbug/rp2a03",
