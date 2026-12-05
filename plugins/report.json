@@ -245,6 +245,24 @@
       ]
     }
   },
+  "zaneh/metronome": {
+    "0.1.6": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires manual installation steps, consider .deb and .rpm instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        }
+      ]
+    }
+  },
   "zamaudio/zam-plugins": {
     "4.5.0": {
       "recs": [

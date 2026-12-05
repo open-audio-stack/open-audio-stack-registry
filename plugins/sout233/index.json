@@ -35,7 +35,8 @@
             "type": "installer",
             "size": 43433472,
             "sha256": "dc4802dd81c8599530177d1bd0eaad6e40e444d2a0957a10e5bd03f0f13a5ba3",
-            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_installer_v0.2.0.exe"
+            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_installer_v0.2.0.exe",
+            "downloads": 683
           },
           {
             "systems": [
@@ -52,7 +53,8 @@
             "type": "archive",
             "size": 21578752,
             "sha256": "ac0df22e819c1c48eb5f157bba4a0ab480878ebe38938c382e28511913c2ef95",
-            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.clap"
+            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.clap",
+            "downloads": 103
           },
           {
             "systems": [
@@ -69,12 +71,15 @@
             "type": "archive",
             "size": 21578752,
             "sha256": "ac0df22e819c1c48eb5f157bba4a0ab480878ebe38938c382e28511913c2ef95",
-            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.vst3"
+            "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.vst3",
+            "downloads": 308
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 1094
       }
-    }
+    },
+    "downloads": 1094
   },
   "sout233/folder": {
     "slug": "sout233/folder",
@@ -111,7 +116,8 @@
             "type": "archive",
             "size": 5326848,
             "sha256": "653629b9c7d1179ebf651de268ccdab5c5e0d85211f62a3b5bfd77775cb4b9f3",
-            "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0.vst3"
+            "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0.vst3",
+            "downloads": 65
           },
           {
             "systems": [
@@ -128,11 +134,14 @@
             "type": "installer",
             "size": 3747717,
             "sha256": "992fdd82b8139a61e1e08cdd52f38acdab85fed7a08d386289a05c70555449e2",
-            "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0_Installer.exe"
+            "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0_Installer.exe",
+            "downloads": 121
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 186
       }
-    }
+    },
+    "downloads": 186
   }
 }
