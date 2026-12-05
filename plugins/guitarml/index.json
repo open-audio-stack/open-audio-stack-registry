@@ -1,4 +1,92 @@
 {
+  "guitarml/ts-m1n3": {
+    "slug": "guitarml/ts-m1n3",
+    "version": "1.2.0",
+    "versions": {
+      "1.2.0": {
+        "name": "TS-M1N3",
+        "author": "GuitarML",
+        "description": "TS-9 Tube Screamer overdrive pedal clone, modelled with neural networks.",
+        "license": "gpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Guitar",
+          "Overdrive",
+          "Neural Network",
+          "TS-9",
+          "Emulation"
+        ],
+        "url": "https://github.com/GuitarML/TS-M1N3",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/guitarml/ts-m1n3/ts-m1n3.jpg",
+        "date": "2022-08-30T10:56:00Z",
+        "changes": "- Updated neural model.\n- Added stereo processing.\n- Fixed parameter saving in DAW sessions.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "aax"
+            ],
+            "type": "installer",
+            "size": 15573321,
+            "sha256": "2f5862d37a2bde7fa45bb8ad87e7064a720e59e47f21f12794616058000cf77d",
+            "url": "https://github.com/GuitarML/TS-M1N3/releases/download/v1.2.0/Install-TS-M1N3-v1.2-Mac.dmg",
+            "downloads": 2768
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 2876860,
+            "sha256": "3dc375263b27dd3dc61a5a997818abaad5d238da158d2e3314a18e1725ec1fbe",
+            "url": "https://github.com/GuitarML/TS-M1N3/releases/download/v1.2.0/TS-M1N3-Linux-x64-1.2.deb",
+            "downloads": 2420
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "aax"
+            ],
+            "type": "installer",
+            "size": 4983626,
+            "sha256": "71b9c02884721c98a849f76231b6cb137cbbeb2c6c807f33987072e2050652ad",
+            "url": "https://github.com/GuitarML/TS-M1N3/releases/download/v1.2.0/TS-M1N3-Win-1.2.0.exe",
+            "downloads": 6694
+          }
+        ],
+        "verified": true,
+        "downloads": 11882
+      }
+    },
+    "downloads": 11882
+  },
   "guitarml/smartguitarpedal": {
     "slug": "guitarml/smartguitarpedal",
     "version": "1.5.0",
