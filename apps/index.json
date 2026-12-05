@@ -596,6 +596,103 @@
     },
     "downloads": 17
   },
+  "nikp123/xava": {
+    "slug": "nikp123/xava",
+    "version": "0.8.0",
+    "versions": {
+      "0.8.0": {
+        "name": "Xava",
+        "author": "nikp123",
+        "description": "Audio visualizer that draws real-time spectrum bars from ALSA, PulseAudio, PortAudio, sndio, FIFO (MPD) or shared-memory input. A fork of C.A.V.A. with OpenGL rendering and a modular input/output/filter system.",
+        "license": "mit",
+        "type": "tool",
+        "tags": [
+          "Visualizer",
+          "ALSA",
+          "X11",
+          "PulseAudio"
+        ],
+        "url": "https://github.com/nikp123/xava",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/nikp123/xava/xava.jpg",
+        "date": "2026-11-25T01:35:09Z",
+        "changes": "- Fix the OpenGL bars vertex shader\n- Linux AppImage build (Windows and macOS builds are no longer provided)\n",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "open": "xava-x86_64.AppImage",
+            "size": 25074168,
+            "sha256": "a018c2e0e926e5f4c5929062c3f16898ef266b49e09a2dffd103131e66ee6bbc",
+            "url": "https://github.com/nikp123/xava/releases/download/0.8.0.0/xava-x86_64.AppImage",
+            "downloads": 8
+          }
+        ],
+        "verified": true,
+        "downloads": 8
+      },
+      "0.7.0": {
+        "name": "Xava",
+        "author": "nikp123",
+        "description": "X11 Audio Visualizer for ALSA",
+        "license": "mit",
+        "type": "tool",
+        "tags": [
+          "Visualizer",
+          "ALSA",
+          "X11",
+          "Windows"
+        ],
+        "url": "https://github.com/nikp123/xava",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/nikp123/xava/xava.jpg",
+        "date": "2021-09-09T10:46:56Z",
+        "changes": "This version of XAVA pretty much changed everything:\r\n* Input and Output methods are now loaded as a \"library file module\"\r\n* There are filter modules as well that control how audio is processed\r\n* OpenGL is now by default\r...",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x32"
+            ],
+            "type": "installer",
+            "open": "xava.exe",
+            "size": 5278082,
+            "sha256": "ea6d7f751ce45d07b28063bb2a0fb256096459eadb33672cf0eab9cc0191dfc6",
+            "url": "https://github.com/nikp123/xava/releases/download/0.7.0.0/xava-win-installer-i686.exe",
+            "downloads": 118
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "open": "xava.exe",
+            "size": 5451227,
+            "sha256": "c788f44bdfb8e8ae722f395e0c4187913c655308d4140299fe4df05fbcd310e3",
+            "url": "https://github.com/nikp123/xava/releases/download/0.7.0.0/xava-win-installer-x86_64.exe",
+            "downloads": 191
+          }
+        ],
+        "verified": true,
+        "downloads": 309
+      }
+    },
+    "downloads": 317
+  },
   "monocasual/giada": {
     "slug": "monocasual/giada",
     "version": "1.6.0",

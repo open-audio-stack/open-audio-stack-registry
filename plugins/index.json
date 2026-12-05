@@ -48537,7 +48537,8 @@
             "type": "installer",
             "size": 42695898,
             "sha256": "729a4c62de95fdb40bbf00823a03fce83e41dae4e62a4c781f2c2279f14e59e0",
-            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.deb"
+            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.deb",
+            "downloads": 10
           },
           {
             "systems": [
@@ -48556,7 +48557,8 @@
             "type": "installer",
             "size": 7346312,
             "sha256": "4967c84a9d54eca62792f56db6a6b3a3a18dd0055d60adcbbd33f2ceace3cd86",
-            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.exe"
+            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.exe",
+            "downloads": 23
           },
           {
             "systems": [
@@ -48577,10 +48579,12 @@
             "type": "installer",
             "size": 47345366,
             "sha256": "9be2ec9160845a60992722b5fa5814f2fbb3251680597384321524cddcc1054a",
-            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.pkg"
+            "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.5/SN76489.pkg",
+            "downloads": 11
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 44
       },
       "1.1.10": {
         "name": "SN76489",
@@ -48666,7 +48670,7 @@
         "downloads": 385
       }
     },
-    "downloads": 385
+    "downloads": 429
   },
   "figbug/sid": {
     "slug": "figbug/sid",
@@ -48785,7 +48789,8 @@
             "type": "installer",
             "size": 30246336,
             "sha256": "33dff1da36c66c505027e9227023e202e6816e8b66b7439c92a83cb55bf62540",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.deb"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.deb",
+            "downloads": 52
           },
           {
             "systems": [
@@ -48804,7 +48809,8 @@
             "type": "installer",
             "size": 7935600,
             "sha256": "4e1414b29141ad2bbb1c88de980358bc938e1680df8feaaa522e500195d9febc",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.exe"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.exe",
+            "downloads": 37
           },
           {
             "systems": [
@@ -48825,12 +48831,15 @@
             "type": "installer",
             "size": 45588116,
             "sha256": "94cc0ca10f89c59db913c0b7a1864a82622c061bc4a940a5e4b6bfb18f92640b",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.pkg"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.pkg",
+            "downloads": 57
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 146
       }
-    }
+    },
+    "downloads": 146
   },
   "figbug/rp2a03": {
     "slug": "figbug/rp2a03",
@@ -51971,8 +51980,7 @@
             "type": "archive",
             "size": 8224002,
             "sha256": "f1934a613a9a2c9e6736cfaf16485d82dc5c7e27e12cd5645902246bbde68775",
-            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-arch.pkg.tar.zst",
-            "downloads": 182
+            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-arch.pkg.tar.zst"
           },
           {
             "systems": [
@@ -51991,8 +51999,7 @@
             "type": "installer",
             "size": 3471228,
             "sha256": "473a254fb0dff8f2cbab7de15e4cff1d86d51ecf772ded4106281ac6c8a8038c",
-            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-ubuntu.deb",
-            "downloads": 86
+            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-ubuntu.deb"
           },
           {
             "systems": [
@@ -52011,8 +52018,7 @@
             "type": "archive",
             "size": 8168965,
             "sha256": "a9fed3bcbc8356283ded649ac363bd9c763ff449ba368a86838d56d97bec5287",
-            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-vanilla.tar.gz",
-            "downloads": 131
+            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-linux-vanilla.tar.gz"
           },
           {
             "systems": [
@@ -52032,8 +52038,7 @@
             "type": "installer",
             "size": 13389887,
             "sha256": "69d883ca5f568576a9308ce4ede7ff4471ce111ddd5c47cb261d2eec80030ad4",
-            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-macos.pkg",
-            "downloads": 207
+            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-macos.pkg"
           },
           {
             "systems": [
@@ -52051,15 +52056,12 @@
             "type": "installer",
             "size": 5200078,
             "sha256": "a2f3dc70fa82182fbe814bffdca8831a6113047403884a756dac98a71419afdc",
-            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-windows.exe",
-            "downloads": 465
+            "url": "https://github.com/Dimethoxy/Disflux/releases/download/v1.2.0/disflux-v1.2.0-windows.exe"
           }
         ],
-        "verified": true,
-        "downloads": 1071
+        "verified": true
       }
-    },
-    "downloads": 1071
+    }
   },
   "digidigital/openlightshow": {
     "slug": "digidigital/openlightshow",
@@ -52097,15 +52099,12 @@
             "type": "installer",
             "size": 106096608,
             "sha256": "b5ce521b15da89d185ded66f580147dea68cab026a35c7f05dc95fab89b17ea3",
-            "url": "https://github.com/digidigital/openlightshow/releases/download/v1.0.3/OpenLightShow-1.0.3-x86_64.exe",
-            "downloads": 97
+            "url": "https://github.com/digidigital/openlightshow/releases/download/v1.0.3/OpenLightShow-1.0.3-x86_64.exe"
           }
         ],
-        "verified": true,
-        "downloads": 97
+        "verified": true
       }
-    },
-    "downloads": 97
+    }
   },
   "davvos11/live-midi-splitter": {
     "slug": "davvos11/live-midi-splitter",
@@ -52143,15 +52142,12 @@
             "type": "archive",
             "size": 6726539,
             "sha256": "02468946b90e018446728d10a1e7a22a0bb89e961fbce5fb08345de45788a389",
-            "url": "https://github.com/Davvos11/live-midi-splitter/releases/download/0.9.0/live-midi-splitter-0.9.0-ubuntu-22.04.tar.gz",
-            "downloads": 8
+            "url": "https://github.com/Davvos11/live-midi-splitter/releases/download/0.9.0/live-midi-splitter-0.9.0-ubuntu-22.04.tar.gz"
           }
         ],
-        "verified": true,
-        "downloads": 8
+        "verified": true
       }
-    },
-    "downloads": 8
+    }
   },
   "davit-g/hamburger": {
     "slug": "davit-g/hamburger",
@@ -52189,8 +52185,7 @@
             "type": "archive",
             "size": 6304616,
             "sha256": "a5a5b2ed70c8e84dabf11d5ff77ead5572b558880ff624b4a494353a002c376c",
-            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.Linux.x86_64.zip",
-            "downloads": 30
+            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.Linux.x86_64.zip"
           },
           {
             "systems": [
@@ -52209,8 +52204,7 @@
             "type": "archive",
             "size": 14882917,
             "sha256": "e21c94e48e2befbe03da4959f8a725f844bb561b503efe5c4a8566bd0730d204",
-            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.MacOS.arm64.Apple.Silicon.zip",
-            "downloads": 9
+            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.MacOS.arm64.Apple.Silicon.zip"
           },
           {
             "systems": [
@@ -52229,8 +52223,7 @@
             "type": "archive",
             "size": 15864917,
             "sha256": "b7fa6983e324a8e4bb37b4380f494d53debce50830ba137f8ab1afe4791425c8",
-            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.MacOS.x86_64.Intel.zip",
-            "downloads": 6
+            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.MacOS.x86_64.Intel.zip"
           },
           {
             "systems": [
@@ -52249,15 +52242,12 @@
             "type": "archive",
             "size": 13694510,
             "sha256": "8196057e7274887c6b0158f0600b38575baa5c50c98a8d036de1cddac608ffbb",
-            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.Windows.64bit.x86_64.zip",
-            "downloads": 21
+            "url": "https://github.com/Davit-G/Hamburger/releases/download/v0.7.2/Hamburger.v0.7.2.Windows.64bit.x86_64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 66
+        "verified": true
       }
-    },
-    "downloads": 66
+    }
   },
   "davemollen/dm-whammy": {
     "slug": "davemollen/dm-whammy",
@@ -52297,8 +52287,7 @@
             "type": "archive",
             "size": 21399045,
             "sha256": "1314ea6b23789e50e2092ba18febb770112cd24eab8be11bbb37b6ae3f64a609",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-macos.zip",
-            "downloads": 25
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-macos.zip"
           },
           {
             "systems": [
@@ -52315,8 +52304,7 @@
             "type": "archive",
             "size": 923064,
             "sha256": "6135458fcfc488145f0c6b0b463276d989ae9db0ed16c7c6642f34473301ba68",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduo-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduo-new.zip"
           },
           {
             "systems": [
@@ -52333,8 +52321,7 @@
             "type": "archive",
             "size": 912494,
             "sha256": "8c9fe08714fd550c722e4bc4b994921c41150cf092a85662dfc958259a5cde39",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-modduox-new.zip"
           },
           {
             "systems": [
@@ -52351,8 +52338,7 @@
             "type": "archive",
             "size": 912245,
             "sha256": "6692cfd8a5e1283a836298bd75a98e51b9a0056223898256a87e71be4b46e4b4",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -52371,8 +52357,7 @@
             "type": "archive",
             "size": 8022730,
             "sha256": "2db6e555939e9d37dc57ad68728e7d984a1f517d8ebcc760eeeb419d887014a9",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-ubuntu.zip",
-            "downloads": 25
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-ubuntu.zip"
           },
           {
             "systems": [
@@ -52391,12 +52376,10 @@
             "type": "archive",
             "size": 7405769,
             "sha256": "9e075341c87d1967db806f7013e0bf3d132cd180abe439860fcd1e3b2f394b39",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-windows.zip",
-            "downloads": 33
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.1/dm-Whammy-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 100
+        "verified": true
       },
       "0.1.0": {
         "name": "dm-Whammy",
@@ -52432,8 +52415,7 @@
             "type": "archive",
             "size": 21254173,
             "sha256": "6ad44ef627cedfda52e091e9222913ed7f0c8ebeb15667d0906ad689cc1906de",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-macos.zip",
-            "downloads": 67
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-macos.zip"
           },
           {
             "systems": [
@@ -52450,8 +52432,7 @@
             "type": "archive",
             "size": 925586,
             "sha256": "3ff0c977a6790414332c3299c40dc82d3fc3134caae86782cbf0b6414702fd41",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-modduo-new.zip",
-            "downloads": 20
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-modduo-new.zip"
           },
           {
             "systems": [
@@ -52468,8 +52449,7 @@
             "type": "archive",
             "size": 915278,
             "sha256": "befead660ae5ef1854f90b68bd1545b56da77c96fc3018fb08ceb99bb0ac72bc",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-modduox-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-modduox-new.zip"
           },
           {
             "systems": [
@@ -52486,8 +52466,7 @@
             "type": "archive",
             "size": 914919,
             "sha256": "8017d01be40d8f3b8961dd8d895ca6c194511f327e26c857e18f2c1626e860c1",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -52506,8 +52485,7 @@
             "type": "archive",
             "size": 8019676,
             "sha256": "2e6034eb0679d2eed979a03dab392ffcdbdd7133580a9638cec96d8c402b7efc",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-ubuntu.zip",
-            "downloads": 73
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-ubuntu.zip"
           },
           {
             "systems": [
@@ -52526,15 +52504,12 @@
             "type": "archive",
             "size": 7201089,
             "sha256": "4292a8d0eae565a862a495bee458dc7891275ab91734fbbac3b4dd76038b3801",
-            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-windows.zip",
-            "downloads": 193
+            "url": "https://github.com/davemollen/dm-Whammy/releases/download/v0.1.0/dm-Whammy-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 369
+        "verified": true
       }
-    },
-    "downloads": 469
+    }
   },
   "davemollen/dm-vibrato": {
     "slug": "davemollen/dm-vibrato",
@@ -52575,8 +52550,7 @@
             "type": "archive",
             "size": 21494120,
             "sha256": "119c9ae94db2a6fcf98fea098305e2bdb7f645b63efca600f435ca8b2a849966",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-macos.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-macos.zip"
           },
           {
             "systems": [
@@ -52593,8 +52567,7 @@
             "type": "archive",
             "size": 952477,
             "sha256": "bd1274f57171b8730c0e8b0355e1b2078a6c6b70740097504cbd3fe8b45c6fd5",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-modduo-new.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-modduo-new.zip"
           },
           {
             "systems": [
@@ -52611,8 +52584,7 @@
             "type": "archive",
             "size": 940513,
             "sha256": "5cc951efc1b3ad361ec4ecd71d71f0c6743cff622f86fa7ac73e13a9a0ded1fc",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-modduox-new.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-modduox-new.zip"
           },
           {
             "systems": [
@@ -52629,8 +52601,7 @@
             "type": "archive",
             "size": 940142,
             "sha256": "e3f96d8a778f9f255ea67a1031f998276d77cd2c50c1917804ce33c827b8a8f8",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-moddwarf-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -52649,8 +52620,7 @@
             "type": "archive",
             "size": 8081103,
             "sha256": "a51eb3a1f131c2d4554a1bd11c440f88d8644fd939a6502396d4c5cc34b18d98",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-ubuntu.zip",
-            "downloads": 19
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-ubuntu.zip"
           },
           {
             "systems": [
@@ -52669,12 +52639,10 @@
             "type": "archive",
             "size": 7446664,
             "sha256": "1bf0039a387504a89d83980aeded15fa0997830edc3b7c8bfc6b7333d9b99c9c",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-windows.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.1.0/dm-Vibrato-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 59
+        "verified": true
       },
       "0.0.9": {
         "name": "dm-Vibrato",
@@ -52711,8 +52679,7 @@
             "type": "archive",
             "size": 21416013,
             "sha256": "8c68a05039c60a57030db65b167b61ee277d6566139afb055cdd3c1c7a421030",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-macos.zip",
-            "downloads": 40
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-macos.zip"
           },
           {
             "systems": [
@@ -52729,8 +52696,7 @@
             "type": "archive",
             "size": 954945,
             "sha256": "4585a72b30883ddcdb948e4534a500d2ba48a81668b82d9f4d6ccea5e8ca14a1",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-modduo-new.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-modduo-new.zip"
           },
           {
             "systems": [
@@ -52747,8 +52713,7 @@
             "type": "archive",
             "size": 943308,
             "sha256": "fd89fdb4e19a7d219ab26288c0c047d91afc0c4f145c9502fcc2a0ba553ca79a",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-modduox-new.zip"
           },
           {
             "systems": [
@@ -52765,8 +52730,7 @@
             "type": "archive",
             "size": 942988,
             "sha256": "76a3e59edacfae0c6ba3d2db0a5ec5f64303c8ac9b7c1e913bcde80d22eae40c",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-moddwarf-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -52785,8 +52749,7 @@
             "type": "archive",
             "size": 8091482,
             "sha256": "ca4c50070ae37312e6daa4d00da8a0ecbe544bf02abbb7004f219c1a69eaeace",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-ubuntu.zip",
-            "downloads": 47
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-ubuntu.zip"
           },
           {
             "systems": [
@@ -52805,15 +52768,12 @@
             "type": "archive",
             "size": 7282396,
             "sha256": "caf6f5dbafbce355670aa6e079abbe6df923a693f7c47e1ea5bbd68452a328bf",
-            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-windows.zip",
-            "downloads": 112
+            "url": "https://github.com/davemollen/dm-Vibrato/releases/download/v0.0.9/dm-Vibrato-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 222
+        "verified": true
       }
-    },
-    "downloads": 281
+    }
   },
   "davemollen/dm-tubescreamer": {
     "slug": "davemollen/dm-tubescreamer",
@@ -52853,8 +52813,7 @@
             "type": "archive",
             "size": 21343300,
             "sha256": "37ba057b9f1f52a378b228aeb0550acd11435b98fce9ab36e874aea9319d51fa",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-macos.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-macos.zip"
           },
           {
             "systems": [
@@ -52871,8 +52830,7 @@
             "type": "archive",
             "size": 925496,
             "sha256": "a0d9e0615e58bcd7ab1df9a60a6ef13e4852c3f05d7ea7dd3bf6b03212277909",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-modduo-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-modduo-new.zip"
           },
           {
             "systems": [
@@ -52889,8 +52847,7 @@
             "type": "archive",
             "size": 913905,
             "sha256": "53e0f15b679c8a6d5a55ec62cedaed3ab3cd20d8457c39e09ddd5e5b17934ed9",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-modduox-new.zip"
           },
           {
             "systems": [
@@ -52907,8 +52864,7 @@
             "type": "archive",
             "size": 913580,
             "sha256": "bc82f9c09f304061cb9720160e452b2b144a598e50f24f86f00411f39895d064",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -52927,8 +52883,7 @@
             "type": "archive",
             "size": 8003911,
             "sha256": "c3b1466617868810fbe0d461d79d5eadaad9442ff39e1780f3c76c1ca8c335b5",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-ubuntu.zip",
-            "downloads": 25
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-ubuntu.zip"
           },
           {
             "systems": [
@@ -52947,12 +52902,10 @@
             "type": "archive",
             "size": 7368240,
             "sha256": "c5b06135b26e30d15961ceba7f9b42cfc1c350a2b95df2b18901a3e59bab113a",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-windows.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.1.0/dm-TubeScreamer-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 81
+        "verified": true
       },
       "0.0.9": {
         "name": "dm-TubeScreamer",
@@ -52988,8 +52941,7 @@
             "type": "archive",
             "size": 21258826,
             "sha256": "05fdbcdfbf3179ff29e55273e85e9f42fc3918e36a53a1c7bde6ef876679ac48",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-macos.zip",
-            "downloads": 52
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-macos.zip"
           },
           {
             "systems": [
@@ -53006,8 +52958,7 @@
             "type": "archive",
             "size": 924870,
             "sha256": "e02a243619ac51a8b93a0f0179871a76e319f30556f28d2f48fe8906e197689b",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-modduo-new.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-modduo-new.zip"
           },
           {
             "systems": [
@@ -53024,8 +52975,7 @@
             "type": "archive",
             "size": 912971,
             "sha256": "36fbb4a998a393a66c9c2a62dc22266df743ded912e1ce7a41abcc2c1586085f",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-modduox-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-modduox-new.zip"
           },
           {
             "systems": [
@@ -53042,8 +52992,7 @@
             "type": "archive",
             "size": 912658,
             "sha256": "04a2fdb2621540b5e1ea0f571631af556e7900dd525a6693b8b1e0b21ecf19f0",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-moddwarf-new.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53062,8 +53011,7 @@
             "type": "archive",
             "size": 8018391,
             "sha256": "ce384e0a3838cccd306907437aefedb3fec39b6e87c7821b205048cc72c79f31",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-ubuntu.zip",
-            "downloads": 78
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-ubuntu.zip"
           },
           {
             "systems": [
@@ -53082,15 +53030,12 @@
             "type": "archive",
             "size": 7210139,
             "sha256": "542249095b6fc8970ac88771f100b4d3a08b65321b539a92a5c631275244bf15",
-            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-windows.zip",
-            "downloads": 135
+            "url": "https://github.com/davemollen/dm-TubeScreamer/releases/download/v0.0.9/dm-TubeScreamer-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 301
+        "verified": true
       }
-    },
-    "downloads": 382
+    }
   },
   "davemollen/dm-timewarp": {
     "slug": "davemollen/dm-timewarp",
@@ -53132,8 +53077,7 @@
             "type": "archive",
             "size": 40300686,
             "sha256": "478ec8d549f00d4e98a9997501dd6f48d5bd1aea774690fb6a4bb667f79e680a",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-macos.zip",
-            "downloads": 72
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-macos.zip"
           },
           {
             "systems": [
@@ -53150,8 +53094,7 @@
             "type": "archive",
             "size": 4138036,
             "sha256": "30cb5db14e0ae7f9f4b354b18db24fc87848c0810e5540a53808192ca770d01f",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-modduo-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-modduo-new.zip"
           },
           {
             "systems": [
@@ -53168,8 +53111,7 @@
             "type": "archive",
             "size": 4233036,
             "sha256": "101a267322664be0849fdaa096b838a5c2899e5246728edf8e9f530d072aa5ce",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-modduox-new.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-modduox-new.zip"
           },
           {
             "systems": [
@@ -53186,8 +53128,7 @@
             "type": "archive",
             "size": 4221099,
             "sha256": "67a828554ab6af928c98a2c9b20ff679965defce63397ad8ffad04fcccbf188c",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-moddwarf-new.zip",
-            "downloads": 19
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53206,8 +53147,7 @@
             "type": "archive",
             "size": 18331254,
             "sha256": "a08bd07619a05e35b9bf8b518dc5c5c927cd43c666578c755458936aea3d092e",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-ubuntu.zip",
-            "downloads": 71
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-ubuntu.zip"
           },
           {
             "systems": [
@@ -53226,12 +53166,10 @@
             "type": "archive",
             "size": 16082246,
             "sha256": "faee227b8c3bd27a8745d003eb74c2ce7e0ac748d8e888e1c8c7487ffe643ca3",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-windows.zip",
-            "downloads": 129
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.1.0/dm-TimeWarp-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 317
+        "verified": true
       },
       "0.0.9": {
         "name": "dm-TimeWarp",
@@ -53269,8 +53207,7 @@
             "type": "archive",
             "size": 35181315,
             "sha256": "da01d4a342e5d787691e4e495943f5e2bcb2edc7a0dca15871d95d1c432c0b09",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-macos.zip",
-            "downloads": 16
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-macos.zip"
           },
           {
             "systems": [
@@ -53287,8 +53224,7 @@
             "type": "archive",
             "size": 2566627,
             "sha256": "990b25ceff80c610159deca153933423d2d41dcfddc72320b790ac958f6e4086",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-modduo-new.zip"
           },
           {
             "systems": [
@@ -53305,8 +53241,7 @@
             "type": "archive",
             "size": 2645899,
             "sha256": "bb6a88d72402fc641718e61f21171b25fdae292313f63d0268b54499df9a5c79",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-modduox-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-modduox-new.zip"
           },
           {
             "systems": [
@@ -53323,8 +53258,7 @@
             "type": "archive",
             "size": 2638913,
             "sha256": "adb8c8c61360f6aaec2502601049fb3de603c3ce3dfc2214b8e0581a1700d0a9",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-moddwarf-new.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53343,8 +53277,7 @@
             "type": "archive",
             "size": 16057422,
             "sha256": "ddf46c85f770a91b1b3507b1ef64354c2404d9832d13c080bfdff644fc48ca66",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-ubuntu.zip",
-            "downloads": 28
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-ubuntu.zip"
           },
           {
             "systems": [
@@ -53363,15 +53296,12 @@
             "type": "archive",
             "size": 12339977,
             "sha256": "e64e565457c22b3efb9b77a6c923eebb5867d131c06c516ddcff671416828eda",
-            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-windows.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-TimeWarp/releases/download/v0.0.9/dm-TimeWarp-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 125
+        "verified": true
       }
-    },
-    "downloads": 442
+    }
   },
   "davemollen/dm-stutter": {
     "slug": "davemollen/dm-stutter",
@@ -53413,8 +53343,7 @@
             "type": "archive",
             "size": 20206257,
             "sha256": "32f9303686b46099f5f2877b8d933951b8096fa044983554fa355a1f933fcccd",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-macos.zip",
-            "downloads": 30
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-macos.zip"
           },
           {
             "systems": [
@@ -53431,8 +53360,7 @@
             "type": "archive",
             "size": 858745,
             "sha256": "d7c2d6024f8e205417e046da1b4403ee23d0c3e4c09874efc2eec516157b5dd2",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-modduo-new.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-modduo-new.zip"
           },
           {
             "systems": [
@@ -53449,8 +53377,7 @@
             "type": "archive",
             "size": 845903,
             "sha256": "386f8ee994433567099e45d2a861b69c8d7757cc40dca63d75feae969562c0c5",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-modduox-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-modduox-new.zip"
           },
           {
             "systems": [
@@ -53467,8 +53394,7 @@
             "type": "archive",
             "size": 845600,
             "sha256": "0aba11b70ec30d8b25e29b5b5733314fc319c50325a1ae512de41220950b4e1d",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-moddwarf-new.zip",
-            "downloads": 23
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53487,8 +53413,7 @@
             "type": "archive",
             "size": 7590342,
             "sha256": "71bf1fd80df7544f213436bfb643c99245f7af063fb508f7f40bc926f0746662",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-ubuntu.zip",
-            "downloads": 35
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-ubuntu.zip"
           },
           {
             "systems": [
@@ -53507,12 +53432,10 @@
             "type": "archive",
             "size": 6745752,
             "sha256": "658f38080d743f1b762fbec139614ca976ed094d13a85a534f31847dccc35a10",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-windows.zip",
-            "downloads": 36
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.5/dm-Stutter-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 159
+        "verified": true
       },
       "0.1.4": {
         "name": "dm-Stutter",
@@ -53550,8 +53473,7 @@
             "type": "archive",
             "size": 20106538,
             "sha256": "df233014e36fd710891a3896427900b2273a29931881ad320ab4a41f5036a0d5",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-macos.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-macos.zip"
           },
           {
             "systems": [
@@ -53568,8 +53490,7 @@
             "type": "archive",
             "size": 852793,
             "sha256": "ca3e37c6ce533f0e408f62a7a3578607483e6a497894d415d24a502b7f9e6605",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-modduo-new.zip"
           },
           {
             "systems": [
@@ -53586,8 +53507,7 @@
             "type": "archive",
             "size": 840357,
             "sha256": "2af22e6d424881492a7b4f1116385fccf811057eadbb13b67d7c0430221b4164",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-modduox-new.zip"
           },
           {
             "systems": [
@@ -53604,8 +53524,7 @@
             "type": "archive",
             "size": 840008,
             "sha256": "77d408f98228de9e17c5a2a6b629be664a1d78e34a57d76de888c67fe40eb7ab",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-moddwarf-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53624,8 +53543,7 @@
             "type": "archive",
             "size": 7580554,
             "sha256": "87d250580bae7355e00a8bd712620cb671393a44d58211549aed72513971b973",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-ubuntu.zip",
-            "downloads": 50
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-ubuntu.zip"
           },
           {
             "systems": [
@@ -53644,15 +53562,12 @@
             "type": "archive",
             "size": 6625033,
             "sha256": "86a96205a2352a0d0828927a2d58487ca85e252d225632456f31ef7387c7c57d",
-            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-windows.zip",
-            "downloads": 114
+            "url": "https://github.com/davemollen/dm-Stutter/releases/download/v0.1.4/dm-Stutter-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 240
+        "verified": true
       }
-    },
-    "downloads": 399
+    }
   },
   "davemollen/dm-spaceecho": {
     "slug": "davemollen/dm-spaceecho",
@@ -53694,8 +53609,7 @@
             "type": "archive",
             "size": 20517476,
             "sha256": "d942ebbfd531b7221e45305298eab795d97b1d2d7389bbcf010e4032059a870c",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-macos.zip",
-            "downloads": 28
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-macos.zip"
           },
           {
             "systems": [
@@ -53712,8 +53626,7 @@
             "type": "archive",
             "size": 1048003,
             "sha256": "3f104a53c91b3717d597a72fef46dcbbbea55a2fac186f494853f6d6351bbd24",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-modduo-new.zip"
           },
           {
             "systems": [
@@ -53730,8 +53643,7 @@
             "type": "archive",
             "size": 1034792,
             "sha256": "88ba3cc9680e21898c60c5477388e23bea997843414be6b5c7ee66d376ac4050",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-modduox-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-modduox-new.zip"
           },
           {
             "systems": [
@@ -53748,8 +53660,7 @@
             "type": "archive",
             "size": 1034311,
             "sha256": "11c718d6ec0122553d71a344982751a25c2ebb61ffaadda41a7c649c446715a9",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-moddwarf-new.zip",
-            "downloads": 23
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53768,8 +53679,7 @@
             "type": "archive",
             "size": 7818207,
             "sha256": "b66088e50b8acc32130663594e2cc096ba5acb7c1dea45b6d3ff35486a59e3c3",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-ubuntu.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-ubuntu.zip"
           },
           {
             "systems": [
@@ -53788,12 +53698,10 @@
             "type": "archive",
             "size": 6972782,
             "sha256": "424189b54698cd7e8a9c7a2c72cf9243f144472e49825a584ee1300bfaecf67f",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-windows.zip",
-            "downloads": 37
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.7/dm-SpaceEcho-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 167
+        "verified": true
       },
       "0.1.6": {
         "name": "dm-SpaceEcho",
@@ -53831,8 +53739,7 @@
             "type": "archive",
             "size": 20406338,
             "sha256": "4d8a61b51638bb3fcb213cf636ae6219fb625e9ff511b847b86e0f7cb081748b",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-macos.zip",
-            "downloads": 55
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-macos.zip"
           },
           {
             "systems": [
@@ -53849,8 +53756,7 @@
             "type": "archive",
             "size": 1046724,
             "sha256": "d43e79b4d2bdbd2cbbf7018c3a78fa47b11d2ab7a64b450c36bb48b8af9575bd",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-modduo-new.zip",
-            "downloads": 15
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-modduo-new.zip"
           },
           {
             "systems": [
@@ -53867,8 +53773,7 @@
             "type": "archive",
             "size": 1033729,
             "sha256": "005215b915c3c6116a7164b950665b3159dcbb09f9a6fbb65976e25142b2e5d0",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-modduox-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-modduox-new.zip"
           },
           {
             "systems": [
@@ -53885,8 +53790,7 @@
             "type": "archive",
             "size": 1033232,
             "sha256": "55907ad18cdcc08cc508148e33b3b5002fd23af008af075f1ac3748c8a386615",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-moddwarf-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -53905,8 +53809,7 @@
             "type": "archive",
             "size": 7811104,
             "sha256": "e443939732f31f4dc3ee531292b8021e4d3e95eaad3255d84d8352659b9ad0f5",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-ubuntu.zip",
-            "downloads": 61
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-ubuntu.zip"
           },
           {
             "systems": [
@@ -53925,15 +53828,12 @@
             "type": "archive",
             "size": 6853771,
             "sha256": "e2f02a7690fbd8b7cdd0ff0953e1cb38789e3d96c14c53a8cd173ead90c8a4ae",
-            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-windows.zip",
-            "downloads": 127
+            "url": "https://github.com/davemollen/dm-SpaceEcho/releases/download/v0.1.6/dm-SpaceEcho-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 278
+        "verified": true
       }
-    },
-    "downloads": 445
+    }
   },
   "davemollen/dm-shredmaster": {
     "slug": "davemollen/dm-shredmaster",
@@ -53973,8 +53873,7 @@
             "type": "archive",
             "size": 21384387,
             "sha256": "eef4fc8366257c3211e59bbc3f90c23382bcb32d0fbb63267a76bf1379831b53",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-macos.zip",
-            "downloads": 31
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-macos.zip"
           },
           {
             "systems": [
@@ -53991,8 +53890,7 @@
             "type": "archive",
             "size": 865058,
             "sha256": "d3639cb5d16ee7e9c2283796bf9953260b85464466dacb67d0932c95ccbf82b0",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-modduo-new.zip"
           },
           {
             "systems": [
@@ -54009,8 +53907,7 @@
             "type": "archive",
             "size": 853008,
             "sha256": "40f214c7680381c40fc8222f10f8a0813562cbba28ea19ff0160d58d8879ee50",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-modduox-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-modduox-new.zip"
           },
           {
             "systems": [
@@ -54027,8 +53924,7 @@
             "type": "archive",
             "size": 852730,
             "sha256": "f9ab44719461d8da3385991fe4e35a2dd49b6be9df5c221f26a17800170d077b",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-moddwarf-new.zip",
-            "downloads": 22
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54047,8 +53943,7 @@
             "type": "archive",
             "size": 7982188,
             "sha256": "ade06537f4640afd1480f819ae1d6953f8ca166b907a68227de147c03e65fad1",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-ubuntu.zip",
-            "downloads": 31
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-ubuntu.zip"
           },
           {
             "systems": [
@@ -54067,12 +53962,10 @@
             "type": "archive",
             "size": 7355354,
             "sha256": "28b5c46d0e3fb6aa7cec4768e479c01faf5a5390652924974390e07a7d23ba82",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-windows.zip",
-            "downloads": 39
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.3/dm-Shredmaster-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 159
+        "verified": true
       },
       "0.1.2": {
         "name": "dm-Shredmaster",
@@ -54108,8 +54001,7 @@
             "type": "archive",
             "size": 21317217,
             "sha256": "fe09e1439109c5eb5ae14fa8c72d276b7ce811d0bcb543243008180a96632f2e",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-macos.zip",
-            "downloads": 50
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-macos.zip"
           },
           {
             "systems": [
@@ -54126,8 +54018,7 @@
             "type": "archive",
             "size": 864621,
             "sha256": "5d7e7e90f5113a9edefb4911460c1069a7ccbe1825981c298653a43cad404a2e",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-modduo-new.zip",
-            "downloads": 11
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-modduo-new.zip"
           },
           {
             "systems": [
@@ -54144,8 +54035,7 @@
             "type": "archive",
             "size": 852332,
             "sha256": "934a6dc39a210b401aac0a7924618f3de07fe2c70743d94a38987a2e553555c0",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-modduox-new.zip"
           },
           {
             "systems": [
@@ -54162,8 +54052,7 @@
             "type": "archive",
             "size": 851994,
             "sha256": "66082a782c183c2e68d956d1aaa1997cfba1ea5d78d723a95cabf528656c432c",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54182,8 +54071,7 @@
             "type": "archive",
             "size": 7997156,
             "sha256": "b967058d733c0e0be15ceadb2c7b523e2203ddfa571653cb4a53b2758b73c851",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-ubuntu.zip",
-            "downloads": 50
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-ubuntu.zip"
           },
           {
             "systems": [
@@ -54202,15 +54090,12 @@
             "type": "archive",
             "size": 7178562,
             "sha256": "68f8491b92b1a424e47b8ae3129f9376a3195195b201a3551773e7abab4b2736",
-            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-windows.zip",
-            "downloads": 145
+            "url": "https://github.com/davemollen/dm-Shredmaster/releases/download/v0.1.2/dm-Shredmaster-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 269
+        "verified": true
       }
-    },
-    "downloads": 428
+    }
   },
   "davemollen/dm-seq": {
     "slug": "davemollen/dm-seq",
@@ -54248,8 +54133,7 @@
             "type": "archive",
             "size": 613132,
             "sha256": "f72422ccb623c8f062d3584adc02fed15a2905aed60a38354d50b307a04c80a3",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-macos.zip",
-            "downloads": 21
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-macos.zip"
           },
           {
             "systems": [
@@ -54266,8 +54150,7 @@
             "type": "archive",
             "size": 461972,
             "sha256": "14c979f29c6076b08dc6e95492004f3e461e7164ddaba6e48176f29e59082654",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-modduo-new.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-modduo-new.zip"
           },
           {
             "systems": [
@@ -54284,8 +54167,7 @@
             "type": "archive",
             "size": 454331,
             "sha256": "1c948f86507705ce9c7de088f2e146bceaf3abfe2166604181807a6895226986",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-modduox-new.zip",
-            "downloads": 11
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-modduox-new.zip"
           },
           {
             "systems": [
@@ -54302,8 +54184,7 @@
             "type": "archive",
             "size": 454068,
             "sha256": "02e00bde1fad2c5bfbeaab0ca7b9f9a5d7586f9e35f8e691de6784724b9c5f6f",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-moddwarf-new.zip",
-            "downloads": 15
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54320,8 +54201,7 @@
             "type": "archive",
             "size": 455318,
             "sha256": "e3f589ec4f94d96582517fc84703d77a92ab4de46d13430abe56ae091b1fd817",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-ubuntu.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-ubuntu.zip"
           },
           {
             "systems": [
@@ -54338,15 +54218,12 @@
             "type": "archive",
             "size": 326022,
             "sha256": "1905b32403fbff6f4e4ca21c8ad4a9f50ca1bf0997b4b41077461ec4300ac854",
-            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-windows.zip",
-            "downloads": 34
+            "url": "https://github.com/davemollen/dm-Seq/releases/download/v0.0.6-beta/dm-Seq-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 124
+        "verified": true
       }
-    },
-    "downloads": 124
+    }
   },
   "davemollen/dm-sd1": {
     "slug": "davemollen/dm-sd1",
@@ -54386,8 +54263,7 @@
             "type": "archive",
             "size": 21338676,
             "sha256": "e5e238eef29d4616b583532a7f852d7d7e687e153823689916e439aae72bc76e",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-macos.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-macos.zip"
           },
           {
             "systems": [
@@ -54404,8 +54280,7 @@
             "type": "archive",
             "size": 924450,
             "sha256": "fedcd52aad132395f78a6337ec9da1f0b009ed468311fb905ba9eba350452bc1",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-modduo-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-modduo-new.zip"
           },
           {
             "systems": [
@@ -54422,8 +54297,7 @@
             "type": "archive",
             "size": 912773,
             "sha256": "ef88aba5432ce30b76dc666eb36a51dbc618a54109e456209d986e2bd8df37f0",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-modduox-new.zip"
           },
           {
             "systems": [
@@ -54440,8 +54314,7 @@
             "type": "archive",
             "size": 912440,
             "sha256": "2d83a7254618a596682956f92b9a21502e4e78b827e0d26b83d96c630539ebe3",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54460,8 +54333,7 @@
             "type": "archive",
             "size": 8001488,
             "sha256": "270f611bb46c9182a16d4cb3d4f520088c41abe0a0c2269a1adda329cd18c6e4",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-ubuntu.zip",
-            "downloads": 20
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-ubuntu.zip"
           },
           {
             "systems": [
@@ -54480,12 +54352,10 @@
             "type": "archive",
             "size": 7371283,
             "sha256": "84ec74444a2b46f905635729822158db7c30da70d964de0e952fea8b59995a4b",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-windows.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.1/dm-SD1-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 78
+        "verified": true
       },
       "0.1.0": {
         "name": "dm-SD1",
@@ -54521,8 +54391,7 @@
             "type": "archive",
             "size": 21248378,
             "sha256": "63c122ee7db12501c6e06452077fecb5b41a0f5cd462241bb4721c724477aa61",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-macos.zip",
-            "downloads": 49
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-macos.zip"
           },
           {
             "systems": [
@@ -54539,8 +54408,7 @@
             "type": "archive",
             "size": 923736,
             "sha256": "a52d3e077fed9b69916dc663061ae17268cde1bbf62b0d5c48a3c26243ca8a1d",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-modduo-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-modduo-new.zip"
           },
           {
             "systems": [
@@ -54557,8 +54425,7 @@
             "type": "archive",
             "size": 911817,
             "sha256": "bf06fc2725d1482902c229057255acda237ba7eb4198a1f9515a58de7f4e5408",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-modduox-new.zip"
           },
           {
             "systems": [
@@ -54575,8 +54442,7 @@
             "type": "archive",
             "size": 911422,
             "sha256": "4db576e2b84a1677ab9dd34bf1cf7a22ee68b559d3dc1929cfd9f5601a5c7539",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54595,8 +54461,7 @@
             "type": "archive",
             "size": 8016898,
             "sha256": "995b34c4cf72ba8ffb2c61e5e75d4023ea0a2ca12bc389048c899ba74fe0dd6c",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-ubuntu.zip",
-            "downloads": 56
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-ubuntu.zip"
           },
           {
             "systems": [
@@ -54615,15 +54480,12 @@
             "type": "archive",
             "size": 7205898,
             "sha256": "c8588a545e24b3e3f21094c21bbee2a285a197760b40b56ff07c8a40b6f13d45",
-            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-windows.zip",
-            "downloads": 179
+            "url": "https://github.com/davemollen/dm-SD1/releases/download/v0.1.0/dm-SD1-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 310
+        "verified": true
       }
-    },
-    "downloads": 388
+    }
   },
   "davemollen/dm-reverse": {
     "slug": "davemollen/dm-reverse",
@@ -54661,8 +54523,7 @@
             "type": "archive",
             "size": 1071593,
             "sha256": "d4f0c96da17a25065a26e58f8e71f6749a7e8b33ceec72a400eca77db0c94a87",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-macos.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-macos.zip"
           },
           {
             "systems": [
@@ -54679,8 +54540,7 @@
             "type": "archive",
             "size": 937481,
             "sha256": "4a3f4e015f72348c7e360fd2e0084bd8f126f108826072a052e6f2919f419e8d",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-modduo-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-modduo-new.zip"
           },
           {
             "systems": [
@@ -54697,8 +54557,7 @@
             "type": "archive",
             "size": 927217,
             "sha256": "3cedaecfbd34614d58f476435dcbd7388578e274136b75a659cac70bc39c4550",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-modduox-new.zip",
-            "downloads": 6
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-modduox-new.zip"
           },
           {
             "systems": [
@@ -54715,8 +54574,7 @@
             "type": "archive",
             "size": 926827,
             "sha256": "bb107bee6426c20a1fd5b46873c6eab498db9f53e9d04cc56fbe2aeb3fc11519",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-moddwarf-new.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54733,8 +54591,7 @@
             "type": "archive",
             "size": 923693,
             "sha256": "8af50022298346741b9fa8a557888f8439cb6575820bac6188d2610bbeaf2bc3",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-ubuntu.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-ubuntu.zip"
           },
           {
             "systems": [
@@ -54751,12 +54608,10 @@
             "type": "archive",
             "size": 824297,
             "sha256": "7c49123c92bfdbd68f1437dce7a19777428d7315d253fb6aa2fd610399b3e8ed",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-windows.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.8/dm-Reverse-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 59
+        "verified": true
       },
       "0.0.7": {
         "name": "dm-Reverse",
@@ -54790,8 +54645,7 @@
             "type": "archive",
             "size": 1080527,
             "sha256": "c3d58698ce996c165dfc9e99101434fd062184b4fc663211293dc87ddcce09f3",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-macos.zip",
-            "downloads": 13
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-macos.zip"
           },
           {
             "systems": [
@@ -54808,8 +54662,7 @@
             "type": "archive",
             "size": 951227,
             "sha256": "a80631ed72f00d9cf770167b7f155f803611de00304a9ca7f2c2746265cc8b73",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-modduo-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-modduo-new.zip"
           },
           {
             "systems": [
@@ -54826,8 +54679,7 @@
             "type": "archive",
             "size": 941634,
             "sha256": "4d19dd87964410f93d725ba1612defebc6e81ae98fff9ae8e88d355a7c3d67ae",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-modduox-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-modduox-new.zip"
           },
           {
             "systems": [
@@ -54844,8 +54696,7 @@
             "type": "archive",
             "size": 941201,
             "sha256": "c8a152732c3e4be4707a25e7df18ebfc13cdb91e04dd124844f351bc40704a9a",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-moddwarf-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -54862,8 +54713,7 @@
             "type": "archive",
             "size": 935209,
             "sha256": "e6a46f5f2f528d9623f97dd4a117dc9c1ca86dcceecb58ab9f8beb4dd6389740",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-ubuntu.zip",
-            "downloads": 25
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-ubuntu.zip"
           },
           {
             "systems": [
@@ -54880,15 +54730,12 @@
             "type": "archive",
             "size": 820162,
             "sha256": "3e2e68543130339699ca6b22ae9812cdc7a421221a50ecfc41d1d2ebf52172d5",
-            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-windows.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-Reverse/releases/download/v0.0.7/dm-Reverse-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 103
+        "verified": true
       }
-    },
-    "downloads": 162
+    }
   },
   "davemollen/dm-reverb": {
     "slug": "davemollen/dm-reverb",
@@ -54929,8 +54776,7 @@
             "type": "archive",
             "size": 20187965,
             "sha256": "0e0a36a7926bdb0ba447e19dbbf8c1006934a6d7910dd2040fc7d9d6b2de3b86",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-macos.zip",
-            "downloads": 12
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-macos.zip"
           },
           {
             "systems": [
@@ -54947,8 +54793,7 @@
             "type": "archive",
             "size": 1033546,
             "sha256": "ba170845007d4296bd27641019b664159d2ee14e9397c4b7640e6527350c4598",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-modduo-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-modduo-new.zip"
           },
           {
             "systems": [
@@ -54965,8 +54810,7 @@
             "type": "archive",
             "size": 1020074,
             "sha256": "bf38d60c0d680c7f33cb4edd83a8796b4c3f1aaca711597e2fea1e24bb4b7f92",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-modduox-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-modduox-new.zip"
           },
           {
             "systems": [
@@ -54983,8 +54827,7 @@
             "type": "archive",
             "size": 1019636,
             "sha256": "4ca29ec993fd842f315307f9a06bd8059b8805a018b3af6ae4435fe7c0a0f6fb",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-moddwarf-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55003,8 +54846,7 @@
             "type": "archive",
             "size": 7695515,
             "sha256": "076b130547a74980b2a3383771fbdaa26b962a38c2447c1a309b87d73dd03813",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-ubuntu.zip",
-            "downloads": 22
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-ubuntu.zip"
           },
           {
             "systems": [
@@ -55023,12 +54865,10 @@
             "type": "archive",
             "size": 6881051,
             "sha256": "48acd18a605bf6a4dcbf40e61e5a711f5fefed7663406444ba7031cd0a7f9462",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-windows.zip",
-            "downloads": 23
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.7/dm-Reverb-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 86
+        "verified": true
       },
       "0.1.6": {
         "name": "dm-Reverb",
@@ -55065,8 +54905,7 @@
             "type": "archive",
             "size": 20096088,
             "sha256": "3c0f04331bfd99bb4955da178f6da7846f90229a0b6793b4b6457610e3ecc277",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-macos.zip",
-            "downloads": 54
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-macos.zip"
           },
           {
             "systems": [
@@ -55083,8 +54922,7 @@
             "type": "archive",
             "size": 1032682,
             "sha256": "46ade9f84949a0a5224b2b1c0b4137bc51fa0a8d4ec728610d7b21a46df655f9",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-modduo-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-modduo-new.zip"
           },
           {
             "systems": [
@@ -55101,8 +54939,7 @@
             "type": "archive",
             "size": 1019116,
             "sha256": "281df2239d75d9dced72344fc49d7b22115a5b46ccc17875f014d08890479399",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-modduox-new.zip"
           },
           {
             "systems": [
@@ -55119,8 +54956,7 @@
             "type": "archive",
             "size": 1018651,
             "sha256": "7006ceb759dfe64f5fd7e2cb49f8ab99def093b0cdb0fabc9680b9804af4260e",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-moddwarf-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55139,8 +54975,7 @@
             "type": "archive",
             "size": 7689570,
             "sha256": "1cb59f08ce6453ac30c3337cdfdb96ae7477b253919fbd066c1ea14acf5e052c",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-ubuntu.zip",
-            "downloads": 59
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-ubuntu.zip"
           },
           {
             "systems": [
@@ -55159,15 +54994,12 @@
             "type": "archive",
             "size": 6757110,
             "sha256": "138f5f6dbcd3d26c8e2ea70ac3644bb00603e4311f15ec74dc9ec8895b1d6c8a",
-            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-windows.zip",
-            "downloads": 126
+            "url": "https://github.com/davemollen/dm-Reverb/releases/download/v0.1.6/dm-Reverb-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 268
+        "verified": true
       }
-    },
-    "downloads": 354
+    }
   },
   "davemollen/dm-repeat": {
     "slug": "davemollen/dm-repeat",
@@ -55208,8 +55040,7 @@
             "type": "archive",
             "size": 21465239,
             "sha256": "1f81b1c4700c6db4529c2c817e83f38e9dc87a2bd39fb355e3a5cb5f1b3d444d",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-macos.zip",
-            "downloads": 11
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-macos.zip"
           },
           {
             "systems": [
@@ -55226,8 +55057,7 @@
             "type": "archive",
             "size": 963362,
             "sha256": "be606f222eed691bf17f6fc79bc274cfb02fefdd919d9c0541417fb22115f512",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-modduo-new.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-modduo-new.zip"
           },
           {
             "systems": [
@@ -55244,8 +55074,7 @@
             "type": "archive",
             "size": 953824,
             "sha256": "2f994191b81b8d09c2656b806e6a5409615d9d818a10c3691a75c7cf90e51ea4",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-modduox-new.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-modduox-new.zip"
           },
           {
             "systems": [
@@ -55262,8 +55091,7 @@
             "type": "archive",
             "size": 953506,
             "sha256": "cd9e8377b3af4a40742a02c15e01dcb54f81571fea2440d41b1181fe11d8ab91",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55282,8 +55110,7 @@
             "type": "archive",
             "size": 8070817,
             "sha256": "0e2ee97beedb4432d0d5fbd57e0e864a8b97078471495afc0916356d345cbc8b",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-ubuntu.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-ubuntu.zip"
           },
           {
             "systems": [
@@ -55302,12 +55129,10 @@
             "type": "archive",
             "size": 7445798,
             "sha256": "bb1c904ee4b3cde265799465211c0205433982a6a7480b32a97d49bbef39c411",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-windows.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.1/dm-Repeat-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 60
+        "verified": true
       },
       "0.1.0": {
         "name": "dm-Repeat",
@@ -55344,8 +55169,7 @@
             "type": "archive",
             "size": 21396674,
             "sha256": "b3b9f69ff8f001cc896862362040b6507e3c04a1310556c6476a13cffb379645",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-macos.zip",
-            "downloads": 36
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-macos.zip"
           },
           {
             "systems": [
@@ -55362,8 +55186,7 @@
             "type": "archive",
             "size": 965953,
             "sha256": "73728448b995e6065214bc7e312ec23a1253fa7b39bfcd5d8320a5bbac2d1d6d",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-modduo-new.zip",
-            "downloads": 13
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-modduo-new.zip"
           },
           {
             "systems": [
@@ -55380,8 +55203,7 @@
             "type": "archive",
             "size": 956930,
             "sha256": "2b8ce6797c0ae73a9d3b95bc44dc6082f4da408543daaed2b4e9286f9b07b1e2",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-modduox-new.zip"
           },
           {
             "systems": [
@@ -55398,8 +55220,7 @@
             "type": "archive",
             "size": 956529,
             "sha256": "47e991cb77bb3dfe880e2e32cc1c5caf659738c36dc49c0d0c3a92191a323f39",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55418,8 +55239,7 @@
             "type": "archive",
             "size": 8095032,
             "sha256": "38e3e48bb311d6276f6be041d6e8ed6e432681a97dcdbc787bfe51c73b0ff84a",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-ubuntu.zip",
-            "downloads": 48
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-ubuntu.zip"
           },
           {
             "systems": [
@@ -55438,15 +55258,12 @@
             "type": "archive",
             "size": 7274139,
             "sha256": "315e75631e70763f0ea38a116e01b15c1f6d1be4daa4a1adc38aace5fb374127",
-            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-windows.zip",
-            "downloads": 105
+            "url": "https://github.com/davemollen/dm-Repeat/releases/download/v0.1.0/dm-Repeat-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 216
+        "verified": true
       }
-    },
-    "downloads": 276
+    }
   },
   "davemollen/dm-rat": {
     "slug": "davemollen/dm-rat",
@@ -55486,8 +55303,7 @@
             "type": "archive",
             "size": 21297559,
             "sha256": "074f07da115067e50e71d477e50c483ceeff15d753a330995102de65e9d50515",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-macos.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-macos.zip"
           },
           {
             "systems": [
@@ -55504,8 +55320,7 @@
             "type": "archive",
             "size": 848572,
             "sha256": "b88d2d29399a27d7a8658ff88bbfe559566f8a79d5877b56f38db8ec23c3c99a",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduo-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduo-new.zip"
           },
           {
             "systems": [
@@ -55522,8 +55337,7 @@
             "type": "archive",
             "size": 834131,
             "sha256": "6cc49d3c8083488ac3a103fcf28df287a4a2157caa08fb68e5be684c5b9a0557",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduox-new.zip"
           },
           {
             "systems": [
@@ -55540,8 +55354,7 @@
             "type": "archive",
             "size": 833815,
             "sha256": "0fb2684d848b7a191d57a798622209d21a2cc08ae0b78f7abd473d847423f116",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55560,8 +55373,7 @@
             "type": "archive",
             "size": 7926729,
             "sha256": "259cc3c9aba4ea9d64d3f1123e07b77fefbb75a4441d7ffeec6f189f7f073d18",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-ubuntu.zip",
-            "downloads": 22
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-ubuntu.zip"
           },
           {
             "systems": [
@@ -55580,12 +55392,10 @@
             "type": "archive",
             "size": 7306971,
             "sha256": "9ab1ba2ad26d1aaf1d75327d4648eb2db07ad60a92cbaa61892e0b39b4babf67",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-windows.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 82
+        "verified": true
       },
       "0.1.2": {
         "name": "dm-Rat",
@@ -55621,8 +55431,7 @@
             "type": "archive",
             "size": 21206130,
             "sha256": "32d4d996fdc3e747ce11780f1e388a5c6ed2c34e6c87bc3fd825fa1f2a32734a",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-macos.zip",
-            "downloads": 48
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-macos.zip"
           },
           {
             "systems": [
@@ -55639,8 +55448,7 @@
             "type": "archive",
             "size": 847952,
             "sha256": "3335d5bf0896ad9afc5c8db6666d8323f4f69e462e50e56204e1eb95600590bf",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-modduo-new.zip",
-            "downloads": 16
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-modduo-new.zip"
           },
           {
             "systems": [
@@ -55657,8 +55465,7 @@
             "type": "archive",
             "size": 833200,
             "sha256": "d6d4385e9d13fbe8382eda377535403e756c2f873455654868d10f2536def320",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-modduox-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-modduox-new.zip"
           },
           {
             "systems": [
@@ -55675,8 +55482,7 @@
             "type": "archive",
             "size": 832815,
             "sha256": "bc880a8891b0ae5fd4b5223ac700873ffa8f809357510c37a53e909c0bb3ed9f",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-moddwarf-new.zip",
-            "downloads": 11
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55695,8 +55501,7 @@
             "type": "archive",
             "size": 7951032,
             "sha256": "e5725b4b6deb732e419b73b889def1532b09078387311171850969c0809ce639",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-ubuntu.zip",
-            "downloads": 89
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-ubuntu.zip"
           },
           {
             "systems": [
@@ -55715,15 +55520,12 @@
             "type": "archive",
             "size": 7134409,
             "sha256": "2dda838d88a45a67750bf8e1fcf380373e41de8e39c3a40e8d9fbe3269229302",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-windows.zip",
-            "downloads": 138
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.2/dm-Rat-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 310
+        "verified": true
       }
-    },
-    "downloads": 392
+    }
   },
   "davemollen/dm-octaver": {
     "slug": "davemollen/dm-octaver",
@@ -55760,8 +55562,7 @@
             "type": "archive",
             "size": 1066421,
             "sha256": "d043e22cfbea3096e8bbdca347528933d5cad8921ff83758c1b09a7ce8cad3a7",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-macos.zip",
-            "downloads": 11
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-macos.zip"
           },
           {
             "systems": [
@@ -55778,8 +55579,7 @@
             "type": "archive",
             "size": 940851,
             "sha256": "52ebe98a6589bff5e434a0f23facc72e8b2f059deb32bc5e7a622b78e86e8947",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduo-new.zip",
-            "downloads": 19
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduo-new.zip"
           },
           {
             "systems": [
@@ -55796,8 +55596,7 @@
             "type": "archive",
             "size": 930328,
             "sha256": "4a407af99a3b995390a69b4d5ef6a2adf4b5ea92ad1732fd6ef0f65e68315814",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduox-new.zip"
           },
           {
             "systems": [
@@ -55814,8 +55613,7 @@
             "type": "archive",
             "size": 929814,
             "sha256": "c504d8bceca08ada614187306f364832e99252e192526c2e570c177b3c124cd7",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-moddwarf-new.zip",
-            "downloads": 13
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55832,8 +55630,7 @@
             "type": "archive",
             "size": 923199,
             "sha256": "1acfb97adf8eb64a22724c9149c823166d6d27d841eaf9d00b9999c72137ccf8",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-ubuntu.zip",
-            "downloads": 57
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-ubuntu.zip"
           },
           {
             "systems": [
@@ -55850,15 +55647,12 @@
             "type": "archive",
             "size": 808660,
             "sha256": "c3e825652296b467ad21128c7bb74da8fceb23f4331816d4df4cd660ff844404",
-            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-windows.zip",
-            "downloads": 32
+            "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 136
+        "verified": true
       }
-    },
-    "downloads": 136
+    }
   },
   "davemollen/dm-lfo": {
     "slug": "davemollen/dm-lfo",
@@ -55895,8 +55689,7 @@
             "type": "archive",
             "size": 1104815,
             "sha256": "0bf8e54ed1b4f698a35300b80490a5a9ae07502073bf5f81cf0a7d2767b0b79b",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-macos.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-macos.zip"
           },
           {
             "systems": [
@@ -55913,8 +55706,7 @@
             "type": "archive",
             "size": 974174,
             "sha256": "8b358791591b5a4fad3c2eb6245999a18d55691da6537995a451a77064f33810",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-modduo-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-modduo-new.zip"
           },
           {
             "systems": [
@@ -55931,8 +55723,7 @@
             "type": "archive",
             "size": 962327,
             "sha256": "dae7228c85e1cde1c822ac98d6c5db4f6f9d709939cbcda51e95aad208192be0",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-modduox-new.zip",
-            "downloads": 3
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-modduox-new.zip"
           },
           {
             "systems": [
@@ -55949,8 +55740,7 @@
             "type": "archive",
             "size": 961997,
             "sha256": "4c9700bf45a4f898cccffa1e56808ceb9fc247971f4ca2fe254395e540748669",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-moddwarf-new.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -55967,8 +55757,7 @@
             "type": "archive",
             "size": 959557,
             "sha256": "d9bd4b2f3f00e694b6bc164ef2a81f1fcfe15904fa48337d9af56e6b8b9d773f",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-ubuntu.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-ubuntu.zip"
           },
           {
             "systems": [
@@ -55985,12 +55774,10 @@
             "type": "archive",
             "size": 864514,
             "sha256": "e0db683f4d2e68266f10ee9eb062e9cbdfc516813afabf7efb0ba4686e266b29",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-windows.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.1.0/dm-LFO-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 31
+        "verified": true
       },
       "0.0.6": {
         "name": "dm-LFO",
@@ -56023,8 +55810,7 @@
             "type": "archive",
             "size": 1113255,
             "sha256": "2bec97636aa84e747144a4417bafedb31535b35bf7588563f42ceb4fe53feded",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-macos.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-macos.zip"
           },
           {
             "systems": [
@@ -56041,8 +55827,7 @@
             "type": "archive",
             "size": 985426,
             "sha256": "144c4744088f325f01ef8f66ac6692dd87055e8475f0dd655b138b72d19caaa0",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-modduo-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-modduo-new.zip"
           },
           {
             "systems": [
@@ -56059,8 +55844,7 @@
             "type": "archive",
             "size": 976136,
             "sha256": "16a3535a9fa3eb2a7213a1b657dcdb9a6f78841508fbc10df6aa363f28868dd0",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-modduox-new.zip"
           },
           {
             "systems": [
@@ -56077,8 +55861,7 @@
             "type": "archive",
             "size": 974757,
             "sha256": "8b9f7757753b5411235228208d56d84d9af84617ad4d00767e4435ec8a51fbfd",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-moddwarf-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56095,8 +55878,7 @@
             "type": "archive",
             "size": 969547,
             "sha256": "a7404e685ef9f34e6eff2e698bacc371d0b77ad9e1ffead1bc4fbc68f21cbd54",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-ubuntu.zip",
-            "downloads": 23
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-ubuntu.zip"
           },
           {
             "systems": [
@@ -56113,15 +55895,12 @@
             "type": "archive",
             "size": 854911,
             "sha256": "d0a3acd51004d97c2e336b0ebc49315e30c4efda7b71429f17401db0afc48076",
-            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-windows.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-LFO/releases/download/v0.0.6/dm-LFO-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 79
+        "verified": true
       }
-    },
-    "downloads": 110
+    }
   },
   "davemollen/dm-graindelay": {
     "slug": "davemollen/dm-graindelay",
@@ -56159,8 +55938,7 @@
             "type": "archive",
             "size": 1068059,
             "sha256": "10e671cc80d9ed8b9a0ed47be600efe8c3d39b06bc7de7c10529c4f7b61ff936",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-macos.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-macos.zip"
           },
           {
             "systems": [
@@ -56177,8 +55955,7 @@
             "type": "archive",
             "size": 935614,
             "sha256": "41837447cfd4cbf75bc1e9f1dfdebc81af74bc6a3230f148fb1d18dfa0385440",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-modduo-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-modduo-new.zip"
           },
           {
             "systems": [
@@ -56195,8 +55972,7 @@
             "type": "archive",
             "size": 923512,
             "sha256": "06db23b72308fad327dfd4755e4d97fa3128a5569a161b82c7b59ecf822a70db",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-modduox-new.zip",
-            "downloads": 4
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-modduox-new.zip"
           },
           {
             "systems": [
@@ -56213,8 +55989,7 @@
             "type": "archive",
             "size": 923186,
             "sha256": "70c4eb78ba72218767417852a763e70f505e80b602f9a68a7011ff95214faef1",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56231,8 +56006,7 @@
             "type": "archive",
             "size": 921457,
             "sha256": "96e205dbdd8304382a82f33613ad684627ecbd0ebf193fa5d45a32a39eddaea1",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-ubuntu.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-ubuntu.zip"
           },
           {
             "systems": [
@@ -56249,12 +56023,10 @@
             "type": "archive",
             "size": 826168,
             "sha256": "e8fd1d2523d6e73370f2e47465d916eaa3d1841b185398b2cf3c6f0344f6dbe2",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-windows.zip",
-            "downloads": 8
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.1.0/dm-GrainDelay-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 44
+        "verified": true
       },
       "0.0.6": {
         "name": "dm-GrainDelay",
@@ -56288,8 +56060,7 @@
             "type": "archive",
             "size": 1076406,
             "sha256": "062ec9452c049d29c815aa4f0bc3a6343e153658e23a73f94abc38240055af47",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-macos.zip",
-            "downloads": 21
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-macos.zip"
           },
           {
             "systems": [
@@ -56306,8 +56077,7 @@
             "type": "archive",
             "size": 947237,
             "sha256": "5c9b6ef783ca0ff55db214fe49fa88d7e89ad2362f78489c3b5b8f691af8fb2c",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduo-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduo-new.zip"
           },
           {
             "systems": [
@@ -56324,8 +56094,7 @@
             "type": "archive",
             "size": 936440,
             "sha256": "422491c97fbb44e9e581bb9389eeef6ceb2785574ada73a9b564703b5c26e8f0",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduox-new.zip",
-            "downloads": 10
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduox-new.zip"
           },
           {
             "systems": [
@@ -56342,8 +56111,7 @@
             "type": "archive",
             "size": 935984,
             "sha256": "1b0898f2a62a32d61962a407aca509abd5f669faeee1e83897b61668ddbff504",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-moddwarf-new.zip",
-            "downloads": 16
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56360,8 +56128,7 @@
             "type": "archive",
             "size": 931256,
             "sha256": "84306d9992416a67e0150febeb388f85b4bfc9d541d3270c54e2e74d3db64552",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-ubuntu.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-ubuntu.zip"
           },
           {
             "systems": [
@@ -56378,15 +56145,12 @@
             "type": "archive",
             "size": 814583,
             "sha256": "a3bfcef48f6c5790b238c297590f4acedf79199436b4c802a924553333613028",
-            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-windows.zip",
-            "downloads": 73
+            "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 172
+        "verified": true
       }
-    },
-    "downloads": 216
+    }
   },
   "davemollen/dm-fuzz": {
     "slug": "davemollen/dm-fuzz",
@@ -56427,8 +56191,7 @@
             "type": "archive",
             "size": 21669616,
             "sha256": "3be179fe331bb79d7e5702f8ee245df3afe76325b2f1252ecfb0c2e47e0f0e42",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-macos.zip",
-            "downloads": 26
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-macos.zip"
           },
           {
             "systems": [
@@ -56445,8 +56208,7 @@
             "type": "archive",
             "size": 1231259,
             "sha256": "f14b41ddd59cac8304cc29f30aa25b7d69dc1f8119a3893c134b4897a84b955e",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-modduo-new.zip"
           },
           {
             "systems": [
@@ -56463,8 +56225,7 @@
             "type": "archive",
             "size": 1219556,
             "sha256": "697a90084c240520e9193846ec022d94cbc69564d04947d581d16d4fa474150e",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-modduox-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-modduox-new.zip"
           },
           {
             "systems": [
@@ -56481,8 +56242,7 @@
             "type": "archive",
             "size": 1219177,
             "sha256": "924fc11c41aec939dd23510f5f1f427a57cd5b0a9b367b2fc4c12f47cb29b590",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-moddwarf-new.zip",
-            "downloads": 23
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56501,8 +56261,7 @@
             "type": "archive",
             "size": 8316504,
             "sha256": "db56c78ab21574f5c0a0587db7a147722457e6b28aeeb2a95540af4f95477b57",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-ubuntu.zip",
-            "downloads": 36
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-ubuntu.zip"
           },
           {
             "systems": [
@@ -56521,12 +56280,10 @@
             "type": "archive",
             "size": 7686946,
             "sha256": "3a3b6287c5a4b66262b276fe2afbd51a2e604314c9cf56d2af31c59a66d662da",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-windows.zip",
-            "downloads": 33
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.1/dm-Fuzz-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 154
+        "verified": true
       },
       "0.1.0": {
         "name": "dm-Fuzz",
@@ -56563,8 +56320,7 @@
             "type": "archive",
             "size": 21583466,
             "sha256": "d69f80d8d8fb55460ea651cb923378ba0e0f916de82518baf0ae66f405b139c5",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-macos.zip",
-            "downloads": 35
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-macos.zip"
           },
           {
             "systems": [
@@ -56581,8 +56337,7 @@
             "type": "archive",
             "size": 1230598,
             "sha256": "73eb2264db3c2cd13b6bfa1bc92b53f911c222e70486ae1b33198c9a3f32f5b7",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-modduo-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-modduo-new.zip"
           },
           {
             "systems": [
@@ -56599,8 +56354,7 @@
             "type": "archive",
             "size": 1218622,
             "sha256": "11c822b00b4c0f743a53578fedce7cf1fc0cdd5da0b4d861965d18c70ff62411",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-modduox-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-modduox-new.zip"
           },
           {
             "systems": [
@@ -56617,8 +56371,7 @@
             "type": "archive",
             "size": 1218246,
             "sha256": "8b1cb30b598c6fb58304665fa9df5755893a2b79a252091e60938ba6d8bfd1fd",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56637,8 +56390,7 @@
             "type": "archive",
             "size": 8337608,
             "sha256": "11af8de837801358e4fb19c62f15badf5d26ef7ee2fa1a8d4bc8607abbc288f6",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-ubuntu.zip",
-            "downloads": 51
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-ubuntu.zip"
           },
           {
             "systems": [
@@ -56657,15 +56409,12 @@
             "type": "archive",
             "size": 7511618,
             "sha256": "ae2707cc66a10b836f1bb41a6a5f099bca6a4289047e3478fae726b3a4167a95",
-            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-windows.zip",
-            "downloads": 100
+            "url": "https://github.com/davemollen/dm-Fuzz/releases/download/v0.1.0/dm-Fuzz-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 216
+        "verified": true
       }
-    },
-    "downloads": 370
+    }
   },
   "davemollen/dm-ds1": {
     "slug": "davemollen/dm-ds1",
@@ -56705,8 +56454,7 @@
             "type": "archive",
             "size": 21365563,
             "sha256": "7841b324a2737eb19556d74844c807f0ec0088c7d1a41c5f3fe0331a631496d2",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-macos.zip",
-            "downloads": 34
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-macos.zip"
           },
           {
             "systems": [
@@ -56723,8 +56471,7 @@
             "type": "archive",
             "size": 948501,
             "sha256": "ad51d5a9ceefe71f22898de917809c0776fa10d169a225633d93824878cedc24",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduo-new.zip",
-            "downloads": 19
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduo-new.zip"
           },
           {
             "systems": [
@@ -56741,8 +56488,7 @@
             "type": "archive",
             "size": 936874,
             "sha256": "22fee53633230d427febabc9771db10becf41451c4d36eef095ab71b93de8216",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduox-new.zip",
-            "downloads": 17
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-modduox-new.zip"
           },
           {
             "systems": [
@@ -56759,8 +56505,7 @@
             "type": "archive",
             "size": 936502,
             "sha256": "1cfd195cf747513a5a8462fba6d927f21a2dd534451884e4c951d51f4abb9093",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-moddwarf-new.zip",
-            "downloads": 21
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56779,8 +56524,7 @@
             "type": "archive",
             "size": 8026940,
             "sha256": "601a25d3488f7c9eecd914627c0911757daa91597adf8e3e1395ea42b6c39105",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-ubuntu.zip",
-            "downloads": 38
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-ubuntu.zip"
           },
           {
             "systems": [
@@ -56799,12 +56543,10 @@
             "type": "archive",
             "size": 7395470,
             "sha256": "fbde5ba6730c9ed9127fdd10de0fb498f98e6da3a158e33db8a407f9e614c81a",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-windows.zip",
-            "downloads": 57
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.4/dm-DS1-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 186
+        "verified": true
       },
       "0.1.3": {
         "name": "dm-DS1",
@@ -56840,8 +56582,7 @@
             "type": "archive",
             "size": 21279518,
             "sha256": "2660839acb4d6598ca3ebcc2baee13d258cf0d2e085e8e8c7ee1d70909af8981",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-macos.zip",
-            "downloads": 52
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-macos.zip"
           },
           {
             "systems": [
@@ -56858,8 +56599,7 @@
             "type": "archive",
             "size": 947831,
             "sha256": "c6c4a4223241428ed4125710b19a35800053786c96ee0b9aedc055827cfd8f39",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-modduo-new.zip",
-            "downloads": 13
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-modduo-new.zip"
           },
           {
             "systems": [
@@ -56876,8 +56616,7 @@
             "type": "archive",
             "size": 935938,
             "sha256": "441b6f63e77c740ecc44344a501b9312e7d8d4b36ba27dbd3ec962464e0e6d3a",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-modduox-new.zip",
-            "downloads": 6
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-modduox-new.zip"
           },
           {
             "systems": [
@@ -56894,8 +56633,7 @@
             "type": "archive",
             "size": 935686,
             "sha256": "1a470d956ce8d3471b804e2978f51a484d06a2305cb69a52f99abd19d8264395",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-moddwarf-new.zip",
-            "downloads": 9
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -56914,8 +56652,7 @@
             "type": "archive",
             "size": 8041717,
             "sha256": "d74158fa5c020e8ccf9d35cadf8861060898018210162c15527fd7090e201be0",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-ubuntu.zip",
-            "downloads": 61
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-ubuntu.zip"
           },
           {
             "systems": [
@@ -56934,15 +56671,12 @@
             "type": "archive",
             "size": 7231927,
             "sha256": "d8985e2d08a3320b1fc2cbec97f1bef2dcee2be0f4d2839ac00fc249320136a2",
-            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-windows.zip",
-            "downloads": 141
+            "url": "https://github.com/davemollen/dm-DS1/releases/download/v0.1.3/dm-DS1-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 282
+        "verified": true
       }
-    },
-    "downloads": 468
+    }
   },
   "davemollen/dm-bigmuff": {
     "slug": "davemollen/dm-bigmuff",
@@ -56983,8 +56717,7 @@
             "type": "archive",
             "size": 21358661,
             "sha256": "1daa24f09ffbd87f4e936af852a4f3a0819f7e002ae4a1764453793b4eece6d6",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-macos.zip",
-            "downloads": 33
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-macos.zip"
           },
           {
             "systems": [
@@ -57001,8 +56734,7 @@
             "type": "archive",
             "size": 941346,
             "sha256": "4329c28c03977fb2bf95e239b1f7e4349337b1ee78e8a3b5d2b8057faaea21ce",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduo-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduo-new.zip"
           },
           {
             "systems": [
@@ -57019,8 +56751,7 @@
             "type": "archive",
             "size": 929500,
             "sha256": "58132a49384afec103c21b83f91675140104e5958000ced591caf78636c012a9",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduox-new.zip",
-            "downloads": 18
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduox-new.zip"
           },
           {
             "systems": [
@@ -57037,8 +56768,7 @@
             "type": "archive",
             "size": 929156,
             "sha256": "d9f7221476ba35077db7cfa3b2c021d5d3e817185b4363906405bd32b2c25534",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-moddwarf-new.zip",
-            "downloads": 20
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -57057,8 +56787,7 @@
             "type": "archive",
             "size": 8022646,
             "sha256": "91a3dfd9f2d6893e9d285196502015420e3fc1f8025628a0b53b74c42eac22a3",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-ubuntu.zip",
-            "downloads": 39
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-ubuntu.zip"
           },
           {
             "systems": [
@@ -57077,12 +56806,10 @@
             "type": "archive",
             "size": 7388989,
             "sha256": "af8bef6be18fa2e76561ff7b886b7737f253b3c08655a38368f8c768c9df7f83",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-windows.zip",
-            "downloads": 43
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 171
+        "verified": true
       },
       "0.0.8": {
         "name": "dm-BigMuff",
@@ -57119,8 +56846,7 @@
             "type": "archive",
             "size": 21274172,
             "sha256": "76f38d298668a1311a5c2273e024599495453d5eefde04809187f3e06b843461",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-macos.zip",
-            "downloads": 37
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-macos.zip"
           },
           {
             "systems": [
@@ -57137,8 +56863,7 @@
             "type": "archive",
             "size": 940253,
             "sha256": "b625f325b21eca17b3f2b7710c253cc16d22f30dba8a762447f056852ce4d0e5",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-modduo-new.zip",
-            "downloads": 14
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-modduo-new.zip"
           },
           {
             "systems": [
@@ -57155,8 +56880,7 @@
             "type": "archive",
             "size": 928510,
             "sha256": "5dd4ab9c3c071ae33babd19529a137ffd4ff25062e4e1deabf02d90e8d84c847",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-modduox-new.zip",
-            "downloads": 5
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-modduox-new.zip"
           },
           {
             "systems": [
@@ -57173,8 +56897,7 @@
             "type": "archive",
             "size": 928165,
             "sha256": "7a93e2ce3a435d277631d3bfafb4729a37e8144b43d586c40b5af66e1136b0ba",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-moddwarf-new.zip",
-            "downloads": 7
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-moddwarf-new.zip"
           },
           {
             "systems": [
@@ -57193,8 +56916,7 @@
             "type": "archive",
             "size": 8036528,
             "sha256": "3e5b0be46e3f0c9653346b3f0b7b32b02186f83620f5bd277ad9b20402e5240a",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-ubuntu.zip",
-            "downloads": 52
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-ubuntu.zip"
           },
           {
             "systems": [
@@ -57213,15 +56935,12 @@
             "type": "archive",
             "size": 7226415,
             "sha256": "9ac19d66a275675017992e3480af88c91ba0054997319200c75b4e9e6879911a",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-windows.zip",
-            "downloads": 105
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.8/dm-BigMuff-windows.zip"
           }
         ],
-        "verified": true,
-        "downloads": 220
+        "verified": true
       }
-    },
-    "downloads": 391
+    }
   },
   "datanoisetv/doobie": {
     "slug": "datanoisetv/doobie",
@@ -57421,7 +57140,8 @@
             "type": "archive",
             "size": 34107648,
             "sha256": "78ddcb8e9ba0cc51ddfd00c03a79a57d7ef559e2392f6f7239310ca03f156f90",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap",
+            "downloads": 32
           },
           {
             "systems": [
@@ -57438,7 +57158,8 @@
             "type": "archive",
             "size": 26930753,
             "sha256": "2995d44ee2ebc27034af19d607485d85cee92b53bcb7e0ffacf6276f8a917084",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz",
+            "downloads": 67
           },
           {
             "systems": [
@@ -57456,7 +57177,8 @@
             "type": "archive",
             "size": 51582369,
             "sha256": "527c612c5407f9bd762ee7b662db68383acc775f873c40361e723ff4c716be26",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip",
+            "downloads": 24
           },
           {
             "systems": [
@@ -57474,7 +57196,8 @@
             "type": "archive",
             "size": 51582369,
             "sha256": "933e4467cf43658de55811e1c8a9a65fbbe730db15135f0ca7407827802b2093",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip",
+            "downloads": 27
           },
           {
             "systems": [
@@ -57491,7 +57214,8 @@
             "type": "archive",
             "size": 30971904,
             "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap",
+            "downloads": 8
           },
           {
             "systems": [
@@ -57508,10 +57232,12 @@
             "type": "archive",
             "size": 30971904,
             "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3",
+            "downloads": 21
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 179
       },
       "3.0.0": {
         "name": "NEAMPMOD The Tweed",
@@ -57546,7 +57272,8 @@
             "type": "archive",
             "size": 62492448,
             "sha256": "1b20d510c7c83ce6cac382040d580fa6105bf2e0d1913a67ac687aaf4509b72a",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.clap"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.clap",
+            "downloads": 29
           },
           {
             "systems": [
@@ -57563,7 +57290,8 @@
             "type": "archive",
             "size": 45903981,
             "sha256": "0da5b25380391350bcdc48b92bbfa4045b5b35ed8e19bb32eef3fa04d7af06dc",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.vst3.tar.gz"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.vst3.tar.gz",
+            "downloads": 43
           },
           {
             "systems": [
@@ -57581,7 +57309,8 @@
             "type": "archive",
             "size": 89048695,
             "sha256": "a9f545b9fb5a54da031097a3a6610788f41e4e982c7289235c8aa1e4b9c82052",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.clap.zip"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.clap.zip",
+            "downloads": 5
           },
           {
             "systems": [
@@ -57599,7 +57328,8 @@
             "type": "archive",
             "size": 89048695,
             "sha256": "a9f545b9fb5a54da031097a3a6610788f41e4e982c7289235c8aa1e4b9c82052",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.vst3.zip"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.vst3.zip",
+            "downloads": 6
           },
           {
             "systems": [
@@ -57616,7 +57346,8 @@
             "type": "archive",
             "size": 59355136,
             "sha256": "406bb55925c102db6d233c37389c370212f4ae7d1e1731870f63ed3a48094566",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.clap"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.clap",
+            "downloads": 19
           },
           {
             "systems": [
@@ -57633,12 +57364,15 @@
             "type": "archive",
             "size": 59355136,
             "sha256": "406bb55925c102db6d233c37389c370212f4ae7d1e1731870f63ed3a48094566",
-            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.vst3"
+            "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.vst3",
+            "downloads": 27
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 129
       }
-    }
+    },
+    "downloads": 308
   },
   "danielrudrich/abcomparisonplugin": {
     "slug": "danielrudrich/abcomparisonplugin",
@@ -57674,7 +57408,8 @@
             "type": "archive",
             "size": 1998025,
             "sha256": "9bcf459c0448839d9c9c7a3292077fa8b86ff3521d2fa4c0ff7510978131be24",
-            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_macOS.zip"
+            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_macOS.zip",
+            "downloads": 80
           },
           {
             "systems": [
@@ -57691,12 +57426,15 @@
             "type": "archive",
             "size": 965140,
             "sha256": "45744215fa4adc91f267b52c7f388eb9d6ee7069eb9f85b69d4bb85a63471dcd",
-            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_win.zip"
+            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_win.zip",
+            "downloads": 87
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 167
       }
-    }
+    },
+    "downloads": 167
   },
   "dan-k-k/vocal-gate": {
     "slug": "dan-k-k/vocal-gate",
@@ -57732,7 +57470,8 @@
             "type": "archive",
             "size": 10131783,
             "sha256": "e94225e3f047af9a31151273922fde273094c030f2c59513fc852c88d712df45",
-            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Linux.zip"
+            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Linux.zip",
+            "downloads": 454
           },
           {
             "systems": [
@@ -57750,7 +57489,8 @@
             "type": "installer",
             "size": 22596370,
             "sha256": "999158108d567b928a0021ce58d37e04867daf58d722576586679c3779c8b374",
-            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Mac_Installer.pkg"
+            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Mac_Installer.pkg",
+            "downloads": 1276
           },
           {
             "systems": [
@@ -57767,12 +57507,15 @@
             "type": "installer",
             "size": 31330154,
             "sha256": "1126158ed3758842554dcfda295e1b3779b859387b8eeffad59ada632eabd76c",
-            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Windows_Installer.exe"
+            "url": "https://github.com/dan-k-k/vocal-gate/releases/download/v1.0.5/VocalGate_Windows_Installer.exe",
+            "downloads": 4966
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 6696
       }
-    }
+    },
+    "downloads": 6696
   },
   "damrsn/neuralnote": {
     "slug": "damrsn/neuralnote",
@@ -57810,7 +57553,8 @@
             ],
             "size": 5621195,
             "type": "archive",
-            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Standalone_Linux.zip"
+            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Standalone_Linux.zip",
+            "downloads": 8078
           },
           {
             "architectures": [
@@ -57827,7 +57571,8 @@
             ],
             "size": 5876490,
             "type": "archive",
-            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_VST3_Linux.zip"
+            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_VST3_Linux.zip",
+            "downloads": 10434
           },
           {
             "architectures": [
@@ -57846,7 +57591,8 @@
             ],
             "size": 27549300,
             "type": "installer",
-            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Installer_Mac.pkg"
+            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Installer_Mac.pkg",
+            "downloads": 42710
           },
           {
             "architectures": [
@@ -57864,12 +57610,15 @@
             ],
             "size": 8569710,
             "type": "installer",
-            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Installer_Windows.exe"
+            "url": "https://github.com/DamRsn/NeuralNote/releases/download/v1.1.0/NeuralNote_Installer_Windows.exe",
+            "downloads": 141862
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 203084
       }
-    }
+    },
+    "downloads": 203084
   },
   "damiensellier/ctrlrx": {
     "slug": "damiensellier/ctrlrx",
@@ -57906,7 +57655,8 @@
             "type": "archive",
             "size": 24383169,
             "sha256": "2d4b92b53e6209b59c3147e0c8f98ccf4b3344c2e817186e8d4c8a741e0d21a9",
-            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-Linux.zip"
+            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-Linux.zip",
+            "downloads": 132
           },
           {
             "systems": [
@@ -57926,7 +57676,8 @@
             "type": "installer",
             "size": 45864277,
             "sha256": "48408d9e3405e1520cc2e50cff66a5b30b8a2f623a1c1d24b55c6b80295351c2",
-            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-macOS.pkg"
+            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-macOS.pkg",
+            "downloads": 362
           },
           {
             "systems": [
@@ -57944,7 +57695,8 @@
             "type": "installer",
             "size": 10891712,
             "sha256": "c56b42aa7b936555e5124a17fb8586d8881018ba798424a445742a271171bc02",
-            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-Windows.exe"
+            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35-Windows.exe",
+            "downloads": 465
           },
           {
             "systems": [
@@ -57962,12 +57714,15 @@
             "type": "archive",
             "size": 16051782,
             "sha256": "9702b281b273a345887ae91202b4ac19d46029db158306cb2feea8de2c0f8f8a",
-            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35.aaxplugin.macOS.zip"
+            "url": "https://github.com/damiensellier/CtrlrX/releases/download/v5.6.35/CtrlrX-5.6.35.aaxplugin.macOS.zip",
+            "downloads": 37
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 996
       }
-    }
+    },
+    "downloads": 996
   },
   "cvde/roomreverb": {
     "slug": "cvde/roomreverb",
@@ -58005,7 +57760,8 @@
             "type": "archive",
             "size": 6828455,
             "sha256": "7824c06f9b7e98c8dcd0b94ec8972b10fc19d79a81bb64793ea326f0786c7e9a",
-            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Linux-Plugin-Files.zip"
+            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Linux-Plugin-Files.zip",
+            "downloads": 693
           },
           {
             "systems": [
@@ -58026,7 +57782,8 @@
             "type": "installer",
             "size": 14862073,
             "sha256": "353f91d7e4344736e6d4b4ffe5d4033ea121e6f9d696ff7d4e1bacc7e9c59614",
-            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Mac-Installer.dmg"
+            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Mac-Installer.dmg",
+            "downloads": 244
           },
           {
             "systems": [
@@ -58047,7 +57804,8 @@
             "type": "archive",
             "size": 14553253,
             "sha256": "ebf52d96d39b4e52a69ce3c87dbb443a54c434623dcaa0f51788322776da754e",
-            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Mac-Plugin-Files.zip"
+            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Mac-Plugin-Files.zip",
+            "downloads": 125
           },
           {
             "systems": [
@@ -58066,7 +57824,8 @@
             "type": "archive",
             "size": 4259092,
             "sha256": "c1391589212ab54e104bbec795deda99a659593c677c1635d0a0534c4f12a930",
-            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Windows-Installer.zip"
+            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Windows-Installer.zip",
+            "downloads": 688
           },
           {
             "systems": [
@@ -58085,12 +57844,15 @@
             "type": "archive",
             "size": 8243434,
             "sha256": "a912f32036a648c45f65a927f959e571d10bb454fa01222f2b269b381d589d3d",
-            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Windows-Plugin-Files.zip"
+            "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Windows-Plugin-Files.zip",
+            "downloads": 519
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 2269
       }
-    }
+    },
+    "downloads": 2269
   },
   "crowbait/gnomedistort-2": {
     "slug": "crowbait/gnomedistort-2",
@@ -58127,7 +57889,8 @@
             "type": "archive",
             "size": 2519460,
             "sha256": "7a5428fabc012debead31dcde9b9b66d389205400b33d7bf3f56727255c66961",
-            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_VST3_linux-x64.zip"
+            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_VST3_linux-x64.zip",
+            "downloads": 114
           },
           {
             "systems": [
@@ -58144,7 +57907,8 @@
             "type": "archive",
             "size": 2352779,
             "sha256": "1925f1b63b0ea517b85a40fde84cef36b7687970b902a9adeb8b15c56cd22024",
-            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_VST3_MacOS-x64.zip"
+            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_VST3_MacOS-x64.zip",
+            "downloads": 96
           },
           {
             "systems": [
@@ -58161,12 +57925,15 @@
             "type": "archive",
             "size": 5781504,
             "sha256": "30c54092e1b30620893003f9d1bcf49644722588946dc7bbc3311ec3eb431c70",
-            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_win-x64.vst3"
+            "url": "https://github.com/crowbait/GnomeDistort-2/releases/download/1.0.0/GnomeDistort-2_win-x64.vst3",
+            "downloads": 264
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 474
       }
-    }
+    },
+    "downloads": 474
   },
   "creativeintent/temper": {
     "slug": "creativeintent/temper",
@@ -58205,7 +57972,8 @@
             "type": "archive",
             "size": 18899845,
             "sha256": "b6464d0d84b7226d85d29354cdeec523d3e77ac7c55d2a70523fa9f8c2d38512",
-            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_ubuntu-clang.zip"
+            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_ubuntu-clang.zip",
+            "downloads": 61
           },
           {
             "systems": [
@@ -58225,7 +57993,8 @@
             "type": "archive",
             "size": 20389162,
             "sha256": "659740f374efb70d465669b7992131aa4c898496978ef9ef45c9e1fdc5a0b3c8",
-            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_macos.zip"
+            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_macos.zip",
+            "downloads": 19
           },
           {
             "systems": [
@@ -58244,12 +58013,15 @@
             "type": "archive",
             "size": 70456585,
             "sha256": "8faebb86784d4baa6ebda51864fb15771b3237d8cb7800b370d38c31c8ba4dfb",
-            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_windows.zip"
+            "url": "https://github.com/CapRat/temper/releases/download/v1.0.4/temper_windows.zip",
+            "downloads": 68
           }
         ],
-        "verified": false
+        "verified": false,
+        "downloads": 148
       }
-    }
+    },
+    "downloads": 148
   },
   "consint/tumult": {
     "slug": "consint/tumult",
@@ -58286,7 +58058,8 @@
             "type": "archive",
             "size": 242030776,
             "sha256": "c92c7a38aa26b202035c2b4dd87b73ba8f2b8998184fa6c4b588dd73dd15a20e",
-            "url": "https://github.com/consint/Tumult/releases/download/1.1.1/Tumult_1_1_1_Linux_vst3.zip"
+            "url": "https://github.com/consint/Tumult/releases/download/1.1.1/Tumult_1_1_1_Linux_vst3.zip",
+            "downloads": 601
           },
           {
             "systems": [
@@ -58303,12 +58076,15 @@
             "type": "archive",
             "size": 239289360,
             "sha256": "6f2d7ef48584bf3e9f4a3d685ed29ba81ed414683f86b6263704f2e95656cc77",
-            "url": "https://github.com/consint/Tumult/releases/download/1.1.1/Tumult_1_1_1_Win_vst3.zip"
+            "url": "https://github.com/consint/Tumult/releases/download/1.1.1/Tumult_1_1_1_Win_vst3.zip",
+            "downloads": 865
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 1466
       }
-    }
+    },
+    "downloads": 1466
   },
   "consint/pult-eq": {
     "slug": "consint/pult-eq",
@@ -58347,7 +58123,8 @@
             "type": "archive",
             "size": 14699710,
             "sha256": "5b3b233ed361d8bc41e1a7a987b31f7b33bcf4b66ac7e843ee5fac5756b87092",
-            "url": "https://github.com/consint/Pult-EQ/releases/download/1.0.0/Pult.EQ_1_0_0_Linux_vst3.zip"
+            "url": "https://github.com/consint/Pult-EQ/releases/download/1.0.0/Pult.EQ_1_0_0_Linux_vst3.zip",
+            "downloads": 1057
           },
           {
             "systems": [
@@ -58364,12 +58141,15 @@
             "type": "archive",
             "size": 11963479,
             "sha256": "506fd14cdd7c5710f978bf01d0c56d9ca9c8518fbd0478aea8e1dac541a2ae7a",
-            "url": "https://github.com/consint/Pult-EQ/releases/download/1.0.0/Pult.EQ_1_0_0_Win_vst3.zip"
+            "url": "https://github.com/consint/Pult-EQ/releases/download/1.0.0/Pult.EQ_1_0_0_Win_vst3.zip",
+            "downloads": 1631
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 2688
       }
-    }
+    },
+    "downloads": 2688
   },
   "consint/panacea": {
     "slug": "consint/panacea",
@@ -58407,7 +58187,8 @@
             "type": "archive",
             "size": 3155473,
             "sha256": "a83e50d469fbcb36ed6b9167aefe9f403f112e829e5e85729e6a4e6c14752e7f",
-            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Linux_vst.zip"
+            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Linux_vst.zip",
+            "downloads": 2698
           },
           {
             "systems": [
@@ -58424,7 +58205,8 @@
             "type": "archive",
             "size": 4501023,
             "sha256": "6fc88a55523aa7f87e620f414245aedde7dc6069292c7c18607eab7e8dcedf34",
-            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst.zip"
+            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst.zip",
+            "downloads": 274
           },
           {
             "systems": [
@@ -58441,12 +58223,15 @@
             "type": "archive",
             "size": 4562417,
             "sha256": "32559f00e8d423a0968b6aec33711cff32fbd7e32f6f8415c23519d33e19851f",
-            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst3.zip"
+            "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst3.zip",
+            "downloads": 547
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 3519
       }
-    }
+    },
+    "downloads": 3519
   },
   "colinraab/modern-distortion-synth": {
     "slug": "colinraab/modern-distortion-synth",
@@ -58484,7 +58269,8 @@
             "type": "archive",
             "size": 2979797,
             "sha256": "0fd26983b50ca50c2da93afc88b7786cfd61932d9b31f153800aa511c3f2cd3c",
-            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.component.zip"
+            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.component.zip",
+            "downloads": 6
           },
           {
             "systems": [
@@ -58501,7 +58287,8 @@
             "type": "archive",
             "size": 2982425,
             "sha256": "011360f326764b188961f945692a53bfe0646a7f8999df259a88aead01ac48cc",
-            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.vst3.zip"
+            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.vst3.zip",
+            "downloads": 8
           },
           {
             "systems": [
@@ -58518,12 +58305,15 @@
             "type": "archive",
             "size": 3036816,
             "sha256": "befe9335a7eb1ababcecdc21b56764a39adeedbb946f5bfcd3149f85717a3a13",
-            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.zip"
+            "url": "https://github.com/colinraab/modern-distortion-synth/releases/download/beta/Capstone.zip",
+            "downloads": 4
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 18
       }
-    }
+    },
+    "downloads": 18
   },
   "clearly-broken-software/ninjas2": {
     "slug": "clearly-broken-software/ninjas2",
@@ -58563,7 +58353,8 @@
             "type": "archive",
             "size": 1437316,
             "sha256": "714c10fa2f6c0163b98c3186361f6ed673eb67b566d8e81284da3babff67f581",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip"
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip",
+            "downloads": 3478
           },
           {
             "systems": [
@@ -58581,7 +58372,8 @@
             "type": "archive",
             "size": 5123506,
             "sha256": "d0068e3eefb24265880702f2e11d8129f8b5acfd3a3a5d0faa9a6ecb136ac02c",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip"
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip",
+            "downloads": 841
           },
           {
             "systems": [
@@ -58599,12 +58391,15 @@
             "type": "archive",
             "size": 5988233,
             "sha256": "238725071586c29746f77ff205afcc407809f454ee9e6c5d9bde0362dc2e91a5",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip"
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip",
+            "downloads": 9896
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 14215
       }
-    }
+    },
+    "downloads": 14215
   },
   "clearly-broken-software/drops": {
     "slug": "clearly-broken-software/drops",
@@ -58643,12 +58438,15 @@
             "type": "archive",
             "size": 4131243,
             "sha256": "0cb3d4dfed087d68ad59c261d2440bd199e97a2803d4229d3614bf748abd1d4b",
-            "url": "https://github.com/clearly-broken-software/drops/releases/download/v1.0-beta.2/drops_binaries.zip"
+            "url": "https://github.com/clearly-broken-software/drops/releases/download/v1.0-beta.2/drops_binaries.zip",
+            "downloads": 584
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 584
       }
-    }
+    },
+    "downloads": 584
   },
   "cjitter/jcbtransient": {
     "slug": "cjitter/jcbtransient",
@@ -58687,12 +58485,15 @@
             "type": "installer",
             "size": 32719501,
             "sha256": "9a742290d54ee397480bad3269a75d0da396e0dd8169668550cd12576b7b0bab",
-            "url": "https://github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBTransient/releases/download/v1.0.1/JCBTransient-Installer.dmg",
+            "downloads": 34
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 34
       }
-    }
+    },
+    "downloads": 34
   },
   "cjitter/jcbreverb": {
     "slug": "cjitter/jcbreverb",
@@ -58731,12 +58532,15 @@
             "type": "installer",
             "size": 34589322,
             "sha256": "604d00333d5307a893c5dac4aab139027f62999543bba8765bd7b58b40b744cd",
-            "url": "https://github.com/cjitter/JCBReverb/releases/download/v1.0.2/JCBReverb-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBReverb/releases/download/v1.0.2/JCBReverb-Installer.dmg",
+            "downloads": 39
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 39
       }
-    }
+    },
+    "downloads": 39
   },
   "cjitter/jcbmaximizer": {
     "slug": "cjitter/jcbmaximizer",
@@ -58776,12 +58580,15 @@
             "type": "installer",
             "size": 31399131,
             "sha256": "c0d2ce489d628660f6678df404d2f7f1b56e38798c3b6068cc1d61d20184602f",
-            "url": "https://github.com/cjitter/JCBMaximizer/releases/download/v1.0.1/JCBMaximizer-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBMaximizer/releases/download/v1.0.1/JCBMaximizer-Installer.dmg",
+            "downloads": 39
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 39
       }
-    }
+    },
+    "downloads": 39
   },
   "cjitter/jcbimager": {
     "slug": "cjitter/jcbimager",
@@ -58821,12 +58628,15 @@
             "type": "installer",
             "size": 34029113,
             "sha256": "c971a665c770e20df4bc029f2356b82924cf85f35869f8be5661eb2a169f15ec",
-            "url": "https://github.com/cjitter/JCBImager/releases/download/v1.0.2/JCBImager-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBImager/releases/download/v1.0.2/JCBImager-Installer.dmg",
+            "downloads": 33
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 33
       }
-    }
+    },
+    "downloads": 33
   },
   "cjitter/jcbexpander": {
     "slug": "cjitter/jcbexpander",
@@ -58866,12 +58676,15 @@
             "type": "installer",
             "size": 32628014,
             "sha256": "4de58d154d68ffa150251f8739fcbfbbeb77fffa967693ab28f2a91f10c936e3",
-            "url": "https://github.com/cjitter/JCBExpander/releases/download/v1.0.1/JCBExpander-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBExpander/releases/download/v1.0.1/JCBExpander-Installer.dmg",
+            "downloads": 35
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 35
       }
-    }
+    },
+    "downloads": 35
   },
   "cjitter/jcbdistortion": {
     "slug": "cjitter/jcbdistortion",
@@ -58911,12 +58724,15 @@
             "type": "installer",
             "size": 35364750,
             "sha256": "3e51dfe0e52697e7dbcf52de4f48f8724a97d5d96d0e8422e39ae2cf7b76a730",
-            "url": "https://github.com/cjitter/JCBDistortion/releases/download/v1.0.1/JCBDistortion-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBDistortion/releases/download/v1.0.1/JCBDistortion-Installer.dmg",
+            "downloads": 32
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 32
       }
-    }
+    },
+    "downloads": 32
   },
   "cjitter/jcbcompressor": {
     "slug": "cjitter/jcbcompressor",
@@ -58955,12 +58771,15 @@
             "type": "installer",
             "size": 37729683,
             "sha256": "bf7318b65de74fbeed25b80be5f7d1e6422851a5c798b2cec37059c30235acef",
-            "url": "https://github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg"
+            "url": "https://github.com/cjitter/JCBCompressor/releases/download/v1.0.1/JCBCompressor-Installer.dmg",
+            "downloads": 33
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 33
       }
-    }
+    },
+    "downloads": 33
   },
   "chsh2/slowsampler2": {
     "slug": "chsh2/slowsampler2",
@@ -59000,7 +58819,8 @@
             "type": "archive",
             "size": 21314434,
             "sha256": "677445381dc091d27985420e68bcb34bbe98b7d6e56fc03e740513766ad3b364",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Linux_x86-64.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Linux_x86-64.zip",
+            "downloads": 58
           },
           {
             "systems": [
@@ -59018,7 +58838,8 @@
             "type": "archive",
             "size": 36985930,
             "sha256": "655f176fa4d72d8004c0490e042a4911bb9fe51dd24699554fa5c42f1bf19806",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Mac_Universal.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Mac_Universal.zip",
+            "downloads": 40
           },
           {
             "systems": [
@@ -59035,7 +58856,8 @@
             "type": "archive",
             "size": 18663983,
             "sha256": "3c797a3578fbcaa326b221ddf2fd0ccd7c049b6e59c3ddc2b120ec7e734ebca2",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Windows_x86-64.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2FX_Windows_x86-64.zip",
+            "downloads": 227
           },
           {
             "systems": [
@@ -59052,7 +58874,8 @@
             "type": "archive",
             "size": 21313736,
             "sha256": "42c910d9fc87c60b82fef7ff979848e0c8d78ed7a4fa0d2e9e1ce934bcd77297",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Linux_x86-64.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Linux_x86-64.zip",
+            "downloads": 55
           },
           {
             "systems": [
@@ -59070,7 +58893,8 @@
             "type": "archive",
             "size": 36985071,
             "sha256": "565570650917aa7529ab1b0fe026f433e03fd7cb74f0e16b13a59537d73c6e84",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Mac_Universal.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Mac_Universal.zip",
+            "downloads": 67
           },
           {
             "systems": [
@@ -59087,12 +58911,15 @@
             "type": "archive",
             "size": 18662840,
             "sha256": "112f403bac03ac01db455dc4c684dbc286b2f61268ec358cbe4d70a5a25c0fe3",
-            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Windows_x86-64.zip"
+            "url": "https://github.com/chsh2/SlowSampler2/releases/download/v0.1/SlowSampler2_Windows_x86-64.zip",
+            "downloads": 220
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 667
       }
-    }
+    },
+    "downloads": 667
   },
   "christoskonstantas/htekdistortion": {
     "slug": "christoskonstantas/htekdistortion",
@@ -59129,10 +58956,12 @@
             "type": "archive",
             "size": 6517760,
             "sha256": "09b3d9163c7a3658bf20d66a98798442da76328c12295cbe7ed6a3235300989a",
-            "url": "https://github.com/ChristosKonstantas/HTekDistortion/releases/download/v0.1.1/HTekDistortion.vst3"
+            "url": "https://github.com/ChristosKonstantas/HTekDistortion/releases/download/v0.1.1/HTekDistortion.vst3",
+            "downloads": 22
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 22
       },
       "0.1.0": {
         "name": "HTek Distortion",
@@ -59165,12 +58994,15 @@
             "type": "archive",
             "size": 6517760,
             "sha256": "310323c6b3065544a26d86fe9e53efdcf0c6f95fa1d345c4f5164070d6cc8a0a",
-            "url": "https://github.com/ChristosKonstantas/HTekDistortion/releases/download/v0.1.0/HTekDistortion.vst3"
+            "url": "https://github.com/ChristosKonstantas/HTekDistortion/releases/download/v0.1.0/HTekDistortion.vst3",
+            "downloads": 3
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 3
       }
-    }
+    },
+    "downloads": 25
   },
   "chowdhury-dsp/chowtapemodel": {
     "slug": "chowdhury-dsp/chowtapemodel",
@@ -59212,7 +59044,8 @@
             "type": "installer",
             "size": 5112948,
             "sha256": "71aaae1c454ac83ac16b248d4cc99c12bf6d11452a87376fcb6b1e79060e3a5c",
-            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Linux-x64-2.11.4.deb"
+            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Linux-x64-2.11.4.deb",
+            "downloads": 12032
           },
           {
             "systems": [
@@ -59233,7 +59066,8 @@
             "type": "installer",
             "size": 28745196,
             "sha256": "9b37e2b6cb6c0a839ee9c65e1a958834ca647b3edfc4bd144115c483b4d64f82",
-            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Mac-2.11.4.dmg"
+            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Mac-2.11.4.dmg",
+            "downloads": 43810
           },
           {
             "systems": [
@@ -59252,12 +59086,15 @@
             "type": "installer",
             "size": 10646528,
             "sha256": "8ba6e91196067244837877d9ca4a8e4a1f5bfad60cf33fa699c8a5b41f1211bf",
-            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe"
+            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe",
+            "downloads": 75167
           }
         ],
-        "verified": false
+        "verified": false,
+        "downloads": 131009
       }
-    }
+    },
+    "downloads": 131009
   },
   "chowdhury-dsp/chowmultitool": {
     "slug": "chowdhury-dsp/chowmultitool",
@@ -59295,7 +59132,8 @@
             "type": "installer",
             "size": 11107512,
             "sha256": "69b6718b08a1072d1f27817dace1e07a689a2b8ce7cee9bc9530b107e2343803",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Linux-x64-1.1.0.deb"
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Linux-x64-1.1.0.deb",
+            "downloads": 6427
           },
           {
             "systems": [
@@ -59316,7 +59154,8 @@
             "type": "installer",
             "size": 30594689,
             "sha256": "d56bd047d8d833306890ebc05102f1d4da31045d1986982caf571c98cdf3f747",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Mac-1.1.0.dmg"
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Mac-1.1.0.dmg",
+            "downloads": 12703
           },
           {
             "systems": [
@@ -59334,12 +59173,15 @@
             "type": "installer",
             "size": 7437272,
             "sha256": "0ed347e15d244f2a115e0ecbfc219dbca1dd666ec371292d6a8c56f6deaaffbb",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Win-64bit-1.1.0.exe"
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Win-64bit-1.1.0.exe",
+            "downloads": 24087
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 43217
       }
-    }
+    },
+    "downloads": 43217
   },
   "chowdhury-dsp/chowmatrix": {
     "slug": "chowdhury-dsp/chowmatrix",
@@ -59380,7 +59222,8 @@
             "type": "installer",
             "size": 2990012,
             "sha256": "332749bba2fcfefeb68c105b9f55fd71aa7a8bfb524f592cbb68cc6c0581a767",
-            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Linux-x64-1.3.0.deb"
+            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Linux-x64-1.3.0.deb",
+            "downloads": 7942
           },
           {
             "systems": [
@@ -59401,7 +59244,8 @@
             "type": "installer",
             "size": 17091478,
             "sha256": "11705e4cfb023525e8b6830fb29feb046eac05688428a12a8fdad48dc9a9fdcf",
-            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg"
+            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg",
+            "downloads": 22567
           },
           {
             "systems": [
@@ -59420,12 +59264,15 @@
             "type": "installer",
             "size": 7958887,
             "sha256": "b1e2451ae66362bf82112e77fccc48a1233780b6cbfb58fe1a588b17a77456c5",
-            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Win-1.3.0.exe"
+            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Win-1.3.0.exe",
+            "downloads": 39045
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 69554
       }
-    }
+    },
+    "downloads": 69554
   },
   "chowdhury-dsp/chowkick": {
     "slug": "chowdhury-dsp/chowkick",
@@ -59464,7 +59311,8 @@
             "type": "installer",
             "size": 4371620,
             "sha256": "2c1328c65bd4af1c188f96d088d71527eccbdc5c434cafe57c8352f53969bb2f",
-            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Linux-x64-1.2.0.deb"
+            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Linux-x64-1.2.0.deb",
+            "downloads": 5806
           },
           {
             "systems": [
@@ -59485,7 +59333,8 @@
             "type": "installer",
             "size": 18907522,
             "sha256": "de1833ac2bfd7f9d74ba61cb64f3fb7c600de348cba6b46d9c05c8df14d158f7",
-            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg"
+            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Mac-1.2.0.dmg",
+            "downloads": 10958
           },
           {
             "systems": [
@@ -59503,7 +59352,8 @@
             "type": "installer",
             "size": 5310718,
             "sha256": "366c6f82dfa77d4ef89f168aab34153e01c8be3c0d737815fae4257ca75b870d",
-            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Win-32bit-1.2.0.exe"
+            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Win-32bit-1.2.0.exe",
+            "downloads": 1268
           },
           {
             "systems": [
@@ -59521,12 +59371,15 @@
             "type": "installer",
             "size": 5791948,
             "sha256": "d136b3938111a118d64e1dfc01f6b153a8c3ee5641001aed31b42cb033616c82",
-            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Win-64bit-1.2.0.exe"
+            "url": "https://github.com/Chowdhury-DSP/ChowKick/releases/download/v1.2.0/ChowKick-Win-64bit-1.2.0.exe",
+            "downloads": 20841
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 38873
       }
-    }
+    },
+    "downloads": 38873
   },
   "chowdhury-dsp/chow": {
     "slug": "chowdhury-dsp/chow",
@@ -59567,7 +59420,8 @@
             "type": "archive",
             "size": 2029118,
             "sha256": "5e2510d6794e308169b6fab3d0874845d608dd66447d78b9ed9a643d0ac012e5",
-            "url": "https://github.com/Chowdhury-DSP/CHOW/releases/download/1.0.0/CHOW-mac.zip"
+            "url": "https://github.com/Chowdhury-DSP/CHOW/releases/download/1.0.0/CHOW-mac.zip",
+            "downloads": 288
           },
           {
             "systems": [
@@ -59586,12 +59440,15 @@
             "type": "archive",
             "size": 5443871,
             "sha256": "ffc3a8fad2e6044467cc413ec2929d6f8ff4c29dc3a12ab5828c14ec09a55f80",
-            "url": "https://github.com/Chowdhury-DSP/CHOW/releases/download/1.0.0/CHOW-win.zip"
+            "url": "https://github.com/Chowdhury-DSP/CHOW/releases/download/1.0.0/CHOW-win.zip",
+            "downloads": 915
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 1203
       }
-    }
+    },
+    "downloads": 1203
   },
   "chowdhury-dsp/byod": {
     "slug": "chowdhury-dsp/byod",
@@ -59630,7 +59487,8 @@
             "type": "installer",
             "size": 22194032,
             "sha256": "c1803ae57b717bab04ef2072c10284bcb7d44fbe352d42645075b0c6875c9aeb",
-            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb"
+            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb",
+            "downloads": 8205
           },
           {
             "systems": [
@@ -59650,7 +59508,8 @@
             "type": "installer",
             "size": 89127908,
             "sha256": "997a0508b00a583d8563eb0e330c7e318fe43e7f4f3b06ba3d389221aeb7254a",
-            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg"
+            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg",
+            "downloads": 8966
           },
           {
             "systems": [
@@ -59668,12 +59527,15 @@
             "type": "installer",
             "size": 26404896,
             "sha256": "a53fb65cedf90f7673e21ac2d12f5b0778f003ae7f2e34e6c4301854a738c36c",
-            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe"
+            "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe",
+            "downloads": 19387
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 36558
       }
-    }
+    },
+    "downloads": 36558
   },
   "chmod666music/drumcloud": {
     "slug": "chmod666music/drumcloud",
@@ -59711,7 +59573,8 @@
             "type": "archive",
             "size": 282758,
             "sha256": "d257abf00dce83e2925f4804faf55c4a601fbbf1f5035c8a5aad48765182922f",
-            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-CLAP-Linux-v1.8.zip"
+            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-CLAP-Linux-v1.8.zip",
+            "downloads": 17
           },
           {
             "systems": [
@@ -59728,7 +59591,8 @@
             "type": "archive",
             "size": 305191,
             "sha256": "ca4e1bf2cf19b28cc822bc20c05ab339d8aee9c74c806641ab48f546f9d195a4",
-            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-LV2-Linux-v1.8.zip"
+            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-LV2-Linux-v1.8.zip",
+            "downloads": 16
           },
           {
             "systems": [
@@ -59745,7 +59609,8 @@
             "type": "archive",
             "size": 277542,
             "sha256": "27a09a0321f578f15f17b78889c30f5b0e399f4fdab6f06c5fa9718c316ab72f",
-            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-VST2-Linux-v1.8.zip"
+            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-VST2-Linux-v1.8.zip",
+            "downloads": 10
           },
           {
             "systems": [
@@ -59762,12 +59627,15 @@
             "type": "archive",
             "size": 309411,
             "sha256": "9dd1d9dccb99ee18dd8546305ba92c6f3fcd7eeb15ec00d635067f93998fc8ad",
-            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-VST3-Linux-v1.8.zip"
+            "url": "https://github.com/Chmod666music/DPF/releases/download/v1.8/DrumCloud-Fuimadane-VST3-Linux-v1.8.zip",
+            "downloads": 15
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 58
       }
-    }
+    },
+    "downloads": 58
   },
   "cannerycoders/fluidsynth.clap": {
     "slug": "cannerycoders/fluidsynth.clap",
@@ -59803,7 +59671,8 @@
             "type": "installer",
             "size": 773471,
             "sha256": "38bd8a3d969f495ea1da1f27b2b4749e54b1cbc3f5ab73d752860d0485d3c030",
-            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.clang-arm64-darwin.dmg"
+            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.clang-arm64-darwin.dmg",
+            "downloads": 31
           },
           {
             "systems": [
@@ -59820,7 +59689,8 @@
             "type": "archive",
             "size": 1085329,
             "sha256": "85364abaf82b0a70750a63f7bcf298fc0161d3ba9df063c14ac51ac15cf2591e",
-            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.gcc83-x64-linux.zip"
+            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.gcc83-x64-linux.zip",
+            "downloads": 187
           },
           {
             "systems": [
@@ -59837,12 +59707,15 @@
             "type": "archive",
             "size": 2799867,
             "sha256": "2da84ddd1f086fac1167c3d5df5960f605788216e3bb8a90e65867314ac00f87",
-            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.vs22-x86_64-win32.zip"
+            "url": "https://github.com/cannerycoders/fluidsynth.clap/releases/download/v0.2.1/FluidSynth.clap.vs22-x86_64-win32.zip",
+            "downloads": 95
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 313
       }
-    }
+    },
+    "downloads": 313
   },
   "calgoheen/cstop": {
     "slug": "calgoheen/cstop",
@@ -59878,7 +59751,8 @@
             "type": "installer",
             "size": 5907258,
             "sha256": "c77826b297c8a232de1e441adbd139054614b35bd400f4ab5e8fa1eeda56994f",
-            "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.exe"
+            "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.exe",
+            "downloads": 316
           },
           {
             "systems": [
@@ -59898,12 +59772,15 @@
             "type": "installer",
             "size": 10668713,
             "sha256": "ea1a582b6999943da7a60251c554961e7e18f1a55d1aa3c7baec8d8d49766e57",
-            "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.pkg"
+            "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.pkg",
+            "downloads": 226
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 542
       }
-    }
+    },
+    "downloads": 542
   },
   "calgoheen/crasshhfy": {
     "slug": "calgoheen/crasshhfy",
@@ -59942,12 +59819,15 @@
             "type": "installer",
             "size": 411410770,
             "sha256": "3460bf7b422062e8f506b7e1978bc8ff736b619ad46766797a9ac6a24212ea06",
-            "url": "https://github.com/calgoheen/crasshhfy/releases/download/v1.0.0/CRASSHHFY.pkg"
+            "url": "https://github.com/calgoheen/crasshhfy/releases/download/v1.0.0/CRASSHHFY.pkg",
+            "downloads": 62
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 62
       }
-    }
+    },
+    "downloads": 62
   },
   "calgoheen/cphaser": {
     "slug": "calgoheen/cphaser",
@@ -59984,7 +59864,8 @@
             "type": "installer",
             "size": 4844170,
             "sha256": "022cbcac36a1abdc54e555c0ba25f18a233cc18a542e61f9daf715e37aedbdd4",
-            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.exe"
+            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.exe",
+            "downloads": 15
           },
           {
             "systems": [
@@ -60004,12 +59885,15 @@
             "type": "installer",
             "size": 11060324,
             "sha256": "740377526c69ed5ee16eef3cc5ba1e2a72e4977b1a8d99f440c5a420531f9317",
-            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.pkg"
+            "url": "https://github.com/calgoheen/cPhaser/releases/download/1.0.1/cPhaser.v1.0.1.pkg",
+            "downloads": 42
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 57
       }
-    }
+    },
+    "downloads": 57
   },
   "calgoheen/cflanger": {
     "slug": "calgoheen/cflanger",
@@ -60046,7 +59930,8 @@
             "type": "installer",
             "size": 4845637,
             "sha256": "448de5303fa7214165ddd0cffb1a86c877f7c84a829d2aa9d58f78d9c383640f",
-            "url": "https://github.com/calgoheen/cFlanger/releases/download/1.0.1/cFlanger.v1.0.1.exe"
+            "url": "https://github.com/calgoheen/cFlanger/releases/download/1.0.1/cFlanger.v1.0.1.exe",
+            "downloads": 22
           },
           {
             "systems": [
@@ -60066,12 +59951,15 @@
             "type": "installer",
             "size": 11069369,
             "sha256": "f141b790c16f3a1ac6aa8c3a72867c51dd7410197d5895b55406b379ca6f49c8",
-            "url": "https://github.com/calgoheen/cFlanger/releases/download/1.0.1/cFlanger.v1.0.1.pkg"
+            "url": "https://github.com/calgoheen/cFlanger/releases/download/1.0.1/cFlanger.v1.0.1.pkg",
+            "downloads": 46
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 68
       }
-    }
+    },
+    "downloads": 68
   },
   "butchwarns/utilities": {
     "slug": "butchwarns/utilities",
@@ -60109,12 +59997,15 @@
             "type": "archive",
             "size": 7438908,
             "sha256": "bd6ef58a721b7e91fd4cb432aed478b771c6ff46e3c69d3636cf61dc3b72c6c1",
-            "url": "https://github.com/butchwarns/utilities/releases/download/v0.1.2/utilities_mac.zip"
+            "url": "https://github.com/butchwarns/utilities/releases/download/v0.1.2/utilities_mac.zip",
+            "downloads": 30
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 30
       }
-    }
+    },
+    "downloads": 30
   },
   "bsutherland/juceoplvsti": {
     "slug": "bsutherland/juceoplvsti",
