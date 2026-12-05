@@ -446,6 +446,23 @@ For reference on all allowed file fields and format values:
 
 Once validation passes with no errors, proceed to step 3.
 
+### Reading VirusTotal results
+
+Scan results appear in the VirusTotal Report comment on each PR. The number of flags alone does not decide anything: look at which file was flagged and what the engines call it.
+
+| Result                                                                                                                                        | Typical examples                                                                                                                                                    | Action                                               |
+| :-------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------- |
+| **Expected noise**: unsigned Windows binary (`.exe`, `.msi`, `.dll`, or a zip of them) with only generic, heuristic or machine-learning names | `APEX: Malicious`, `Trapmine: ...ml.score`, `DeepInstinct: MALICIOUS`, `Cylance: Unsafe`, `Bkav: W32.Malware.<hex>`, `Skyhigh: BehavesLike...`, names ending `-gen` | Not a blocker. Mention it in the PR for the reviewer |
+| **Hold**: several engines agree on a named threat or exploit                                                                                  | `ELF:GetShell-EE [Expl]`, `EXP/LINUX.GetShell.EE`, `Exploit.LINUX.GetShell`                                                                                         | Do not recommend merging                             |
+| **Hold**: Linux or macOS file with more than one flag                                                                                         | The unsigned Windows explanation does not apply                                                                                                                     | Do not recommend merging                             |
+| **Unclear**: anything else                                                                                                                    | A single flag on a Linux or macOS file                                                                                                                              | Ask the reviewer                                     |
+
+- Judge each file separately. A clean Windows build says nothing about a flagged Linux build from the same release.
+- Count engine families, not rows: Avast and AVG share an engine, so their matching names are one opinion.
+- `not scanned` and `pending` are not clean results. Say how many files have no result.
+- Re-read the report before summarising it. Scans can finish after the PR checks do.
+- Never call a held detection a false positive without evidence. For `GetShell` on Linux JUCE plugins, importing `socket`, `connect`, `execv`, `system` and `/bin/sh` does not explain the detection either way: many JUCE plugins already in the registry import the same set.
+
 ## 3. Validate Changes
 
 Run the check command which will run code formatting, linting, tests and build commands to validate the changes:
