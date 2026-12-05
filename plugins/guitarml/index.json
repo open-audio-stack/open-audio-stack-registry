@@ -358,6 +358,96 @@
     },
     "downloads": 27209
   },
+  "guitarml/princepedal": {
+    "slug": "guitarml/princepedal",
+    "version": "1.0.0",
+    "versions": {
+      "1.0.0": {
+        "name": "Prince",
+        "author": "GuitarML",
+        "description": "Prince of Tone style overdrive, boost and distortion pedal, modelled with neural networks.",
+        "license": "gpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Guitar",
+          "Overdrive",
+          "Distortion",
+          "Boost",
+          "Neural Network",
+          "Prince Of Tone",
+          "Emulation"
+        ],
+        "url": "https://github.com/GuitarML/PrincePedal",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/guitarml/princepedal/princepedal.jpg",
+        "date": "2022-12-31T14:15:51Z",
+        "changes": "- Initial release with three neural models conditioned on the gain and tone knobs.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "aax"
+            ],
+            "type": "installer",
+            "size": 46616309,
+            "sha256": "f778931ebc51c3310037d3e12a25cc1af7493ae437357c07bbacfc373ce39f83",
+            "url": "https://github.com/GuitarML/PrincePedal/releases/download/v1.0/Install-Prince-v1.0-Mac.dmg",
+            "downloads": 2038
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 17242184,
+            "sha256": "87b674405eea2931b4e5ea8287a2632baad5dad56ea7eeee57fe5fc1b8df6861",
+            "url": "https://github.com/GuitarML/PrincePedal/releases/download/v1.0/Prince-Linux-x64-1.0.deb",
+            "downloads": 1783
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "aax"
+            ],
+            "type": "installer",
+            "size": 20010631,
+            "sha256": "7d720d18312a03a40036d840fa928f684a8f4517876706a507eb7deb8b96294c",
+            "url": "https://github.com/GuitarML/PrincePedal/releases/download/v1.0/Prince-Win-1.0.0.exe",
+            "downloads": 4084
+          }
+        ],
+        "verified": true,
+        "downloads": 7905
+      }
+    },
+    "downloads": 7905
+  },
   "guitarml/chameleon": {
     "slug": "guitarml/chameleon",
     "version": "1.2.0",
