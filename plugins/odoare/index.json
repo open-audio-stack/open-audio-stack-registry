@@ -116,6 +116,118 @@
     },
     "downloads": 210
   },
+  "odoare/mango": {
+    "slug": "odoare/mango",
+    "version": "0.2.1",
+    "versions": {
+      "0.2.1": {
+        "name": "Mango",
+        "author": "Olivier Doaré",
+        "description": "Modular sound glitcher: a step sequencer of up to eight lanes, each driving one effect, with seeded randomness and MIDI input.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Glitch",
+          "Sequencer",
+          "Multi Effect",
+          "Delay",
+          "Granular"
+        ],
+        "url": "https://github.com/odoare/mango",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/mango/mango.jpg",
+        "date": "2026-11-29T09:19:07Z",
+        "changes": "- Added CLAP format.\n- Added FxmeNet support.\n- Window shows the exact build version.\n- Built with JUCE 9.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 20097411,
+            "sha256": "beee48423ddbecf349a55ba2f5f200fbdf1361a25351864b381a6430cba3805e",
+            "url": "https://github.com/odoare/Mango/releases/download/v0.2.1/Mango-Linux-x86_64.zip",
+            "downloads": 35
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "app"
+            ],
+            "type": "archive",
+            "size": 35403363,
+            "sha256": "41c1bed215a16a050ddad7273f5d88cfb858e6d354b473731276c380396b9b43",
+            "url": "https://github.com/odoare/Mango/releases/download/v0.2.1/Mango-macOS-universal.zip",
+            "downloads": 29
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap"
+            ],
+            "type": "installer",
+            "size": 26645681,
+            "sha256": "a86a2c40bf4b7eb24a512e292f4242ccacb6ad9068107d09b2f192adb8554391",
+            "url": "https://github.com/odoare/Mango/releases/download/v0.2.1/Mango-macOS.pkg",
+            "downloads": 18
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 12406602,
+            "sha256": "60388ae9ef4c059e05b1fd67051667866b82a3b7ff4de3d0c5203947544e79b5",
+            "url": "https://github.com/odoare/Mango/releases/download/v0.2.1/Mango-Windows-x86_64.zip",
+            "downloads": 46
+          }
+        ],
+        "verified": true,
+        "downloads": 128
+      }
+    },
+    "downloads": 128
+  },
   "odoare/fxmesampler": {
     "slug": "odoare/fxmesampler",
     "version": "0.2.0",
