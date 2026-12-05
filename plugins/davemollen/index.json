@@ -4723,7 +4723,8 @@
             "type": "archive",
             "size": 21358661,
             "sha256": "1daa24f09ffbd87f4e936af852a4f3a0819f7e002ae4a1764453793b4eece6d6",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-macos.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-macos.zip",
+            "downloads": 33
           },
           {
             "systems": [
@@ -4740,7 +4741,8 @@
             "type": "archive",
             "size": 941346,
             "sha256": "4329c28c03977fb2bf95e239b1f7e4349337b1ee78e8a3b5d2b8057faaea21ce",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduo-new.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduo-new.zip",
+            "downloads": 18
           },
           {
             "systems": [
@@ -4757,7 +4759,8 @@
             "type": "archive",
             "size": 929500,
             "sha256": "58132a49384afec103c21b83f91675140104e5958000ced591caf78636c012a9",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduox-new.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-modduox-new.zip",
+            "downloads": 18
           },
           {
             "systems": [
@@ -4774,7 +4777,8 @@
             "type": "archive",
             "size": 929156,
             "sha256": "d9f7221476ba35077db7cfa3b2c021d5d3e817185b4363906405bd32b2c25534",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-moddwarf-new.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-moddwarf-new.zip",
+            "downloads": 20
           },
           {
             "systems": [
@@ -4793,7 +4797,8 @@
             "type": "archive",
             "size": 8022646,
             "sha256": "91a3dfd9f2d6893e9d285196502015420e3fc1f8025628a0b53b74c42eac22a3",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-ubuntu.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-ubuntu.zip",
+            "downloads": 39
           },
           {
             "systems": [
@@ -4812,10 +4817,12 @@
             "type": "archive",
             "size": 7388989,
             "sha256": "af8bef6be18fa2e76561ff7b886b7737f253b3c08655a38368f8c768c9df7f83",
-            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-windows.zip"
+            "url": "https://github.com/davemollen/dm-BigMuff/releases/download/v0.0.9/dm-BigMuff-windows.zip",
+            "downloads": 43
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 171
       },
       "0.0.8": {
         "name": "dm-BigMuff",
@@ -4954,6 +4961,6 @@
         "downloads": 220
       }
     },
-    "downloads": 220
+    "downloads": 391
   }
 }
