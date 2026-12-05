@@ -40,6 +40,11 @@
     "name": "Tarball (alt)"
   },
   {
+    "description": "Compressed archive format using xz compression, common on Linux.",
+    "value": "xz",
+    "name": "Tarball (xz)"
+  },
+  {
     "description": "Installer format for Windows.",
     "value": "msi",
     "name": "Windows installer"
