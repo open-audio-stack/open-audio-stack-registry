@@ -1,0 +1,47 @@
+{
+  "name": "Gunshot",
+  "author": "soerenbnoergaard",
+  "description": "Convolution reverb plugin that loads impulse responses, with wet and dry volume and high-pass and low-pass filtering.",
+  "license": "mit",
+  "type": "effect",
+  "tags": [
+    "Effect",
+    "Reverb",
+    "Convolution"
+  ],
+  "url": "https://github.com/soerenbnoergaard/gunshot",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/soerenbnoergaard/gunshot/gunshot.jpg",
+  "date": "2020-04-25T15:26:37Z",
+  "changes": "- Added controls to adjust basic parameters\n- Improved performance",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "mac"
+        },
+        {
+          "type": "win"
+        },
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "lv2",
+        "vst",
+        "so",
+        "dll"
+      ],
+      "type": "archive",
+      "size": 15204163,
+      "sha256": "77a460172c2a46dfbac46e0f74b3700627db38cda81ba6db68bc31a67c0c94ff",
+      "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip",
+      "downloads": 165
+    }
+  ],
+  "verified": true,
+  "downloads": 165
+}
