@@ -44,7 +44,7 @@
     "metadata"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "devDependencies": {
     "@eslint/js": "^9.31.0",
@@ -63,7 +63,7 @@
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "@open-audio-stack/core": "^0.1.61",
+    "@open-audio-stack/core": "^0.1.63",
     "chalk": "^5.3.0",
     "js-yaml": "^4.1.0"
   },
