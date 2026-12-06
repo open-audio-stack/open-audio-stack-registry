@@ -1,0 +1,156 @@
+{
+  "name": "Open Audio Analyzer",
+  "author": "Jonas Grunau",
+  "description": "Loudness and spectrum analyzer with a standalone app and a headless meter plugin that reports from the DAW. Uses a C measurement engine.",
+  "license": "gpl-3.0",
+  "type": "tool",
+  "tags": [
+    "Analyzer",
+    "Loudness",
+    "Spectrum",
+    "Metering",
+    "EBU R128"
+  ],
+  "url": "https://github.com/JonasGrunau/open_audio_analyzer",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/jonasgrunau/open-audio-analyzer/open-audio-analyzer.jpg",
+  "date": "2026-10-05T18:41:03Z",
+  "changes": "v0.16.0 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 2466477,
+      "sha256": "e2c0e9121f25436c0915bbef86d8378770c7f61e0270a18320f2ba84f9662561",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/oaa-plugin-Linux.tar.gz",
+      "downloads": 90
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "aax"
+      ],
+      "type": "archive",
+      "size": 11758924,
+      "sha256": "318026c143e1af9abeef4ce6ec0cb34482d1a76b62993d046ddff9fa4f3f48d7",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/oaa-plugin-macOS.tar.gz",
+      "downloads": 63
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "aax"
+      ],
+      "type": "archive",
+      "size": 5805238,
+      "sha256": "987b5df5f65163340c214f49d69033d526f14c85492991f7deafa795e133a957",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/oaa-plugin-Windows.zip",
+      "downloads": 99
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "elf"
+      ],
+      "type": "archive",
+      "size": 14119164,
+      "sha256": "ba6b45dbe39156074288165dfc90b361e73573beae1996267273e25c4cb86f2d",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/Open.Audio.Analyzer-0.16.0-linux-x86_64.tar.gz",
+      "downloads": 107
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "aax",
+        "app"
+      ],
+      "type": "installer",
+      "size": 29061950,
+      "sha256": "a0d05ab90bb1eae799ed68580221c734a4086a4e50a92b071a44d99f1dd41e52",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/Open.Audio.Analyzer-0.16.0-macos.pkg",
+      "downloads": 182
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "exe"
+      ],
+      "type": "installer",
+      "size": 13629539,
+      "sha256": "cdfe3a90eb5112546e1ae86b4fbe4a75e401e4d923d06cf4b0ba80f0a8125f24",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/Open.Audio.Analyzer-0.16.0-windows-x64.exe",
+      "downloads": 319
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "elf"
+      ],
+      "type": "archive",
+      "size": 11883712,
+      "sha256": "f6134d46ed601a0d34c94e17a92425d66b55393f0e5e111a4d87a9a3e4c82c8f",
+      "url": "https://github.com/JonasGrunau/open_audio_analyzer/releases/download/v0.16.0/Open.Audio.Analyzer-0.16.0-x86_64.AppImage",
+      "downloads": 88
+    }
+  ],
+  "verified": true,
+  "downloads": 948
+}
