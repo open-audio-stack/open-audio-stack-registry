@@ -1,0 +1,22 @@
+name: Luppp
+author: OpenAV
+description: Live performance looping tool created by OpenAV Productions.
+license: gpl-3.0
+type: tool
+tags:
+  - Looper
+  - Live Performance
+  - Linux
+url: https://github.com/openAVproductions/openAV-Luppp
+image: https://open-audio-stack.github.io/open-audio-stack-registry/apps/openavproductions/openav-luppp/openav-luppp.jpg
+date: '2019-04-15T20:16:24Z'
+changes: Luppp release 1.2.1 AppImage build.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    type: archive
+    size: 6148040
+    sha256: 2871f8d81bcec3fa4d918eea1d3de1221ce6a74b3b6eebce185cb0d0de939dc8
+    url: https://github.com/openAVproductions/openAV-Luppp/releases/download/release-1.2.1/Luppp-3d3ac0a-x86_64.AppImage
