@@ -105,6 +105,24 @@
       ]
     }
   },
+  "robclouth/noise-canvas": {
+    "1.0.3": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires manual installation steps, consider .deb and .rpm instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        }
+      ]
+    }
+  },
   "rikorose/deepfilternet": {
     "0.5.6": {
       "recs": [
