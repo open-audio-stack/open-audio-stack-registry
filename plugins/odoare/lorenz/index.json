@@ -1,0 +1,99 @@
+{
+  "slug": "odoare/lorenz",
+  "version": "0.1.1",
+  "versions": {
+    "0.1.1": {
+      "name": "Lorenz",
+      "author": "Olivier Doaré",
+      "description": "Software synthesizer that generates sound by simulating a modified version of the Lorenz attractor, a chaotic system.",
+      "license": "lgpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "Synthesizer",
+        "Chaos",
+        "Experimental"
+      ],
+      "url": "https://github.com/odoare/Lorenz",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/lorenz/lorenz.jpg",
+      "date": "2025-10-18T17:45:57Z",
+      "changes": "- Reset plugin state more properly\r\n- Correctly use last version of fxme gui elements",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "so"
+          ],
+          "type": "archive",
+          "size": 3936661,
+          "sha256": "e6c1c50cec361022a4610609af879831353c4aa2e9fa5ca633bc4fb13b3b0935",
+          "url": "https://github.com/odoare/Lorenz/releases/download/0.1.1/Lorenz.0.1.1.LIN.x64.VST2.zip",
+          "downloads": 90
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 4175464,
+          "sha256": "270654cfa9eb11ab89c4270fdefeaa1d2de9d02a54287fe79db94e19794d67bf",
+          "url": "https://github.com/odoare/Lorenz/releases/download/0.1.1/Lorenz.0.1.1.LIN.x64.VST3.zip",
+          "downloads": 272
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "dll"
+          ],
+          "type": "archive",
+          "size": 2543937,
+          "sha256": "b2540fd9404fb2bcbcfbc64574bb45883b71c36cf881edafb94f061f33f62d63",
+          "url": "https://github.com/odoare/Lorenz/releases/download/0.1.1/Lorenz.0.1.1.WIN.x64.VST2.zip",
+          "downloads": 208
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 2611295,
+          "sha256": "fc3fab307f7ea49020d879e7a6b6f63214db9d79239c8f622008275200a3414a",
+          "url": "https://github.com/odoare/Lorenz/releases/download/0.1.1/Lorenz.0.1.1.WIN.x64.VST3.zip",
+          "downloads": 440
+        }
+      ],
+      "verified": true,
+      "downloads": 1010
+    }
+  },
+  "downloads": 1010
+}
