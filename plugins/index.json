@@ -39376,6 +39376,71 @@
     },
     "downloads": 594
   },
+  "juqasolutions/dub-delay-lite": {
+    "slug": "juqasolutions/dub-delay-lite",
+    "version": "1.0.2",
+    "versions": {
+      "1.0.2": {
+        "name": "Dub Delay Lite",
+        "author": "Juqa Solutions",
+        "description": "Free dub-style audio delay plugin from Juqa Solutions.",
+        "license": "apache-2.0",
+        "type": "effect",
+        "tags": [
+          "Effect",
+          "Delay",
+          "Dub"
+        ],
+        "url": "https://github.com/JuqaSolutions/Dub_Delay_Lite_Installers",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/juqasolutions/dub-delay-lite/dub-delay-lite.jpg",
+        "date": "2024-10-10T17:09:02Z",
+        "changes": "- Change support us link\n- Add installers for Windows and macOS\n",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "installer",
+            "size": 33829907,
+            "sha256": "896ff7e2f3a28d5e408611a3b0d7fc9be0bf35bf6ec19ff80ae4cf00dc418bc4",
+            "url": "https://github.com/JuqaSolutions/Dub_Delay_Lite_Installers/releases/download/v1.0.2/DubDelayLite-windows-v1.0.2.exe",
+            "downloads": 787
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component"
+            ],
+            "type": "installer",
+            "size": 132195159,
+            "sha256": "0a7ffd1ba7521a12aecc5869668cc15027d892b7e04418679b7704927542fc57",
+            "url": "https://github.com/JuqaSolutions/Dub_Delay_Lite_Installers/releases/download/v1.0.2/DubDelayLite_Installer-v1.0.2.pkg",
+            "downloads": 377
+          }
+        ],
+        "verified": true,
+        "downloads": 1164
+      }
+    },
+    "downloads": 1164
+  },
   "jun-murakami/zerolimit": {
     "slug": "jun-murakami/zerolimit",
     "version": "1.1.7",
