@@ -1,0 +1,34 @@
+{
+  "name": "LMTR",
+  "author": "Agrigolo",
+  "description": "A 16-track multitrack recorder for Linux, based on JACK. Supports LV2 plugins, MIDI learn, stem rendering and master mix export.",
+  "license": "gpl-3.0",
+  "type": "tool",
+  "tags": [
+    "Recorder",
+    "Multitrack",
+    "JACK",
+    "Linux"
+  ],
+  "url": "https://codeberg.org/agrigolo/LMTR",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/agrigolo/lmtr/lmtr.jpg",
+  "date": "2026-11-30T20:44:46.000Z",
+  "changes": "- Fix black tooltips on Gnome 50 dark theme\n- Add MIDI Learn on track and master volumes\n",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 27396600,
+      "sha256": "19031a80f3a71e29e04b5156c295122b53117a5ad6c435a6e6d7fb2bc01ec072",
+      "url": "https://codeberg.org/agrigolo/LMTR/releases/download/0.4.6/LMTR-0.4.6-x86_64.AppImage"
+    }
+  ],
+  "verified": false
+}
