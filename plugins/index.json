@@ -33,12 +33,15 @@
             "type": "installer",
             "size": 12623277,
             "sha256": "4f96261cfd628bab587b9ed80564207abb38e5980bcb449fff6999f9a00f5ff1",
-            "url": "https://github.com/zynaddsubfx/zynaddsubfx/releases/download/2.5.3-osx/ZynAddSubFx-2.5.3.dmg"
+            "url": "https://github.com/zynaddsubfx/zynaddsubfx/releases/download/2.5.3-osx/ZynAddSubFx-2.5.3.dmg",
+            "downloads": 806
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 806
       }
-    }
+    },
+    "downloads": 806
   },
   "zones-convolution/zones-client": {
     "slug": "zones-convolution/zones-client",
@@ -77,7 +80,8 @@
             "type": "installer",
             "size": 6085364,
             "sha256": "0d7979e3acc17665e3530417dad43b13034b511fd81df4b45e999dcc86632202",
-            "url": "https://github.com/zones-convolution/zones_client/releases/download/v1.0.5/Zones-arm64.pkg"
+            "url": "https://github.com/zones-convolution/zones_client/releases/download/v1.0.5/Zones-arm64.pkg",
+            "downloads": 134
           },
           {
             "systems": [
@@ -94,12 +98,15 @@
             "type": "installer",
             "size": 5330701,
             "sha256": "922dbdadb724935f139a4400405eea372ddaef03cb6bbde0f764b6ddbee59217",
-            "url": "https://github.com/zones-convolution/zones_client/releases/download/v1.0.5/Zones-v1.0.5-Windows.exe"
+            "url": "https://github.com/zones-convolution/zones_client/releases/download/v1.0.5/Zones-v1.0.5-Windows.exe",
+            "downloads": 244
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 378
       }
-    }
+    },
+    "downloads": 378
   },
   "zmann-org/zmann": {
     "slug": "zmann-org/zmann",
@@ -135,7 +142,8 @@
             "type": "archive",
             "size": 76353801,
             "sha256": "4b07516bc2074cf8ee3fd8677b35f7362b6be4fc20a25452c1967c64e9b391bd",
-            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Bells.zip"
+            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Bells.zip",
+            "downloads": 47
           },
           {
             "systems": [
@@ -152,7 +160,8 @@
             "type": "archive",
             "size": 78485504,
             "sha256": "34372d3404f244d33d6aa2e615c1e6bb52391dd736b6f32c997f98a2a4be2f5b",
-            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Bells.clap"
+            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Bells.clap",
+            "downloads": 22
           },
           {
             "systems": [
@@ -169,7 +178,8 @@
             "type": "archive",
             "size": 2355094,
             "sha256": "cd20b3bf45f1fa5c4b8d38b98468ec43c21dca74b53365cbe9d54ff7153c55ab",
-            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Orchestron.zip"
+            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Orchestron.zip",
+            "downloads": 45
           },
           {
             "systems": [
@@ -186,12 +196,15 @@
             "type": "archive",
             "size": 3017728,
             "sha256": "1c9cb404025e0b177c355fc8a5137a17139e42f48de3d721c7687f7edd5942a3",
-            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Orchestron.clap"
+            "url": "https://github.com/zmann-org/zmann/releases/download/2.0rc-1/Orchestron.clap",
+            "downloads": 20
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 134
       }
-    }
+    },
+    "downloads": 134
   },
   "zl-audio/zlwarm": {
     "slug": "zl-audio/zlwarm",
@@ -229,7 +242,8 @@
             "type": "installer",
             "size": 6115643,
             "sha256": "1219606cd0ed1e8b02eaac93041f2e70d9387bde6e669b395fa116f333da0632",
-            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.dmg"
+            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.dmg",
+            "downloads": 3650
           },
           {
             "systems": [
@@ -246,7 +260,8 @@
             "type": "installer",
             "size": 2707517,
             "sha256": "61713ffdeabbc87bf79b4f6070619282ceb5add98094ccbc758c383fd2ae4177",
-            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.exe"
+            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.exe",
+            "downloads": 4496
           },
           {
             "systems": [
@@ -263,12 +278,15 @@
             "type": "archive",
             "size": 14110770,
             "sha256": "1e37bde56287423e075360cb44159bee4498a139144ff3c65c6d4e85e5198ef4",
-            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.zip"
+            "url": "https://github.com/ZL-Audio/ZLWarm/releases/download/0.2.1/ZL.Warm-0.2.1.zip",
+            "downloads": 4163
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 12309
       }
-    }
+    },
+    "downloads": 12309
   },
   "zl-audio/zlsplitter": {
     "slug": "zl-audio/zlsplitter",
@@ -308,7 +326,8 @@
             "size": 5426960,
             "sha256": "db2117da6cab586fe3157f5081d0cc0fa1ea7839f4a2dfdbe7d524507af45804",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-arm64.zip",
+            "downloads": 58
           },
           {
             "systems": [
@@ -327,7 +346,8 @@
             "size": 5848894,
             "sha256": "843fd5439547f8ec0ab546348803e1402c515fd3ebba6fabe08f636e2397f22e",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64-AVX2.zip",
+            "downloads": 155
           },
           {
             "systems": [
@@ -346,7 +366,8 @@
             "size": 5582709,
             "sha256": "8fdc1d90f73a44301ab0709a3a2c59bd890975d798038d3dda25cb0b557fcf4d",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Linux-x86-64.zip",
+            "downloads": 116
           },
           {
             "systems": [
@@ -365,7 +386,8 @@
             "size": 5260634,
             "sha256": "4aad01333a37087fd910ecbbce0cc31b57d83005dfa552bead7afc8e730c9e72",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-arm64.dmg",
+            "downloads": 285
           },
           {
             "systems": [
@@ -384,7 +406,8 @@
             "size": 5868844,
             "sha256": "68c116aff419e445d01423cd0ae4b14f713bdeecfc929d23aa2b0336f3c497c5",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-macOS-x86-64.dmg",
+            "downloads": 128
           },
           {
             "systems": [
@@ -403,7 +426,8 @@
             "size": 5337088,
             "sha256": "707c4b6a07b407c97e9f0484f48e5d9abc0e7f90164f1cc175111e556281d1c6",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-arm64.msi",
+            "downloads": 90
           },
           {
             "systems": [
@@ -422,7 +446,8 @@
             "size": 5980160,
             "sha256": "397b34c97996894fa31f124e14281ca98ac88a6c602c425dfa4730710a699f89",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64-AVX2.msi",
+            "downloads": 521
           },
           {
             "systems": [
@@ -441,10 +466,12 @@
             "size": 5685248,
             "sha256": "3a7300b1289ea053fd9d69cd754dac16857fb848c0a790ad8de67b22eec6a071",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64.msi",
+            "downloads": 452
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 1805
       },
       "0.3.0": {
         "name": "ZL Splitter",
@@ -483,7 +510,8 @@
             "size": 5505594,
             "sha256": "3d8e5e60298a30073b12ca773ad522034392350aacd6d6c7ae045f63c93d4012",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Linux-arm.zip"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Linux-arm.zip",
+            "downloads": 159
           },
           {
             "systems": [
@@ -502,7 +530,8 @@
             "size": 8851204,
             "sha256": "52e856331ff7248fc9d1b1d348df2eb7827610eeb5406dc62826866cdafdb9a4",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Linux-x86.zip"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Linux-x86.zip",
+            "downloads": 890
           },
           {
             "systems": [
@@ -521,7 +550,8 @@
             "size": 5201749,
             "sha256": "3e971970de57f9dfa206a2e737ff2c9f149fd5d5b035fb121e6e986a0f23ed96",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-macOS-arm.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-macOS-arm.dmg",
+            "downloads": 1124
           },
           {
             "systems": [
@@ -540,7 +570,8 @@
             "size": 9183755,
             "sha256": "b90a439b47cc7587f68941677fdc1046c8c243ef8f675b6758b843f909eb4ea6",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-macOS-x86.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-macOS-x86.dmg",
+            "downloads": 505
           },
           {
             "systems": [
@@ -559,7 +590,8 @@
             "size": 5025792,
             "sha256": "d816072be93907ea8a844b47492b2a2b43ec240639685532900e395311d29837",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Windows-arm.msi"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Windows-arm.msi",
+            "downloads": 628
           },
           {
             "systems": [
@@ -578,12 +610,15 @@
             "size": 5566464,
             "sha256": "4ab477adc74626a6841c947c7bf0dc0598641c4f288161ecc8234acebc3f6a83",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Windows-x86.msi"
+            "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.3.0/ZL.Splitter-0.3.0-Windows-x86.msi",
+            "downloads": 3375
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 6681
       }
-    }
+    },
+    "downloads": 8486
   },
   "zl-audio/zlspectrumequalizer": {
     "slug": "zl-audio/zlspectrumequalizer",
@@ -624,7 +659,8 @@
             "size": 5785374,
             "sha256": "b0ae49ddfb1b17bdf904bd9f4000562590d2ab523010551fd78e512254a101a6",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-arm64.zip",
+            "downloads": 78
           },
           {
             "systems": [
@@ -643,7 +679,8 @@
             "size": 6283843,
             "sha256": "55b7d92cf5e2a380dda2111b805aeab694389fdefeefe8458f924530d8c8d5c6",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-x86-64-AVX2.zip",
+            "downloads": 318
           },
           {
             "systems": [
@@ -662,7 +699,8 @@
             "size": 6002928,
             "sha256": "886f2959b77902591c9d77463e39a10ed4ad8efed024ff9baed956233e3e31b5",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Linux-x86-64.zip",
+            "downloads": 265
           },
           {
             "systems": [
@@ -681,7 +719,8 @@
             "size": 5615636,
             "sha256": "1c98b6daacadd2b1d17ce41878e588cb176b01d739619b6f80cdf143c22aaf7d",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-macOS-arm64.dmg",
+            "downloads": 558
           },
           {
             "systems": [
@@ -700,7 +739,8 @@
             "size": 6418535,
             "sha256": "15287c827b850fabf73026facb06c5d02d830068f57026fc106562bc4573a3ce",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-macOS-x86-64.dmg",
+            "downloads": 230
           },
           {
             "systems": [
@@ -719,7 +759,8 @@
             "size": 5369856,
             "sha256": "edf55485b42bb1f58d8e9b26e7bbc59eedfe664cc0e19d5d8a398dec092e7679",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-arm64.msi",
+            "downloads": 129
           },
           {
             "systems": [
@@ -738,7 +779,8 @@
             "size": 5996544,
             "sha256": "e90eba606f11c00294c5b6e83c4713c30bd398dd632100108768e14b999ea9db",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-x86-64-AVX2.msi",
+            "downloads": 945
           },
           {
             "systems": [
@@ -757,12 +799,15 @@
             "size": 5787648,
             "sha256": "658d6ad75f0b52bf0fc8238b2c4a4485b332003ab2692be8dd57a445ac1c6947",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLSpectrumEqualizer/releases/download/0.1.1/ZL.Spectrum.Equalizer-0.1.1-Windows-x86-64.msi",
+            "downloads": 785
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 3308
       }
-    }
+    },
+    "downloads": 3308
   },
   "zl-audio/zllmatch": {
     "slug": "zl-audio/zllmatch",
@@ -801,7 +846,8 @@
             "type": "installer",
             "size": 5555427,
             "sha256": "99ba712300c0164117152a33ddc612e4d40f27b9f3dae5a21af7c12c52497420",
-            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.dmg"
+            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.dmg",
+            "downloads": 3589
           },
           {
             "systems": [
@@ -818,7 +864,8 @@
             "type": "installer",
             "size": 2596186,
             "sha256": "1295d9cd56b5bebe6167b6c2df1cd6bf2b8136bdf4bd76c492fdd5c7bc850a80",
-            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.exe"
+            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.exe",
+            "downloads": 4270
           },
           {
             "systems": [
@@ -835,12 +882,15 @@
             "type": "archive",
             "size": 12271944,
             "sha256": "c8b5deffe32a137fbd6d0113eba56fec2fa270bf3ff08a715cb16b43e634c6d5",
-            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.zip"
+            "url": "https://github.com/ZL-Audio/ZLLMatch/releases/download/v0.2.4/ZLLMatch-0.2.4.zip",
+            "downloads": 3982
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 11841
       }
-    }
+    },
+    "downloads": 11841
   },
   "zl-audio/zllmakeup": {
     "slug": "zl-audio/zllmakeup",
@@ -880,7 +930,8 @@
             "type": "installer",
             "size": 5618707,
             "sha256": "a868df21bf7cb5b7316afead0ecd525968267cd80a4fa80acc3050b06cb8cc9d",
-            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.dmg"
+            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.dmg",
+            "downloads": 3590
           },
           {
             "systems": [
@@ -897,7 +948,8 @@
             "type": "installer",
             "size": 2599526,
             "sha256": "37df74e6d0a5b8b7acd09ab6365901c710bb7fcd3e38218df6b3d19677a0dcac",
-            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.exe"
+            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.exe",
+            "downloads": 4239
           },
           {
             "systems": [
@@ -914,12 +966,15 @@
             "type": "archive",
             "size": 12239122,
             "sha256": "6038937cefa8cadb00b6fcb90cc03b5e1f17d9d4715e4ad315d70847ec05429a",
-            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.zip"
+            "url": "https://github.com/ZL-Audio/ZLLMakeup/releases/download/v0.2.7/ZLLMakeup-0.2.7.zip",
+            "downloads": 3929
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 11758
       }
-    }
+    },
+    "downloads": 11758
   },
   "zl-audio/zllimiter": {
     "slug": "zl-audio/zllimiter",
@@ -959,7 +1014,8 @@
             "size": 5280958,
             "sha256": "1d583e8b87f56688d2398c0222a3b0a3c75d9821b033ee1ebfbb776fbead2c84",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-arm64.zip",
+            "downloads": 53
           },
           {
             "systems": [
@@ -978,7 +1034,8 @@
             "size": 5681397,
             "sha256": "f2c08aa7253674053c32a81cc810e020ddb85e91f4472f0040230c85d83f2d3b",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-x86-64-AVX2.zip",
+            "downloads": 216
           },
           {
             "systems": [
@@ -997,7 +1054,8 @@
             "size": 5432344,
             "sha256": "93d046ab65e2c22a0a860eb344e7b42e45ce73131f404e6947edd4dc4b237388",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Linux-x86-64.zip",
+            "downloads": 168
           },
           {
             "systems": [
@@ -1016,7 +1074,8 @@
             "size": 5025617,
             "sha256": "557dab324f094b146215858910ce3081c5659e33f47d3b623066d865d1b6e275",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-macOS-arm64.dmg",
+            "downloads": 699
           },
           {
             "systems": [
@@ -1035,7 +1094,8 @@
             "size": 5668784,
             "sha256": "c62332b4c6d0ae2450721dd2614f47530524b77a0470d135bbd545796bf222f1",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-macOS-x86-64.dmg",
+            "downloads": 254
           },
           {
             "systems": [
@@ -1054,7 +1114,8 @@
             "size": 5230592,
             "sha256": "e9b5e235edb5ea7e2a9c827e1dcef81a47402dd6f381a310db82ad5e2a5ff2ae",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-arm64.msi",
+            "downloads": 117
           },
           {
             "systems": [
@@ -1073,7 +1134,8 @@
             "size": 5779456,
             "sha256": "c1fcbf5670cdecc649dee93dcbc4d49971f96496b1425e24bca61f49eccc5f7b",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-x86-64-AVX2.msi",
+            "downloads": 1096
           },
           {
             "systems": [
@@ -1092,12 +1154,15 @@
             "size": 5570560,
             "sha256": "c58ecd0afe2ab2d1040a1fc7c39bd667eb45acdc84ac752602fd2f7af0be1550",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLLimiter/releases/download/0.0.1/ZL.Limiter-0.0.1-Windows-x86-64.msi",
+            "downloads": 944
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 3547
       }
-    }
+    },
+    "downloads": 3547
   },
   "zl-audio/zlinflator": {
     "slug": "zl-audio/zlinflator",
@@ -1136,7 +1201,8 @@
             "type": "installer",
             "size": 5745863,
             "sha256": "2b58fb846a1fe2354a3ce51be4ce21bfcad6cb6e142dd41ebef4a234dfc702f3",
-            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.dmg"
+            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.dmg",
+            "downloads": 3779
           },
           {
             "systems": [
@@ -1153,7 +1219,8 @@
             "type": "installer",
             "size": 2623054,
             "sha256": "a9aa15c0ce65f0979f2c2744a37e8aee3346546cd416978e91cccff5cea9f6b1",
-            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.exe"
+            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.exe",
+            "downloads": 4706
           },
           {
             "systems": [
@@ -1170,12 +1237,15 @@
             "type": "archive",
             "size": 12419853,
             "sha256": "98592dc343427e238dca69096b59fd21deffc0de778bdbd8879a905683ec090b",
-            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.zip"
+            "url": "https://github.com/ZL-Audio/ZLInflator/releases/download/0.3.0/ZLInflator-0.3.0.zip",
+            "downloads": 4206
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 12691
       }
-    }
+    },
+    "downloads": 12691
   },
   "zl-audio/zlequalizer2": {
     "slug": "zl-audio/zlequalizer2",
@@ -1218,7 +1288,8 @@
             "size": 10354167,
             "sha256": "e389fa613e089fd83d28a9c9058a88f12ad2ccdda6a0d5d19927bf657dd0d857",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-arm64.zip",
+            "downloads": 371
           },
           {
             "systems": [
@@ -1238,7 +1309,8 @@
             "size": 11322441,
             "sha256": "d63d16b16cd20ff7d532165dbb7f76b4ad4e9899c94ce69659c3da01fed45cda",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-x86-64-AVX2.zip",
+            "downloads": 728
           },
           {
             "systems": [
@@ -1258,7 +1330,8 @@
             "size": 10850259,
             "sha256": "ba253ef4e608e5d6f72b2c341a7bc0d9c48b79e051806c2367d481814a4dc896",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Linux-x86-64.zip",
+            "downloads": 783
           },
           {
             "systems": [
@@ -1278,7 +1351,8 @@
             "size": 11194539,
             "sha256": "770167ead54bccdbac5ad3a2f6bc844013808247fa633c434f39140fef085c2d",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-macOS-arm64.dmg",
+            "downloads": 2575
           },
           {
             "systems": [
@@ -1298,7 +1372,8 @@
             "size": 12530783,
             "sha256": "2d7a44ec73f8a30bfcce022e14efb74ef5adf8bdc1bf7165b4289400453ce5b3",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-macOS-x86-64.dmg",
+            "downloads": 998
           },
           {
             "systems": [
@@ -1318,7 +1393,8 @@
             "size": 9003008,
             "sha256": "e07858759d30fb7a26d1950d099bf6eaa1d4b06eae38e1a1a3edf6a0dfa7194d",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-arm64.msi",
+            "downloads": 840
           },
           {
             "systems": [
@@ -1338,7 +1414,8 @@
             "size": 10309632,
             "sha256": "f0e8f444b05d7d4ebc163f584e28df32afce1bbc3cf65023f1008e1d6a7b5608",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-x86-64-AVX2.msi",
+            "downloads": 4051
           },
           {
             "systems": [
@@ -1358,10 +1435,12 @@
             "size": 9961472,
             "sha256": "4410231ca0f739bc73646006701ae6b64d553910b8abc969575e562dc1cf79b7",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-Windows-x86-64.msi",
+            "downloads": 4253
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 14599
       },
       "1.3.1": {
         "name": "ZL Equalizer 2",
@@ -1400,7 +1479,8 @@
             "size": 10255980,
             "sha256": "9a9c0a1ec5a6160f9811fa163687f8fec89218a6759f4564250932e2fee79d3e",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-arm64.zip",
+            "downloads": 273
           },
           {
             "systems": [
@@ -1420,7 +1500,8 @@
             "size": 11200659,
             "sha256": "f6638907703fa6b7ebeabeb4f37874781a94233060165ff2c13bf69b088f7a1e",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-x86-64-AVX2.zip",
+            "downloads": 551
           },
           {
             "systems": [
@@ -1440,7 +1521,8 @@
             "size": 10734404,
             "sha256": "40b2de10d636910ca418f314394aecdac9a7ce2cd6066f7d2eda27011f94f1b1",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Linux-x86-64.zip",
+            "downloads": 478
           },
           {
             "systems": [
@@ -1462,7 +1544,8 @@
             "size": 14492688,
             "sha256": "dba5b278c4c4ba70e58b90130cc4a828fbd7e90f26cc96d2d927821bd5ca7d1a",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-macOS-arm64.dmg",
+            "downloads": 3043
           },
           {
             "systems": [
@@ -1484,7 +1567,8 @@
             "size": 16299778,
             "sha256": "96f201059308717b38609249caca8cc7ddb74b3f6496812a90c743b45ca57ab9",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-macOS-x86-64.dmg",
+            "downloads": 706
           },
           {
             "systems": [
@@ -1503,7 +1587,8 @@
             "size": 8933376,
             "sha256": "75a820009b5ffdbbabc217a8a0e3a087f0913003cb2bc58b757c95a5d02ef046",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-arm64.msi",
+            "downloads": 664
           },
           {
             "systems": [
@@ -1522,7 +1607,8 @@
             "size": 13164544,
             "sha256": "cceb114ec04bab8f2810b4ebe7e7b93911f7525aff5fa9eb6593e7bbbc671dca",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-x86-64-AVX2.msi",
+            "downloads": 3063
           },
           {
             "systems": [
@@ -1541,10 +1627,12 @@
             "size": 12693504,
             "sha256": "cc514e2786d0218d5afc44d4e565d095e08607fbe6bbbfabbdb6bacfcac7259d",
             "attested": true,
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.3.1/ZL.Equalizer.2-1.3.1-Windows-x86-64.msi",
+            "downloads": 2930
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 11708
       },
       "1.2.2": {
         "name": "ZL Equalizer 2",
@@ -1582,7 +1670,8 @@
             ],
             "size": 9230313,
             "type": "archive",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-arm64.zip",
+            "downloads": 333
           },
           {
             "architectures": [
@@ -1601,7 +1690,8 @@
             ],
             "size": 10034620,
             "type": "archive",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-x86-64-AVX2.zip",
+            "downloads": 622
           },
           {
             "architectures": [
@@ -1620,7 +1710,8 @@
             ],
             "size": 9763297,
             "type": "archive",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Linux-x86-64.zip",
+            "downloads": 574
           },
           {
             "architectures": [
@@ -1641,7 +1732,8 @@
             ],
             "size": 13378811,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-macOS-arm64.dmg",
+            "downloads": 3060
           },
           {
             "architectures": [
@@ -1662,7 +1754,8 @@
             ],
             "size": 14968334,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-macOS-x86-64.dmg",
+            "downloads": 1068
           },
           {
             "architectures": [
@@ -1680,7 +1773,8 @@
             ],
             "size": 8196096,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-arm64.msi",
+            "downloads": 875
           },
           {
             "architectures": [
@@ -1698,7 +1792,8 @@
             ],
             "size": 11886592,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-x86-64-AVX2.msi",
+            "downloads": 4945
           },
           {
             "architectures": [
@@ -1716,10 +1811,12 @@
             ],
             "size": 11608064,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.2.2/ZL.Equalizer.2-1.2.2-Windows-x86-64.msi",
+            "downloads": 4861
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 16338
       },
       "1.1.0": {
         "name": "ZL Equalizer 2",
@@ -1752,7 +1849,8 @@
             ],
             "size": 17295648,
             "type": "archive",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Linux-x86.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Linux-x86.zip",
+            "downloads": 2564
           },
           {
             "architectures": [
@@ -1770,7 +1868,8 @@
             ],
             "size": 11547522,
             "type": "archive",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Linux-arm.zip"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Linux-arm.zip",
+            "downloads": 922
           },
           {
             "architectures": [
@@ -1789,7 +1888,8 @@
             ],
             "size": 22915912,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-macOS-x86.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-macOS-x86.dmg",
+            "downloads": 3786
           },
           {
             "architectures": [
@@ -1808,7 +1908,8 @@
             ],
             "size": 15238667,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-macOS-arm.dmg"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-macOS-arm.dmg",
+            "downloads": 6716
           },
           {
             "architectures": [
@@ -1827,7 +1928,8 @@
             ],
             "size": 11918930,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Windows-x86.exe"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Windows-x86.exe",
+            "downloads": 22916
           },
           {
             "architectures": [
@@ -1845,12 +1947,15 @@
             ],
             "size": 8247800,
             "type": "installer",
-            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Windows-arm.exe"
+            "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.1.0/ZL.Equalizer.2-1.1.0-Windows-arm.exe",
+            "downloads": 5094
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 41998
       }
-    }
+    },
+    "downloads": 84643
   },
   "zl-audio/zlcompressor": {
     "slug": "zl-audio/zlcompressor",
@@ -1888,7 +1993,8 @@
             "type": "archive",
             "size": 8676287,
             "sha256": "772c0db9b65c340dab24b3942c8e962a268befbe0a1bb1bb9927f33a59b1ca45",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-arm64.zip",
+            "downloads": 118
           },
           {
             "systems": [
@@ -1907,7 +2013,8 @@
             "type": "archive",
             "size": 9412291,
             "sha256": "998beb9aacb1e4f24075d1f0620279f84ba321901b775c99cdfe3554c869b4ed",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64-AVX2.zip",
+            "downloads": 432
           },
           {
             "systems": [
@@ -1926,7 +2033,8 @@
             "type": "archive",
             "size": 8943456,
             "sha256": "00d7201fc9643f7b7c49d9791d1e5fc73528835a5dba40a3866fd4a274767ae6",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Linux-x86-64.zip",
+            "downloads": 446
           },
           {
             "systems": [
@@ -1946,7 +2054,8 @@
             "type": "installer",
             "size": 12527352,
             "sha256": "7a38ed5a54aea2300ee430decbd261d5c6539573ff6e7d56071bc49ce3d6df0d",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-arm64.dmg",
+            "downloads": 1051
           },
           {
             "systems": [
@@ -1966,7 +2075,8 @@
             "type": "installer",
             "size": 14112081,
             "sha256": "f3398bf867c30713c20a3e295a1b204b7dee725c4bd33f9705b0a52ddc6b4e8e",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-macOS-x86-64.dmg",
+            "downloads": 318
           },
           {
             "systems": [
@@ -1986,7 +2096,8 @@
             "type": "installer",
             "size": 7806976,
             "sha256": "79b4d32dc792b50207634fe29d67208347837cabf326f7a2af7fcbfd2218eb36",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-arm64.msi",
+            "downloads": 210
           },
           {
             "systems": [
@@ -2006,7 +2117,8 @@
             "type": "installer",
             "size": 11366400,
             "sha256": "f77fc4b4c5ab11d5a500c5f39316df8b536748ad93cc8fffb56edeefd757e0fe",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64-AVX2.msi",
+            "downloads": 1688
           },
           {
             "systems": [
@@ -2026,10 +2138,12 @@
             "type": "installer",
             "size": 10944512,
             "sha256": "4e6e14da03cbd4513d890fac01889982e3cd96b2cdeb73678507a09b0c463f7f",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi",
+            "downloads": 1711
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 5974
       },
       "0.5.0": {
         "name": "ZL Compressor",
@@ -2063,7 +2177,8 @@
             "type": "archive",
             "size": 8015840,
             "sha256": "4ef0b09548e0dd62a49952202fac8b823d2f23f38e06a83fe546194d294b8270",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-arm64.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-arm64.zip",
+            "downloads": 98
           },
           {
             "systems": [
@@ -2082,7 +2197,8 @@
             "type": "archive",
             "size": 8628636,
             "sha256": "06db9694bf90f807e505853272484ea3a32043ace8ade2607013c28b96159734",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-x86-64-AVX2.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-x86-64-AVX2.zip",
+            "downloads": 461
           },
           {
             "systems": [
@@ -2101,7 +2217,8 @@
             "type": "archive",
             "size": 8401909,
             "sha256": "07600e4f95272223c7405b3142778a89c59516e2b4912be281635aac8c793902",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-x86-64.zip"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Linux-x86-64.zip",
+            "downloads": 689
           },
           {
             "systems": [
@@ -2121,7 +2238,8 @@
             "type": "installer",
             "size": 11435709,
             "sha256": "374f400e888b9de93adc145fbae079e4cf46ed8c72eeb9f43326d104134050d8",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-macOS-arm64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-macOS-arm64.dmg",
+            "downloads": 1002
           },
           {
             "systems": [
@@ -2141,7 +2259,8 @@
             "type": "installer",
             "size": 12756094,
             "sha256": "509a6086417603ce8f8980ccd71949d34aa685692d1da8997cf16f8bd5660e31",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-macOS-x86-64.dmg"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-macOS-x86-64.dmg",
+            "downloads": 465
           },
           {
             "systems": [
@@ -2161,7 +2280,8 @@
             "type": "installer",
             "size": 7200768,
             "sha256": "e853104638e3249908087b47210408f02496b00b1d2fc694147262fbe000413f",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-arm64.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-arm64.msi",
+            "downloads": 380
           },
           {
             "systems": [
@@ -2181,7 +2301,8 @@
             "type": "installer",
             "size": 10240000,
             "sha256": "e7bbb4730be6b906b5c03a6a57d21ff9af735c4573b8a6e4d4ef499f4350146a",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-x86-64-AVX2.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-x86-64-AVX2.msi",
+            "downloads": 2186
           },
           {
             "systems": [
@@ -2201,12 +2322,15 @@
             "type": "installer",
             "size": 9981952,
             "sha256": "5c573b1f5eedf1bdc005a91fd13caec7ea76f52969904c7a924c445733c34926",
-            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-x86-64.msi"
+            "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.5.0/ZL.Compressor-0.5.0-Windows-x86-64.msi",
+            "downloads": 2585
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 7866
       }
-    }
+    },
+    "downloads": 13840
   },
   "zhiyualexzhang/multimeter": {
     "slug": "zhiyualexzhang/multimeter",
@@ -2244,12 +2368,15 @@
             "type": "archive",
             "size": 24233999,
             "sha256": "cac80f4f19cec34554a568a73eac392f4250fe8473c2e9c8293cc8e73545e877",
-            "url": "https://github.com/ZhiyuAlexZhang/MultiMeter/releases/download/v1.0.0/MultiMeter-release-v1.0.0.zip"
+            "url": "https://github.com/ZhiyuAlexZhang/MultiMeter/releases/download/v1.0.0/MultiMeter-release-v1.0.0.zip",
+            "downloads": 484
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 484
       }
-    }
+    },
+    "downloads": 484
   },
   "zaneh/metronome": {
     "slug": "zaneh/metronome",
@@ -2291,7 +2418,8 @@
             "type": "archive",
             "size": 78648512,
             "sha256": "8180341445fbd9770946cdc0b59e2ed644e2fd5cd490a3a475e96ddbdf0ee375",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.AppImage"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.AppImage",
+            "downloads": 85
           },
           {
             "systems": [
@@ -2308,7 +2436,8 @@
             "type": "archive",
             "size": 77934127,
             "sha256": "6a056c681d8bdd9738fc62d09564b576b61931d0f0f5457ab73caa4c5f30861c",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.AppImage.tar.gz"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.AppImage.tar.gz",
+            "downloads": 57
           },
           {
             "systems": [
@@ -2325,7 +2454,8 @@
             "type": "installer",
             "size": 6249502,
             "sha256": "404140a09aca92b2506a3289584306db97410e32ba4824b598b33e596306e159",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.deb"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/metronome_0.1.6_amd64.deb",
+            "downloads": 214
           },
           {
             "systems": [
@@ -2342,7 +2472,8 @@
             "type": "installer",
             "size": 3902947,
             "sha256": "96035148b16ff70948039b27d2209b6438fc9e2ae0fa55c358139368b3f2e5bb",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64-setup.exe"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64-setup.exe",
+            "downloads": 225
           },
           {
             "systems": [
@@ -2359,7 +2490,8 @@
             "type": "archive",
             "size": 3903103,
             "sha256": "d1227998696ab43422d083bc71839936e782080304d1eeeae2e35c4f23fff6e6",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64-setup.nsis.zip"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64-setup.nsis.zip",
+            "downloads": 37
           },
           {
             "systems": [
@@ -2376,7 +2508,8 @@
             "type": "installer",
             "size": 4746978,
             "sha256": "29c7c3861f9076a037b5cd5f0a8097a160f17f4f193608bcab77e90aa5ea2f81",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64.dmg"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64.dmg",
+            "downloads": 83
           },
           {
             "systems": [
@@ -2393,7 +2526,8 @@
             "type": "installer",
             "size": 4014080,
             "sha256": "ad3b5503b8cc0553cab35aef69e4a6fa3683482e5727a5ed32c318ab7b091d93",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64_en-US.msi"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_0.1.6_x64_en-US.msi",
+            "downloads": 61
           },
           {
             "systems": [
@@ -2410,12 +2544,15 @@
             "type": "archive",
             "size": 4803858,
             "sha256": "62ce5f3a98b8f613537bbdfc949cc4c92e446f9c4669555a734c29238d2edba2",
-            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_x64.app.tar.gz"
+            "url": "https://github.com/ZaneH/metronome/releases/download/app-v0.1.6/Metronome_x64.app.tar.gz",
+            "downloads": 57
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 819
       }
-    }
+    },
+    "downloads": 819
   },
   "zamaudio/zam-plugins": {
     "slug": "zamaudio/zam-plugins",
@@ -2455,7 +2592,8 @@
             "type": "archive",
             "size": 39549040,
             "sha256": "4e02771b743afaaa2d6912eac083661c1d9ab0a92dd6787414f29e365877b4c2",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-arm64.tar.xz"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-arm64.tar.xz",
+            "downloads": 212
           },
           {
             "systems": [
@@ -2476,7 +2614,8 @@
             "type": "archive",
             "size": 37914916,
             "sha256": "9e0dc7d026ddc91d6a6c22856c7e9ea1009a1e22ca0052d5c346bdac416218f8",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-armhf.tar.xz"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-armhf.tar.xz",
+            "downloads": 47
           },
           {
             "systems": [
@@ -2497,7 +2636,8 @@
             "type": "archive",
             "size": 39867476,
             "sha256": "53e077a5dc66d113fe68981fcc74dd1eaa343db933dba8d8c278816918b4a7df",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-i686.tar.xz"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-i686.tar.xz",
+            "downloads": 82
           },
           {
             "systems": [
@@ -2518,7 +2658,8 @@
             "type": "archive",
             "size": 39868912,
             "sha256": "16b022cce2998d11d3dbcf15aa6fe176cd14576cad42250ae8cfc56d1b7add7a",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-x86_64.tar.xz"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-linux-x86_64.tar.xz",
+            "downloads": 902
           },
           {
             "systems": [
@@ -2542,7 +2683,8 @@
             "type": "installer",
             "size": 246954246,
             "sha256": "ac163eb25781b08936b80c12e809777e3aaa523887d0355504f2e6586c4e43cf",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-macos-universal.dmg"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-macos-universal.dmg",
+            "downloads": 323
           },
           {
             "systems": [
@@ -2563,7 +2705,8 @@
             "type": "archive",
             "size": 131452268,
             "sha256": "596481a35fbf258e39a5823d5e7018093d0f7e75c35547967e04b39e6b328726",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win32.zip"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win32.zip",
+            "downloads": 126
           },
           {
             "systems": [
@@ -2584,12 +2727,15 @@
             "type": "archive",
             "size": 128302481,
             "sha256": "745990b0acdda1cc319cd55aafdf61b6f258015810f310abd31d8bbe849e4da8",
-            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win64.zip"
+            "url": "https://github.com/zamaudio/zam-plugins/releases/download/4.5/zam-plugins-4.5-win64.zip",
+            "downloads": 829
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 2521
       }
-    }
+    },
+    "downloads": 2521
   },
   "yvonneqaq/spekana-audio-plugin": {
     "slug": "yvonneqaq/spekana-audio-plugin",
@@ -2626,12 +2772,15 @@
             "type": "archive",
             "size": 5784663,
             "sha256": "2dec7a8b274b82d34d0583e05657f3cefc1389fd1630af0d98fede73ef712038",
-            "url": "https://github.com/yvonneQAQ/spekana-audio-plugin/releases/download/v1.0.0/SPEKANA_v1.0.0_macOS.zip"
+            "url": "https://github.com/yvonneQAQ/spekana-audio-plugin/releases/download/v1.0.0/SPEKANA_v1.0.0_macOS.zip",
+            "downloads": 27
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 27
       }
-    }
+    },
+    "downloads": 27
   },
   "yonie/wetreverb": {
     "slug": "yonie/wetreverb",
@@ -2675,10 +2824,12 @@
             "type": "archive",
             "size": 7320971,
             "sha256": "06118cf23aa419e85d17c5f10a13b0c91a34d4997666a364f3bd678d99d857c6",
-            "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.0/WetReverb-v1.3.0.zip"
+            "url": "https://github.com/yonie/WetReverb/releases/download/v1.3.0/WetReverb-v1.3.0.zip",
+            "downloads": 503
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 503
       },
       "1.1.0": {
         "name": "Wet Reverb",
@@ -2718,10 +2869,12 @@
             "type": "archive",
             "size": 4733779,
             "sha256": "5558474c171e40ba8bf847ba56dd79fee68b390f063d66a667edb5c996a80dad",
-            "url": "https://github.com/yonie/WetReverb/releases/download/v1.1.0/WetReverb-v1.1.0.zip"
+            "url": "https://github.com/yonie/WetReverb/releases/download/v1.1.0/WetReverb-v1.1.0.zip",
+            "downloads": 61
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 61
       },
       "1.0.1": {
         "name": "Wet Reverb",
@@ -2761,12 +2914,15 @@
             "type": "archive",
             "size": 4729203,
             "sha256": "5e1d1d709606cb84809969e48d85ea25f41e3fe4d1f4cc27971ece78c4f14632",
-            "url": "https://github.com/yonie/WetReverb/releases/download/v1.0.1/WetReverb-v1.0.1.zip"
+            "url": "https://github.com/yonie/WetReverb/releases/download/v1.0.1/WetReverb-v1.0.1.zip",
+            "downloads": 1764
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 1764
       }
-    }
+    },
+    "downloads": 2328
   },
   "yonie/wetreducer": {
     "slug": "yonie/wetreducer",
@@ -2805,7 +2961,8 @@
             "type": "archive",
             "size": 12610436,
             "sha256": "4335b7bae97d16c0dca96670a95fb6d1bde47cf8758b22c555fa639992fdd267",
-            "url": "https://github.com/yonie/WetReducer/releases/download/v1.0.1/WetReducer-v1.0.1.zip"
+            "url": "https://github.com/yonie/WetReducer/releases/download/v1.0.1/WetReducer-v1.0.1.zip",
+            "downloads": 228
           },
           {
             "systems": [
@@ -2825,12 +2982,15 @@
             "type": "archive",
             "size": 12610436,
             "sha256": "4335b7bae97d16c0dca96670a95fb6d1bde47cf8758b22c555fa639992fdd267",
-            "url": "https://github.com/yonie/WetReducer/releases/download/v1.0.1/WetReducer-v1.0.1.zip"
+            "url": "https://github.com/yonie/WetReducer/releases/download/v1.0.1/WetReducer-v1.0.1.zip",
+            "downloads": 228
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 456
       }
-    }
+    },
+    "downloads": 456
   },
   "yonie/weteq": {
     "slug": "yonie/weteq",
@@ -2875,10 +3035,12 @@
             "type": "archive",
             "size": 19950608,
             "sha256": "ffd52f14d798974cf676e92d0f9ed64b0cdfc0a62ee0f5bb55357371e4b97859",
-            "url": "https://github.com/yonie/WetEQ/releases/download/v1.3.0/WetEQ-v1.3.0.zip"
+            "url": "https://github.com/yonie/WetEQ/releases/download/v1.3.0/WetEQ-v1.3.0.zip",
+            "downloads": 476
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 476
       },
       "1.0.0": {
         "name": "Wet EQ",
@@ -2919,12 +3081,15 @@
             "type": "archive",
             "size": 5425089,
             "sha256": "18345b0374d75ef3707f00fef4cab74d28d8092afc19f9ca7c59ea4a2bb9ee4c",
-            "url": "https://github.com/yonie/WetEQ/releases/download/v1.0.0/WetEQ-v1.0.0.zip"
+            "url": "https://github.com/yonie/WetEQ/releases/download/v1.0.0/WetEQ-v1.0.0.zip",
+            "downloads": 361
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 361
       }
-    }
+    },
+    "downloads": 837
   },
   "yonie/wetdelay": {
     "slug": "yonie/wetdelay",
@@ -2968,10 +3133,12 @@
             "type": "archive",
             "size": 6578131,
             "sha256": "2d87640761b57d1df82fe8bd91db42e2bd7c70b0d8a60c81861ba6135f5d3727",
-            "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip"
+            "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip",
+            "downloads": 421
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 421
       },
       "1.2.0": {
         "name": "Wet Delay",
@@ -3011,10 +3178,12 @@
             "type": "archive",
             "size": 4344927,
             "sha256": "5e0e783e930963b81912bf2b7c953dc5423dbb54ec288a80d31b1d2f795a2542",
-            "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip"
+            "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip",
+            "downloads": 56
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 56
       },
       "1.1.4": {
         "name": "Wet Delay",
@@ -3054,12 +3223,15 @@
             "type": "archive",
             "size": 4344971,
             "sha256": "ceafafedce425d17505d0ec3b9c2f27b161d9ee01f26c90ce94c1f4813776615",
-            "url": "https://github.com/yonie/WetDelay/releases/download/v1.1.4/WetDelay-v1.1.4.zip"
+            "url": "https://github.com/yonie/WetDelay/releases/download/v1.1.4/WetDelay-v1.1.4.zip",
+            "downloads": 917
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 917
       }
-    }
+    },
+    "downloads": 1394
   },
   "yonie/wetcompressor": {
     "slug": "yonie/wetcompressor",
@@ -3105,10 +3277,12 @@
             "type": "archive",
             "size": 11544448,
             "sha256": "a8c54e36ee9843c6987424ed4091af046a5966cba69f3c5c09aecdf90725a5d0",
-            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip"
+            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip",
+            "downloads": 507
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 507
       },
       "1.0.0": {
         "name": "Wet Compressor",
@@ -3150,12 +3324,15 @@
             "type": "archive",
             "size": 5268577,
             "sha256": "150b35c9d4f5b16032b827af961e4ab5799039699c0d1be8062528143923e4ee",
-            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip"
+            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip",
+            "downloads": 643
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 643
       }
-    }
+    },
+    "downloads": 1150
   },
   "yonie/wetchorus": {
     "slug": "yonie/wetchorus",
@@ -3195,7 +3372,8 @@
             "type": "archive",
             "size": 10180758,
             "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+            "downloads": 274
           },
           {
             "systems": [
@@ -3215,12 +3393,15 @@
             "type": "archive",
             "size": 10180758,
             "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+            "downloads": 274
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 548
       }
-    }
+    },
+    "downloads": 548
   },
   "yokemura/magical8bitplug2": {
     "slug": "yokemura/magical8bitplug2",
@@ -3261,7 +3442,8 @@
             ],
             "size": 3718577,
             "type": "archive",
-            "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-win-210508.zip"
+            "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-win-210508.zip",
+            "downloads": 8398
           },
           {
             "architectures": [
@@ -3279,12 +3461,15 @@
             ],
             "size": 6050600,
             "type": "archive",
-            "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-mac-210508.zip"
+            "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-mac-210508.zip",
+            "downloads": 1512
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 9910
       }
-    }
+    },
+    "downloads": 9910
   },
   "yimrakhee/suboctb": {
     "slug": "yimrakhee/suboctb",
@@ -3386,7 +3571,8 @@
             "type": "archive",
             "size": 33681871,
             "sha256": "a52af7d75b9da2bb92ce51f624f4c61a2da6fc99a948572646bb32f82c77896e",
-            "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/macos-v41.zip"
+            "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/macos-v41.zip",
+            "downloads": 52
           },
           {
             "systems": [
@@ -3403,12 +3589,15 @@
             "type": "archive",
             "size": 5855219,
             "sha256": "efb90e64928e4003c316ba3abda86e99394737974f2f238c744f9a5de05d672a",
-            "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/win_v4.zip"
+            "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/win_v4.zip",
+            "downloads": 168
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 220
       }
-    }
+    },
+    "downloads": 220
   },
   "yan-h/midi-lattice": {
     "slug": "yan-h/midi-lattice",
@@ -3447,12 +3636,15 @@
             "type": "archive",
             "size": 7053748,
             "sha256": "b540947d25f4ea192dd74c62f4badeb17d04ff4adcc71652e7dd8c0e014ac593",
-            "url": "https://github.com/yan-h/midi_lattice/releases/download/v0.1.1/OSX.zip"
+            "url": "https://github.com/yan-h/midi_lattice/releases/download/v0.1.1/OSX.zip",
+            "downloads": 33
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 33
       }
-    }
+    },
+    "downloads": 33
   },
   "xunil-cloud/cloudreverb": {
     "slug": "xunil-cloud/cloudreverb",
@@ -17395,14 +17587,14 @@
             "size": 109135588,
             "sha256": "4f0b065c18b89111df4281df34c5120cd2d5b9a0c6b316835ec08d7891fd88d9",
             "url": "https://github.com/sfzinstruments/karoryfer.war-tuba/releases/download/v1.002/Karoryfer_War_Tuba_v1002.zip",
-            "downloads": 5975
+            "downloads": 5976
           }
         ],
         "verified": true,
-        "downloads": 5975
+        "downloads": 5976
       }
     },
-    "downloads": 5975
+    "downloads": 5976
   },
   "sfzinstruments/virtuosity_drums": {
     "slug": "sfzinstruments/virtuosity_drums",
@@ -49723,7 +49915,8 @@
             "type": "archive",
             "size": 32236084,
             "sha256": "6210163187344df99f88eb8e6be28ae4dcdd6c62a1d23a264d07c793345e824c",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-VST3-v2.0.1-Linux.tar.gz"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-VST3-v2.0.1-Linux.tar.gz",
+            "downloads": 29
           },
           {
             "systems": [
@@ -49740,7 +49933,8 @@
             "type": "archive",
             "size": 29467462,
             "sha256": "cadf6a7a5d526906d65c83996fbaa54c472a54a439a0d49396e28200842f465e",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-CLAP-v2.0.1-Linux.tar.gz"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-CLAP-v2.0.1-Linux.tar.gz",
+            "downloads": 18
           },
           {
             "systems": [
@@ -49760,7 +49954,8 @@
             "type": "archive",
             "size": 33596401,
             "sha256": "7be0abcc1c6138c3f44e1bad47bba169cc0aec234e7de387ca40fa2af4050246",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-macOS-Apple-Silicon.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-macOS-Apple-Silicon.zip",
+            "downloads": 74
           },
           {
             "systems": [
@@ -49780,7 +49975,8 @@
             "type": "archive",
             "size": 34132898,
             "sha256": "2c8805e4c1434cde9f7d4f352664f210d45ac7ae0733901eec982239ad58ee33",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-macOS-Intel.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-macOS-Intel.zip",
+            "downloads": 5
           },
           {
             "systems": [
@@ -49800,7 +49996,8 @@
             "type": "archive",
             "size": 33823718,
             "sha256": "3b529ae4429c7bd549f60f0fe36c2048f5a93857d40c9705966c03a133b46329",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-macOS-Apple-Silicon.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-macOS-Apple-Silicon.zip",
+            "downloads": 10
           },
           {
             "systems": [
@@ -49820,7 +50017,8 @@
             "type": "archive",
             "size": 34372178,
             "sha256": "dad263a978292857f577810e5738d175ce3bc259e078a5a6782f14c93df3e7aa",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-macOS-Intel.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-macOS-Intel.zip",
+            "downloads": 15
           },
           {
             "systems": [
@@ -49838,7 +50036,8 @@
             "type": "archive",
             "size": 71323777,
             "sha256": "0537fdcfe014242daab8e0fe697f09e47e2f535e1f0381cfe5439951b2b512ba",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-Windows.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Installer-v2.0.1-Windows.zip",
+            "downloads": 337
           },
           {
             "systems": [
@@ -49856,12 +50055,15 @@
             "type": "archive",
             "size": 59727596,
             "sha256": "560e27c38efacafc5279aa9d0b096d1c89962b5ed54c2e2b2ef6f43716770929",
-            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-Windows.zip"
+            "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.1/Floe-Manual-Install-v2.0.1-Windows.zip",
+            "downloads": 28
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 516
       }
-    }
+    },
+    "downloads": 516
   },
   "flarkflarkflark/audiorestorationvst": {
     "slug": "flarkflarkflark/audiorestorationvst",
@@ -53094,8 +53296,7 @@
             "type": "archive",
             "size": 10980549,
             "sha256": "3b9a57157174a94615b4ca7f72793821be068268a619f1eb3af31c82fbf099bf",
-            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-AAX.zip",
-            "downloads": 12
+            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-AAX.zip"
           },
           {
             "systems": [
@@ -53113,8 +53314,7 @@
             "type": "archive",
             "size": 11036667,
             "sha256": "8d21d46f28bfacd99ce4c83b02d56294f70a69b0d7586aa855cd08d71c0901bb",
-            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-AU.zip",
-            "downloads": 17
+            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-AU.zip"
           },
           {
             "systems": [
@@ -53132,15 +53332,12 @@
             "type": "archive",
             "size": 11340013,
             "sha256": "383b1dab6af2ecdf63d94311b55463f1296ffa40634cdb1262815065232591d3",
-            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-VST3.zip",
-            "downloads": 34
+            "url": "https://github.com/duncanwold/GuitarVocoder/releases/download/v1.0.0/GuitarVocoder-VST3.zip"
           }
         ],
-        "verified": true,
-        "downloads": 63
+        "verified": true
       }
-    },
-    "downloads": 63
+    }
   },
   "duckdsp/quackapella": {
     "slug": "duckdsp/quackapella",
@@ -57994,7 +58191,8 @@
             "type": "archive",
             "size": 21297559,
             "sha256": "074f07da115067e50e71d477e50c483ceeff15d753a330995102de65e9d50515",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-macos.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-macos.zip",
+            "downloads": 18
           },
           {
             "systems": [
@@ -58011,7 +58209,8 @@
             "type": "archive",
             "size": 848572,
             "sha256": "b88d2d29399a27d7a8658ff88bbfe559566f8a79d5877b56f38db8ec23c3c99a",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduo-new.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduo-new.zip",
+            "downloads": 6
           },
           {
             "systems": [
@@ -58028,7 +58227,8 @@
             "type": "archive",
             "size": 834131,
             "sha256": "6cc49d3c8083488ac3a103fcf28df287a4a2157caa08fb68e5be684c5b9a0557",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduox-new.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-modduox-new.zip",
+            "downloads": 5
           },
           {
             "systems": [
@@ -58045,7 +58245,8 @@
             "type": "archive",
             "size": 833815,
             "sha256": "0fb2684d848b7a191d57a798622209d21a2cc08ae0b78f7abd473d847423f116",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-moddwarf-new.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-moddwarf-new.zip",
+            "downloads": 9
           },
           {
             "systems": [
@@ -58064,7 +58265,8 @@
             "type": "archive",
             "size": 7926729,
             "sha256": "259cc3c9aba4ea9d64d3f1123e07b77fefbb75a4441d7ffeec6f189f7f073d18",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-ubuntu.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-ubuntu.zip",
+            "downloads": 23
           },
           {
             "systems": [
@@ -58083,10 +58285,12 @@
             "type": "archive",
             "size": 7306971,
             "sha256": "9ab1ba2ad26d1aaf1d75327d4648eb2db07ad60a92cbaa61892e0b39b4babf67",
-            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-windows.zip"
+            "url": "https://github.com/davemollen/dm-Rat/releases/download/v0.1.3/dm-Rat-windows.zip",
+            "downloads": 28
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 89
       },
       "0.1.2": {
         "name": "dm-Rat",
@@ -58224,7 +58428,7 @@
         "downloads": 312
       }
     },
-    "downloads": 312
+    "downloads": 401
   },
   "davemollen/dm-octaver": {
     "slug": "davemollen/dm-octaver",
@@ -61713,8 +61917,7 @@
             "type": "installer",
             "size": 11107512,
             "sha256": "69b6718b08a1072d1f27817dace1e07a689a2b8ce7cee9bc9530b107e2343803",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Linux-x64-1.1.0.deb",
-            "downloads": 6444
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Linux-x64-1.1.0.deb"
           },
           {
             "systems": [
@@ -61735,8 +61938,7 @@
             "type": "installer",
             "size": 30594689,
             "sha256": "d56bd047d8d833306890ebc05102f1d4da31045d1986982caf571c98cdf3f747",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Mac-1.1.0.dmg",
-            "downloads": 12731
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Mac-1.1.0.dmg"
           },
           {
             "systems": [
@@ -61754,15 +61956,12 @@
             "type": "installer",
             "size": 7437272,
             "sha256": "0ed347e15d244f2a115e0ecbfc219dbca1dd666ec371292d6a8c56f6deaaffbb",
-            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Win-64bit-1.1.0.exe",
-            "downloads": 24143
+            "url": "https://github.com/Chowdhury-DSP/ChowMultiTool/releases/download/v1.1.0/ChowMultiTool-Win-64bit-1.1.0.exe"
           }
         ],
-        "verified": true,
-        "downloads": 43318
+        "verified": true
       }
-    },
-    "downloads": 43318
+    }
   },
   "chowdhury-dsp/chowmatrix": {
     "slug": "chowdhury-dsp/chowmatrix",

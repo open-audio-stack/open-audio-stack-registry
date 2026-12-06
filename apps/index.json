@@ -2754,7 +2754,7 @@
             "size": 2622960,
             "sha256": "dd1af57129e078383e2a1d5dc28cc13f3f02a78dce9247eb7d9232731b8f7609",
             "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-armv7.tar.gz",
-            "downloads": 7087
+            "downloads": 7088
           },
           {
             "systems": [
@@ -2878,10 +2878,10 @@
           }
         ],
         "verified": true,
-        "downloads": 24472
+        "downloads": 24473
       }
     },
-    "downloads": 24472
+    "downloads": 24473
   },
   "helio-fm/helio-sequencer": {
     "slug": "helio-fm/helio-sequencer",
@@ -4133,6 +4133,111 @@
       }
     },
     "downloads": 2613
+  },
+  "csound/csound": {
+    "slug": "csound/csound",
+    "version": "7.0.0",
+    "versions": {
+      "7.0.0": {
+        "name": "Csound",
+        "author": "Csound",
+        "description": "Sound and music computing system. Write instruments and scores in the Csound language to synthesize, process and compose audio, with command-line tools and a large opcode library.",
+        "license": "lgpl-2.1",
+        "type": "tool",
+        "tags": [
+          "Synth",
+          "Sound Design",
+          "Programming Language",
+          "Composition"
+        ],
+        "url": "https://github.com/csound/csound",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/csound/csound/csound.jpg",
+        "date": "2026-10-21T13:40:47.000Z",
+        "changes": "- Csound 7.0.0 stable release\n- Improved PortAudio support on Unix platforms\n- Boolean functions now work in conditionals\n",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "open": "csound",
+            "size": 6852072,
+            "sha256": "f74e897cbd1f266d85aaa0dc9d331dfb8fe4b976d8724b44aefe7eb5f4f6a43f",
+            "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-linux-minimal-x86_64-7.0.0.zip",
+            "downloads": 427
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "type": "archive",
+            "size": 14793015,
+            "sha256": "a3fc98b7b5e4bf40de10a904977991ea20f97686e7207c0105e6e91a0f0fce67",
+            "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-macos-7.0.0.zip",
+            "downloads": 808
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 32757760,
+            "sha256": "ec90bd6e4d4374158c442712763ab7e43c260c8c610869b7c6c0e5aeedc4f3b0",
+            "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-windows-7.0.0.zip",
+            "downloads": 1239
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "type": "archive",
+            "size": 25131704,
+            "sha256": "f7dfda9c338e4287cfe6d7513fda2f5f31bc3d65ace5648511b79e17d7d4760a",
+            "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-windows-arm64-installer-7.0.0.zip",
+            "downloads": 130
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x32"
+            ],
+            "type": "archive",
+            "size": 25067127,
+            "sha256": "c3d0c2a7d6cb666a87be1fbc9a5ee7d1f5b4ddef0f5b4201bb7467176f5b2b92",
+            "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-windows-i386-installer-7.0.0.zip",
+            "downloads": 55
+          }
+        ],
+        "verified": true,
+        "downloads": 2659
+      }
+    },
+    "downloads": 2659
   },
   "christofmuc/knobkraft-orm": {
     "slug": "christofmuc/knobkraft-orm",
