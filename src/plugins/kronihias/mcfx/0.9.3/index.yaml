@@ -1,0 +1,39 @@
+name: mcfx
+author: Matthias Kronlachner
+description: Multichannel cross-platform plug-in suite for surround and ambisonic work, with channel count up to 64 in VST3.
+license: gpl-3.0
+type: effect
+tags:
+  - Effect
+  - Multichannel
+  - Surround
+  - Spatial
+url: https://github.com/kronihias/mcfx
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/kronihias/mcfx/mcfx.jpg
+date: '2026-11-20T09:48:24Z'
+changes: |-
+  ## New
+
+  - `mcfx_graph`: **up to 256 channels** in the standalone and for native nodes (VST3 stays at 64 per bus)....
+files:
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+    type: installer
+    size: 167683211
+    sha256: 27cae27fc02f3704de602f8c7e2a2b47edc490cb6538d82cb95c4621f1a371c6
+    url: https://github.com/kronihias/mcfx/releases/download/v0.9.3/mcfx_v0.9.3_macos_vst3.pkg
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: installer
+    size: 75453716
+    sha256: 38a886cd8925de172f33e29b51e9db12414295c68bb327f16e21215378129e6c
+    url: https://github.com/kronihias/mcfx/releases/download/v0.9.3/mcfx_v0.9.3_VST3_win64.exe
