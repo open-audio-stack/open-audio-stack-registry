@@ -2794,6 +2794,96 @@
     },
     "downloads": 1795
   },
+  "bleubleu/famistudio": {
+    "slug": "bleubleu/famistudio",
+    "version": "4.5.4",
+    "versions": {
+      "4.5.4": {
+        "name": "FamiStudio",
+        "author": "BleuBleu",
+        "description": "NES music editor with a piano roll, pattern workflow and export to NSF, ROM, WAV and more.",
+        "license": "mit",
+        "type": "tool",
+        "tags": [
+          "Tracker",
+          "Chiptune",
+          "NES",
+          "Music Editor"
+        ],
+        "url": "https://github.com/BleuBleu/FamiStudio",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/bleubleu/famistudio/famistudio.jpg",
+        "date": "2026-11-12T09:37:45Z",
+        "changes": "FamiStudio 4.5.4 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 33949766,
+            "sha256": "35da2c4e1b4955db855008fc36c99595c07281bfff3231b6024ab1ec45ab8660",
+            "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-LinuxAMD64.zip",
+            "downloads": 2152
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "type": "archive",
+            "size": 32879568,
+            "sha256": "b4e61459115592b926a3b21cdef1e978d2c928e68dcdc33943144de2d451bfee",
+            "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-MacOS.zip",
+            "downloads": 2033
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64",
+              "x32"
+            ],
+            "type": "archive",
+            "size": 32584950,
+            "sha256": "a35cfaa75c0585d8e94f5f63872b8375837b1d2550516293bc2f9f49dc85acbc",
+            "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-WinPortableExe.zip",
+            "downloads": 2612
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 34181931,
+            "sha256": "2f837102154d8c50dd7dcd64d7d191edaf40ed96ea9f9fa57422814d4e8b6c16",
+            "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-WinInstaller.zip",
+            "downloads": 3505
+          }
+        ],
+        "verified": true,
+        "downloads": 10302
+      }
+    },
+    "downloads": 10302
+  },
   "bambootracker/bambootracker": {
     "slug": "bambootracker/bambootracker",
     "version": "0.6.5",
