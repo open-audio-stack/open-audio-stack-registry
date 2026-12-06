@@ -36,8 +36,7 @@
             "type": "archive",
             "size": 895724,
             "sha256": "a64406286b54893eeafcf2f27223c09aa0c70a1c19a8c406d598b7fe6d19ca2b",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 26
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -57,8 +56,7 @@
             "type": "archive",
             "size": 860324,
             "sha256": "a3b62ae0fe11f96f33039aff29cba69304120124e6834a195b9403b5efea3533",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 6
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -78,8 +76,7 @@
             "type": "archive",
             "size": 1006840,
             "sha256": "10098a1806c16f602712c892741a9eecdd93417c59ca49e3f097234edea2b32c",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-i686.tar.xz",
-            "downloads": 6
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -99,8 +96,7 @@
             "type": "archive",
             "size": 975864,
             "sha256": "a06fe9a142762cdac2d5fbe4076144862197bafdf0f70e35020c69acf885262b",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 159
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -120,8 +116,7 @@
             "type": "installer",
             "size": 3094929,
             "sha256": "5fed29bf8a658885bd14ff13c55e8aa08e9c3b33074213b407c450beda82e420",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-intel.pkg",
-            "downloads": 25
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -142,8 +137,7 @@
             "type": "installer",
             "size": 5727586,
             "sha256": "f2ecc00c75cc49e4a2e367fb3c09da428f52102677d6e74e40cbac2ec79c57c3",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg",
-            "downloads": 51
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -163,8 +157,7 @@
             "type": "archive",
             "size": 5426685,
             "sha256": "941fc4c8c12260da420a7d5539c06f44f99805130b37d614d6f5e75cc3799470",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win32.zip",
-            "downloads": 14
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -184,204 +177,12 @@
             "type": "archive",
             "size": 5237881,
             "sha256": "9147a389fac46b1d83e83a0c363e903090e8005648f65ff45b571d91ce5b08a6",
-            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win64.zip",
-            "downloads": 129
+            "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 416
+        "verified": true
       }
-    },
-    "downloads": 416
-  },
-  "wasted-audio/wstd-mseq": {
-    "slug": "wasted-audio/wstd-mseq",
-    "version": "1.0.1",
-    "versions": {
-      "1.0.1": {
-        "name": "WSTD MSEQ",
-        "author": "Wasted Audio",
-        "description": "Simple, aggressive mid-side EQ plugin.",
-        "license": "gpl-3.0",
-        "type": "effect",
-        "tags": [
-          "EQ",
-          "Mid Side"
-        ],
-        "url": "https://github.com/Wasted-Audio/wstd-mseq",
-        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/wasted-audio/wstd-mseq/wstd-mseq.jpg",
-        "date": "2026-04-22T15:40:40Z",
-        "changes": "v1.0.1 release.",
-        "files": [
-          {
-            "systems": [
-              {
-                "type": "linux"
-              }
-            ],
-            "architectures": [
-              "arm64"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 923072,
-            "sha256": "dacf08f78687e5efbb6db46c824af9e287781dadc0911b1fdabc2571307f07f2",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-arm64.tar.xz",
-            "downloads": 15
-          },
-          {
-            "systems": [
-              {
-                "type": "linux"
-              }
-            ],
-            "architectures": [
-              "arm32"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 873892,
-            "sha256": "efc416929097049a570f2e64b982ebe09020c274cd2c917d3a7a81519d9e3fd1",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-armhf.tar.xz",
-            "downloads": 12
-          },
-          {
-            "systems": [
-              {
-                "type": "linux"
-              }
-            ],
-            "architectures": [
-              "x32"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 1035168,
-            "sha256": "f802407d052efc3b0ab35ea02601e689a3ec906cd16ecb145f17904bf8152006",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-i686.tar.xz",
-            "downloads": 12
-          },
-          {
-            "systems": [
-              {
-                "type": "linux"
-              }
-            ],
-            "architectures": [
-              "x64"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 997892,
-            "sha256": "6b7d137e513cf05b17454ba7ca14a5445063ad7d387bb3d18ce8769a4c21a1b5",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-x86_64.tar.xz",
-            "downloads": 143
-          },
-          {
-            "systems": [
-              {
-                "type": "mac"
-              }
-            ],
-            "architectures": [
-              "x64"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2",
-              "vst"
-            ],
-            "type": "installer",
-            "size": 3136689,
-            "sha256": "f563585d5a788daa7481ef9aa3709a48582393d68bd0c1e21a1ad0a5b81a76a4",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-intel.pkg",
-            "downloads": 17
-          },
-          {
-            "systems": [
-              {
-                "type": "mac"
-              }
-            ],
-            "architectures": [
-              "arm64",
-              "x64"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2",
-              "vst"
-            ],
-            "type": "installer",
-            "size": 5812453,
-            "sha256": "b8bbac9292da6640daddbfee5eb874f9d02a13e93f8f812aecee454875df53f7",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-universal.pkg",
-            "downloads": 51
-          },
-          {
-            "systems": [
-              {
-                "type": "win"
-              }
-            ],
-            "architectures": [
-              "x32"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 5515761,
-            "sha256": "322d8f99f6423ee0c5b1ace8e83254cbc8a27b1af6f65334c95fa10808b32a49",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win32.zip",
-            "downloads": 17
-          },
-          {
-            "systems": [
-              {
-                "type": "win"
-              }
-            ],
-            "architectures": [
-              "x64"
-            ],
-            "contains": [
-              "vst3",
-              "clap",
-              "lv2"
-            ],
-            "type": "archive",
-            "size": 5316518,
-            "sha256": "47dfa6a1436442a2f6c43283495cd4f1508285eb7a62e8461f4c1d1453a9f4bf",
-            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win64.zip",
-            "downloads": 113
-          }
-        ],
-        "verified": true,
-        "downloads": 380
-      }
-    },
-    "downloads": 380
+    }
   },
   "wasted-audio/wstd-fldr": {
     "slug": "wasted-audio/wstd-fldr",
@@ -420,8 +221,7 @@
             "type": "archive",
             "size": 897052,
             "sha256": "319bf7050c0f2be1c8e224866645f8019aab2d467dbdb042e51662825066c446",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 25
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -441,8 +241,7 @@
             "type": "archive",
             "size": 860732,
             "sha256": "69c2f3704c635a05fd43364d08d4a25b4fd24f9ae1c21437706061978316bd92",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 7
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -462,8 +261,7 @@
             "type": "archive",
             "size": 1006016,
             "sha256": "00f225462f1d209de43b7b3c24309436bb9703dc6c9fdc428fdcf471d8fd3d35",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-i686.tar.xz",
-            "downloads": 9
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -483,8 +281,7 @@
             "type": "archive",
             "size": 975640,
             "sha256": "279949dd02759db216c5f893eafa8bbe6867d5484bf99a382525bb2990b82759",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 137
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -504,8 +301,7 @@
             "type": "installer",
             "size": 3094020,
             "sha256": "4e5a189630161bb04514dd40225c93c9016a50e7b72428b12a574941fb9651b1",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-intel.pkg",
-            "downloads": 19
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -526,8 +322,7 @@
             "type": "installer",
             "size": 5727978,
             "sha256": "312bec354e2ff6fb41ee0a7f97384d92c4eaf22d904615a5dbb5d9cbbb5e7c77",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg",
-            "downloads": 65
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -547,8 +342,7 @@
             "type": "archive",
             "size": 5426745,
             "sha256": "f2b89e1d876e20bd0ee4b943e7a3e8982915913f7a3eff82d60af3059ce6ebe0",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win32.zip",
-            "downloads": 12
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -568,15 +362,12 @@
             "type": "archive",
             "size": 5237122,
             "sha256": "ff02331c435f22381a1c56642140d949fedb571a000c1a9be8a83b711574bc93",
-            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win64.zip",
-            "downloads": 146
+            "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 420
+        "verified": true
       }
-    },
-    "downloads": 420
+    }
   },
   "wasted-audio/wstd-flangr": {
     "slug": "wasted-audio/wstd-flangr",
@@ -615,8 +406,7 @@
             "type": "archive",
             "size": 902812,
             "sha256": "ee8c3fdd1ed3bf78c13580b0c28fbf479fa820a9aefc4a93a8a5be8537039ba5",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 48
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -636,8 +426,7 @@
             "type": "archive",
             "size": 865880,
             "sha256": "993cda9584c7aa22059263d00c758892649b8a810fc1a39a05c3ca90515eafc6",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 7
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -657,8 +446,7 @@
             "type": "archive",
             "size": 1012276,
             "sha256": "948310da987aa23346b9e9ea9b5ac20e92bc5ca0189e46c2382d47d7742bc896",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-i686.tar.xz",
-            "downloads": 26
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -678,8 +466,7 @@
             "type": "archive",
             "size": 981808,
             "sha256": "71822bc6dccfc1ca6c830e98f1abf513a27d41739d39b14d3354633c06c09594",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 218
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -699,8 +486,7 @@
             "type": "installer",
             "size": 3109936,
             "sha256": "fe577637d229821134e441e9e57ef2bde80162328193f4eb94356129dace667b",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-intel.pkg",
-            "downloads": 46
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -721,8 +507,7 @@
             "type": "installer",
             "size": 5760847,
             "sha256": "5c9f70ff07dc14d6f7b18f9a0552c962991ee430766992d4f0ad0efbfaf28bce",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-universal.pkg",
-            "downloads": 124
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -742,8 +527,7 @@
             "type": "archive",
             "size": 5451023,
             "sha256": "3c9ec6426bd4757426de41bd65b32d311380761b846058732b10226721d06ee4",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win32.zip",
-            "downloads": 31
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -763,15 +547,12 @@
             "type": "archive",
             "size": 5258651,
             "sha256": "cb36998f57a5a97c2b0d360024dfe6b623eed9312926852b2efcf60229ce539f",
-            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win64.zip",
-            "downloads": 219
+            "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 719
+        "verified": true
       }
-    },
-    "downloads": 719
+    }
   },
   "wasted-audio/wstd-eq": {
     "slug": "wasted-audio/wstd-eq",
@@ -810,8 +591,7 @@
             "type": "archive",
             "size": 917196,
             "sha256": "a03e2074945d485e5c50a78d94292cf76f0472db6619680ca244bd3de0c951e6",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 66
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -831,8 +611,7 @@
             "type": "archive",
             "size": 869512,
             "sha256": "f76f625df9122d242c26b4a8b33baddbb8fd999a7a929167c9f77a200df6b8bd",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 22
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -852,8 +631,7 @@
             "type": "archive",
             "size": 1028856,
             "sha256": "1ba3b232b4291d8bd128ebb76cac5272416d5165ef5886c2be8bed8a3bba7796",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-i686.tar.xz",
-            "downloads": 38
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -873,8 +651,7 @@
             "type": "archive",
             "size": 989692,
             "sha256": "8c79675a4379125e894416430cde82ec81734512b8b0e55c8745c939e24ddd25",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 205
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -894,8 +671,7 @@
             "type": "installer",
             "size": 3123950,
             "sha256": "db8d231113bcf375c5f7f6eded6f232fb79bac41b9398fa15a5a70d36adede26",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-intel.pkg",
-            "downloads": 58
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -916,8 +692,7 @@
             "type": "installer",
             "size": 5787847,
             "sha256": "436e117faeba8d10d4865336c38e202b6b943db0f69fb22d21b3f092e242cf82",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-universal.pkg",
-            "downloads": 106
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -937,8 +712,7 @@
             "type": "archive",
             "size": 5500683,
             "sha256": "7a35df66b63597167394faac6b416721181ffddc5c766a72c23debb6b78d24d3",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win32.zip",
-            "downloads": 41
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -958,15 +732,12 @@
             "type": "archive",
             "size": 5304497,
             "sha256": "6de83eff0e7f97f35b96d4213112ebed40e13fb0b32f6481346ae8ae71cb01cb",
-            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win64.zip",
-            "downloads": 183
+            "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 719
+        "verified": true
       }
-    },
-    "downloads": 719
+    }
   },
   "wasted-audio/wstd-dlay": {
     "slug": "wasted-audio/wstd-dlay",
@@ -1005,8 +776,7 @@
             "type": "archive",
             "size": 914856,
             "sha256": "703cff530fc8d23ca0747787ef5cf7f8229d24420f4c598ebcc328eb2678f744",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 25
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -1026,8 +796,7 @@
             "type": "archive",
             "size": 875652,
             "sha256": "af73f5d5c7f4d6d3498746223a40b16a3c0b2f7813226a08ce213fe330d3f2b0",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 6
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -1047,8 +816,7 @@
             "type": "archive",
             "size": 1030828,
             "sha256": "e5f34a537b415b1b4f2887db9f7bac4b36d397c77939f81135b18bb19a0dcd79",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-i686.tar.xz",
-            "downloads": 9
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -1068,8 +836,7 @@
             "type": "archive",
             "size": 996176,
             "sha256": "211b881e16b9a2c60af9f08a7ce277a38faa6f875d39abd880e134b6e2a68a49",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 210
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -1089,8 +856,7 @@
             "type": "installer",
             "size": 3144710,
             "sha256": "86a36de8c5bf2644f6e4c7143189491ea14d5d869f310e3568e42779f7e51b9c",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-intel.pkg",
-            "downloads": 19
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -1111,8 +877,7 @@
             "type": "installer",
             "size": 5823000,
             "sha256": "ee69f6bec1714ea1768628178f5778c5435507fa0a8e7aebb6cbcbc97cb6e3d2",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg",
-            "downloads": 81
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -1132,8 +897,7 @@
             "type": "archive",
             "size": 5481966,
             "sha256": "e335596563b620fb5ab5ac120373f41252fa0d8ead653ca54fecf45f45990d29",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win32.zip",
-            "downloads": 12
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -1153,15 +917,12 @@
             "type": "archive",
             "size": 5288107,
             "sha256": "0d9ca539d710b3c7edf97a5f9f1aa38cf2969141555166e7fc7f04411146ffee",
-            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win64.zip",
-            "downloads": 168
+            "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 530
+        "verified": true
       }
-    },
-    "downloads": 530
+    }
   },
   "wasted-audio/wstd-crshr": {
     "slug": "wasted-audio/wstd-crshr",
@@ -1200,8 +961,7 @@
             "type": "archive",
             "size": 889412,
             "sha256": "6c4c199969fb91d6fb75df33effe8c6ce8be97cfcb5fe939227b34b7165c4e9b",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 29
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -1221,8 +981,7 @@
             "type": "archive",
             "size": 853696,
             "sha256": "ae782458afa20f56225df239684680c4c9f19a1052798f9f5075201fc5d52a0a",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 7
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -1242,8 +1001,7 @@
             "type": "archive",
             "size": 996968,
             "sha256": "a735aeb6188b8c10680dd1373609df377b5f330fa83c31786226054365c4b152",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-i686.tar.xz",
-            "downloads": 8
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -1263,8 +1021,7 @@
             "type": "archive",
             "size": 968576,
             "sha256": "33f11e70a1ee4e97ead0d375520163fd5c03bc4b0edaccf2c0769f6d1798a1f8",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 168
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -1284,8 +1041,7 @@
             "type": "installer",
             "size": 3074289,
             "sha256": "6f09950e0344025b4c4b11e6a206cdc57d69f0fec63021a7f05e6cb4c22e4d16",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-intel.pkg",
-            "downloads": 22
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -1306,8 +1062,7 @@
             "type": "installer",
             "size": 5681350,
             "sha256": "328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg",
-            "downloads": 68
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -1327,8 +1082,7 @@
             "type": "archive",
             "size": 5415862,
             "sha256": "5058efd406c9b884ad4cbd46b20ae832a73e92432b0d0cd65af1e24d94a000f0",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win32.zip",
-            "downloads": 18
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -1348,15 +1102,12 @@
             "type": "archive",
             "size": 5224569,
             "sha256": "5fa9b2b867fa5293bb24cad84a4a4896ae20993fc1f4c46e3f5f8ffb13228e24",
-            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win64.zip",
-            "downloads": 149
+            "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 469
+        "verified": true
       }
-    },
-    "downloads": 469
+    }
   },
   "wasted-audio/wstd-3q": {
     "slug": "wasted-audio/wstd-3q",
@@ -1394,8 +1145,7 @@
             "type": "archive",
             "size": 920100,
             "sha256": "06d6b7581d1cdd37ab29e2e9ac639c00329ab20d20e5ad1db693d2af317801e8",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-arm64.tar.xz",
-            "downloads": 37
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-arm64.tar.xz"
           },
           {
             "systems": [
@@ -1414,8 +1164,7 @@
             "type": "archive",
             "size": 872960,
             "sha256": "de7c899c557c9f55c054c845b52f1600783a837c6bf4443cf40c40aa32008e21",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-armhf.tar.xz",
-            "downloads": 23
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-armhf.tar.xz"
           },
           {
             "systems": [
@@ -1434,8 +1183,7 @@
             "type": "archive",
             "size": 1032492,
             "sha256": "8bf0b83eb8c3106ec650fe7e2eea436bf75129d275bd8b2648ff695f8dc98a81",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-i686.tar.xz",
-            "downloads": 16
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-i686.tar.xz"
           },
           {
             "systems": [
@@ -1454,8 +1202,7 @@
             "type": "archive",
             "size": 993304,
             "sha256": "7b66418ea7accb46f15573b36fd585f1a6600d6864f70bc13ba2bb0d970147ae",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-x86_64.tar.xz",
-            "downloads": 170
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-x86_64.tar.xz"
           },
           {
             "systems": [
@@ -1475,8 +1222,7 @@
             "type": "installer",
             "size": 3131256,
             "sha256": "f10cb50a2a2cd1b8474397255e6e02f8668928aa527ea6f6dfdb6e335b744584",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-intel.pkg",
-            "downloads": 14
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-intel.pkg"
           },
           {
             "systems": [
@@ -1497,8 +1243,7 @@
             "type": "installer",
             "size": 5800332,
             "sha256": "d0a137591fa9518e48c6a73687a763fcac6af2c928e0f5701ba3b194b7bb60cf",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-universal.pkg",
-            "downloads": 49
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-universal.pkg"
           },
           {
             "systems": [
@@ -1517,8 +1262,7 @@
             "type": "archive",
             "size": 5508913,
             "sha256": "8e8615ebb65e2ead63efd7b51a3bdeaad5cbcf66c8e3890ac0b84938472fe8d0",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win32.zip",
-            "downloads": 27
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win32.zip"
           },
           {
             "systems": [
@@ -1537,14 +1281,11 @@
             "type": "archive",
             "size": 5313401,
             "sha256": "8ff9aeabf5be6359428127d61eee08c705573f6b019958c7d7fc6989d8994ab1",
-            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win64.zip",
-            "downloads": 77
+            "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 413
+        "verified": true
       }
-    },
-    "downloads": 413
+    }
   }
 }
