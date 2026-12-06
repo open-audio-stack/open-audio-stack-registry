@@ -1,0 +1,57 @@
+name: Image-In
+author: Olivier Doaré
+description: Polyphonic synthesizer that generates sound by scanning an image, using a form of wave terrain synthesis.
+license: lgpl-3.0
+type: instrument
+tags:
+  - Synthesizer
+  - Wave Terrain
+  - Experimental
+url: https://github.com/odoare/Image-In
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/image-in/image-in.jpg
+date: '2025-11-04T15:20:02Z'
+changes: |-
+  - Multitimbral: each reader can respond to its own MIDI channel.
+  - Fullscreen and hide-panel buttons.
+  - Removed the OpenGL implementation.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+    type: archive
+    size: 10400829
+    sha256: 2d23ac6e85c676e7f9f609f8deed528ffc27dff28c6fcc575cd98d0c721c6c91
+    url: https://github.com/odoare/Image-In/releases/download/0.2/Image-In.0.2.LIN.x64.VST.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 10637280
+    sha256: 307593dd3a01a52e8fd26f035d00ffe35c997f08fa1f6a8fa8225951bd7369b2
+    url: https://github.com/odoare/Image-In/releases/download/0.2/Image-In.0.2.LIN.x64.VST3.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - dll
+    type: archive
+    size: 8672590
+    sha256: 0668904841816519aa28740002a2e92a51f717c682fef9b7bccbd7e9253c437d
+    url: https://github.com/odoare/Image-In/releases/download/0.2/Image-In.0.2.WIN.x64.VST2.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 8739495
+    sha256: 437f3fb083b66341ff5d957d5370f021f65c7eeeedd0913d8eea8203bd52ecd7
+    url: https://github.com/odoare/Image-In/releases/download/0.2/Image-In.0.2.WIN.x64.VST3.zip
