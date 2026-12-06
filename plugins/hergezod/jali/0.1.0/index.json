@@ -1,0 +1,39 @@
+{
+  "name": "Jali",
+  "author": "hergezod",
+  "description": "Physical modelling instrument inspired by the Malian kora. Each note is a simulated string, with no samples.",
+  "license": "mit",
+  "type": "instrument",
+  "tags": [
+    "Physical Modeling",
+    "Kora",
+    "Strings",
+    "Plucked"
+  ],
+  "url": "https://github.com/hergezod/Jali",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/hergezod/jali/jali.jpg",
+  "date": "2026-09-14T12:23:43Z",
+  "changes": "First release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 231263,
+      "sha256": "9bafa55ebd84638eb6d347ef18a0bdde6188b2c87df3110c96df64c7e0fc3350",
+      "url": "https://github.com/hergezod/Jali/releases/download/v0.1/Jali_v0.1_x86_64_vst3.zip",
+      "downloads": 180
+    }
+  ],
+  "verified": true,
+  "downloads": 180
+}
