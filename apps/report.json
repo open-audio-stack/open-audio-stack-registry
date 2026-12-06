@@ -97,6 +97,24 @@
       ]
     }
   },
+  "stargatedaw/stargate": {
+    "24.2.2": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires manual installation steps, consider .deb and .rpm instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        }
+      ]
+    }
+  },
   "sonic-visualiser/sonic-visualiser": {
     "5.2.1": {
       "recs": [

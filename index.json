@@ -566,6 +566,125 @@
       },
       "downloads": 1037
     },
+    "stargatedaw/stargate": {
+      "slug": "stargatedaw/stargate",
+      "version": "24.2.2",
+      "versions": {
+        "24.2.2": {
+          "name": "Stargate DAW",
+          "author": "Stargate DAW",
+          "description": "Digital audio workstation with a sequencer, built-in instrument and effect plugins, and a wave editor.",
+          "license": "gpl-3.0",
+          "type": "tool",
+          "tags": [
+            "DAW",
+            "Sequencer",
+            "Wave Editor",
+            "Synth",
+            "Effect"
+          ],
+          "url": "https://github.com/stargatedaw/stargate",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/stargatedaw/stargate/stargate.jpg",
+          "date": "2024-01-29T02:52:08Z",
+          "changes": "Stargate DAW 24.02.2 stable release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 1715247,
+              "sha256": "850238e60a7a1529cec3c7540358988a5dd9543d28563c12c3d46fc6af3ab161",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/stargate-24.02.2-1.x86_64.rpm",
+              "downloads": 359
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 1201488,
+              "sha256": "a9f726dca1f5b30a723a512b10b73bb9f135bc08ddb574792654c34ea63ecb63",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/stargate-24.02.2-amd64.deb",
+              "downloads": 569
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 136593384,
+              "sha256": "602cb10b7b071397c6165b934fb16a9f3e8ed54e48add1c81875ef9714c0e81f",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-linux-x86_64.AppImage",
+              "downloads": 1247
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 42097329,
+              "sha256": "a7382bcc085977b0ae6f550694056d084cd72e6cd75ebf048168b55111b0432d",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-macos-intel-x86_64.dmg",
+              "downloads": 1657
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "type": "installer",
+              "size": 44299948,
+              "sha256": "e925b2b559bffe2c881af51e1fac68b4cbc8740720dcb536fdc3adc6823f40ae",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-macos-m1-arm64.dmg",
+              "downloads": 1378
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 39763343,
+              "sha256": "41dc847ece63a7bde0c6e37427fb6ec2cb8974412fbc86baa6ca0b46870091fb",
+              "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-win64-installer.exe",
+              "downloads": 3128
+            }
+          ],
+          "verified": true,
+          "downloads": 8338
+        }
+      },
+      "downloads": 8338
+    },
     "sonic-visualiser/sonic-visualiser": {
       "slug": "sonic-visualiser/sonic-visualiser",
       "version": "5.2.1",
@@ -992,7 +1111,7 @@
               "size": 26912256,
               "sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
               "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-pc-windows-msvc.exe",
-              "downloads": 71184
+              "downloads": 71190
             },
             {
               "systems": [
@@ -1012,10 +1131,10 @@
             }
           ],
           "verified": true,
-          "downloads": 303367
+          "downloads": 303373
         }
       },
-      "downloads": 303367
+      "downloads": 303373
     },
     "pkunk/pwrate": {
       "slug": "pkunk/pwrate",
@@ -1257,7 +1376,7 @@
               "size": 171891718,
               "sha256": "bac4f7dd5857b8bc722e85909f539d9230d2d1d1bb749a6ac776008cc44cc616",
               "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.exe",
-              "downloads": 66705
+              "downloads": 66713
             },
             {
               "systems": [
@@ -1272,14 +1391,14 @@
               "size": 168465334,
               "sha256": "475c577f8f42061abc8eef0d6648d772bef87fecd1e81cbf4e82e8a651669c56",
               "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.zip",
-              "downloads": 44993
+              "downloads": 44994
             }
           ],
           "verified": true,
-          "downloads": 135858
+          "downloads": 135867
         }
       },
-      "downloads": 135858
+      "downloads": 135867
     },
     "nseaseb/sysex77": {
       "slug": "nseaseb/sysex77",
@@ -2669,14 +2788,14 @@
               "size": 68721337,
               "sha256": "745658486f06e822d2098ded58cbaec216fd8e6041a4d3c8bcab31e521a26faa",
               "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_win.exe",
-              "downloads": 8692
+              "downloads": 8693
             }
           ],
           "verified": true,
-          "downloads": 11909
+          "downloads": 11910
         }
       },
-      "downloads": 11909
+      "downloads": 11910
     },
     "henquist/camilladsp": {
       "slug": "henquist/camilladsp",
@@ -4706,7 +4825,7 @@
               "size": 32584950,
               "sha256": "a35cfaa75c0585d8e94f5f63872b8375837b1d2550516293bc2f9f49dc85acbc",
               "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-WinPortableExe.zip",
-              "downloads": 2647
+              "downloads": 2649
             },
             {
               "systems": [
@@ -4725,10 +4844,10 @@
             }
           ],
           "verified": true,
-          "downloads": 10429
+          "downloads": 10431
         }
       },
-      "downloads": 10429
+      "downloads": 10431
     },
     "bambootracker/bambootracker": {
       "slug": "bambootracker/bambootracker",
@@ -17145,7 +17264,7 @@
               "size": 9551478,
               "sha256": "d025db2247ef1d80107febf0b890c20e57d57c2ad1c7c53c4aa6d6ed7f2750b6",
               "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Windows-v1.0.4-Installer.exe",
-              "downloads": 56
+              "downloads": 57
             },
             {
               "systems": [
@@ -17167,10 +17286,10 @@
             }
           ],
           "verified": true,
-          "downloads": 263
+          "downloads": 264
         }
       },
-      "downloads": 263
+      "downloads": 264
     },
     "tehguitarist/noamp-low-rider-di": {
       "slug": "tehguitarist/noamp-low-rider-di",
@@ -17325,7 +17444,7 @@
               "size": 19707401,
               "sha256": "8c0ed0c4690052f0dbb1cb87c82a88091573ceb2a5dd4888f5aee4630da4efcb",
               "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4-Installer.exe",
-              "downloads": 68
+              "downloads": 69
             },
             {
               "systems": [
@@ -17347,10 +17466,10 @@
             }
           ],
           "verified": true,
-          "downloads": 341
+          "downloads": 342
         }
       },
-      "downloads": 341
+      "downloads": 342
     },
     "synthesis/ftmsynth": {
       "slug": "synthesis/ftmsynth",
@@ -17754,7 +17873,7 @@
               "size": 416715686,
               "sha256": "b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07",
               "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg",
-              "downloads": 194002
+              "downloads": 194005
             },
             {
               "systems": [
@@ -17797,7 +17916,7 @@
             }
           ],
           "verified": true,
-          "downloads": 913540
+          "downloads": 913543
         },
         "1.3.1": {
           "name": "Surge XT",
@@ -17924,7 +18043,7 @@
           "downloads": 84807
         }
       },
-      "downloads": 998347
+      "downloads": 998350
     },
     "surge-synthesizer/stochas": {
       "slug": "surge-synthesizer/stochas",
@@ -23557,14 +23676,14 @@
               "size": 131505201,
               "sha256": "66c28ea361c86943b2e2bcda6ca48cf105fec4f60a8f40e7c6bbf584be45c654",
               "url": "https://github.com/sfzinstruments/karoryfer.bear-sax/releases/download/v1.004/Karoryfer.Bear_Sax.v1.004.zip",
-              "downloads": 8259
+              "downloads": 8260
             }
           ],
           "verified": true,
-          "downloads": 8259
+          "downloads": 8260
         }
       },
-      "downloads": 8259
+      "downloads": 8260
     },
     "sessionloops/pitchnet": {
       "slug": "sessionloops/pitchnet",
@@ -46354,7 +46473,7 @@
               "size": 6618368,
               "sha256": "8b297433273c2aa703e437c7fc3d6d9b23004971f32fb706628f1f0e0cb6133a",
               "url": "https://github.com/JonET/monksynth/releases/download/v1.0.2/MonkSynth-1.0.2-macOS-Setup.pkg",
-              "downloads": 1573
+              "downloads": 1574
             },
             {
               "systems": [
@@ -46451,7 +46570,7 @@
             }
           ],
           "verified": true,
-          "downloads": 7835
+          "downloads": 7836
         },
         "0.2.0-beta.15": {
           "name": "MonkSynth",
@@ -46587,7 +46706,7 @@
           "downloads": 19777
         }
       },
-      "downloads": 27612
+      "downloads": 27613
     },
     "jonasgrunau/open-audio-analyzer": {
       "slug": "jonasgrunau/open-audio-analyzer",
@@ -54960,7 +55079,8 @@
               "type": "archive",
               "size": 14667747,
               "sha256": "332d48d1198a6125f4efa6c7e6e2040128e8e82e822a7091fbf89c8e86ed9dd3",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-VST3-v2.0.5-Linux.tar.gz"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-VST3-v2.0.5-Linux.tar.gz",
+              "downloads": 28
             },
             {
               "systems": [
@@ -54977,7 +55097,8 @@
               "type": "archive",
               "size": 14206052,
               "sha256": "14e6e7bf684253facb534ae034bc7324772552997017fb03de608a8c6f25d476",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-CLAP-v2.0.5-Linux.tar.gz"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-CLAP-v2.0.5-Linux.tar.gz",
+              "downloads": 17
             },
             {
               "systems": [
@@ -54997,7 +55118,8 @@
               "type": "archive",
               "size": 35456862,
               "sha256": "b4ed6c4e995495f2b2156236585a18af54b3d90cf49809b9b5ec3170f0b0f984",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-macOS-Apple-Silicon.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-macOS-Apple-Silicon.zip",
+              "downloads": 149
             },
             {
               "systems": [
@@ -55017,7 +55139,8 @@
               "type": "archive",
               "size": 36053289,
               "sha256": "a919593efdf8de7bfea4fbaeed66cfc32f1a7a2ef6b3a6efa07f3a31e47c532b",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-macOS-Intel.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-macOS-Intel.zip",
+              "downloads": 29
             },
             {
               "systems": [
@@ -55037,7 +55160,8 @@
               "type": "archive",
               "size": 35723799,
               "sha256": "30f9d79c8c7b4af8639e380c3850f714855487b9c11dc7d2feba5ffef0864d1c",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-macOS-Apple-Silicon.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-macOS-Apple-Silicon.zip",
+              "downloads": 21
             },
             {
               "systems": [
@@ -55057,7 +55181,8 @@
               "type": "archive",
               "size": 36337219,
               "sha256": "fd4dce9e88cc2d0b4456b3f229095c26b9029af07565896d0384d3b9a30d1fb1",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-macOS-Intel.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-macOS-Intel.zip",
+              "downloads": 8
             },
             {
               "systems": [
@@ -55075,7 +55200,8 @@
               "type": "archive",
               "size": 33842957,
               "sha256": "3f072432ccb5b312ebebd0bb03ff45a9626d7d84a0511952cecd212c94598cc5",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-Windows.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-Windows.zip",
+              "downloads": 372
             },
             {
               "systems": [
@@ -55093,10 +55219,12 @@
               "type": "archive",
               "size": 29369782,
               "sha256": "8d5db775c64118416235aa6817ea8d9c1352d890605145661a9fc8a2e8a544b9",
-              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-Windows.zip"
+              "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Manual-Install-v2.0.5-Windows.zip",
+              "downloads": 37
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 661
         },
         "2.0.1": {
           "name": "Floe",
@@ -55276,7 +55404,7 @@
           "downloads": 516
         }
       },
-      "downloads": 516
+      "downloads": 1177
     },
     "flarkflarkflark/audiorestorationvst": {
       "slug": "flarkflarkflark/audiorestorationvst",
@@ -58590,8 +58718,7 @@
               "type": "archive",
               "size": 19243786,
               "sha256": "c9ee80db10448727edc69bec2eed9959995ca426315fdffbf1e9333a0fa8b13b",
-              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-au.zip",
-              "downloads": 30
+              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-au.zip"
             },
             {
               "systems": [
@@ -58609,8 +58736,7 @@
               "type": "archive",
               "size": 19018318,
               "sha256": "baa999000a805c776c32f727fccdf2a93a122b7a5b3caf1fbe4a6ff87b18e914",
-              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-clap.zip",
-              "downloads": 22
+              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-clap.zip"
             },
             {
               "systems": [
@@ -58628,15 +58754,12 @@
               "type": "archive",
               "size": 19034844,
               "sha256": "de8c964f218153551b0f0b654441f1bd0597898b884ada22b397a957e0040662",
-              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-vst3.zip",
-              "downloads": 29
+              "url": "https://github.com/DuckDSP/quackapella/releases/download/v0.1.0/Quackapella-0.1.0-macos-vst3.zip"
             }
           ],
-          "verified": true,
-          "downloads": 81
+          "verified": true
         }
-      },
-      "downloads": 81
+      }
     },
     "dspiveyvr/zenbleed": {
       "slug": "dspiveyvr/zenbleed",
@@ -63678,7 +63801,8 @@
               "type": "archive",
               "size": 1066421,
               "sha256": "d043e22cfbea3096e8bbdca347528933d5cad8921ff83758c1b09a7ce8cad3a7",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-macos.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-macos.zip",
+              "downloads": 11
             },
             {
               "systems": [
@@ -63695,7 +63819,8 @@
               "type": "archive",
               "size": 940851,
               "sha256": "52ebe98a6589bff5e434a0f23facc72e8b2f059deb32bc5e7a622b78e86e8947",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduo-new.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduo-new.zip",
+              "downloads": 19
             },
             {
               "systems": [
@@ -63712,7 +63837,8 @@
               "type": "archive",
               "size": 930328,
               "sha256": "4a407af99a3b995390a69b4d5ef6a2adf4b5ea92ad1732fd6ef0f65e68315814",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduox-new.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-modduox-new.zip",
+              "downloads": 4
             },
             {
               "systems": [
@@ -63729,7 +63855,8 @@
               "type": "archive",
               "size": 929814,
               "sha256": "c504d8bceca08ada614187306f364832e99252e192526c2e570c177b3c124cd7",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-moddwarf-new.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-moddwarf-new.zip",
+              "downloads": 13
             },
             {
               "systems": [
@@ -63746,7 +63873,8 @@
               "type": "archive",
               "size": 923199,
               "sha256": "1acfb97adf8eb64a22724c9149c823166d6d27d841eaf9d00b9999c72137ccf8",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-ubuntu.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-ubuntu.zip",
+              "downloads": 57
             },
             {
               "systems": [
@@ -63763,12 +63891,15 @@
               "type": "archive",
               "size": 808660,
               "sha256": "c3e825652296b467ad21128c7bb74da8fceb23f4331816d4df4cd660ff844404",
-              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-windows.zip"
+              "url": "https://github.com/davemollen/dm-Octaver/releases/download/v0.0.6/dm-Octaver-windows.zip",
+              "downloads": 32
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 136
         }
-      }
+      },
+      "downloads": 136
     },
     "davemollen/dm-lfo": {
       "slug": "davemollen/dm-lfo",
@@ -67215,8 +67346,7 @@
               "type": "installer",
               "size": 2990012,
               "sha256": "332749bba2fcfefeb68c105b9f55fd71aa7a8bfb524f592cbb68cc6c0581a767",
-              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Linux-x64-1.3.0.deb",
-              "downloads": 7966
+              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Linux-x64-1.3.0.deb"
             },
             {
               "systems": [
@@ -67237,8 +67367,7 @@
               "type": "installer",
               "size": 17091478,
               "sha256": "11705e4cfb023525e8b6830fb29feb046eac05688428a12a8fdad48dc9a9fdcf",
-              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg",
-              "downloads": 22617
+              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Mac-1.3.0.dmg"
             },
             {
               "systems": [
@@ -67257,15 +67386,12 @@
               "type": "installer",
               "size": 7958887,
               "sha256": "b1e2451ae66362bf82112e77fccc48a1233780b6cbfb58fe1a588b17a77456c5",
-              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Win-1.3.0.exe",
-              "downloads": 39116
+              "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Win-1.3.0.exe"
             }
           ],
-          "verified": true,
-          "downloads": 69699
+          "verified": true
         }
-      },
-      "downloads": 69699
+      }
     },
     "chowdhury-dsp/chowkick": {
       "slug": "chowdhury-dsp/chowkick",

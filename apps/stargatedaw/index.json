@@ -1,0 +1,121 @@
+{
+  "stargatedaw/stargate": {
+    "slug": "stargatedaw/stargate",
+    "version": "24.2.2",
+    "versions": {
+      "24.2.2": {
+        "name": "Stargate DAW",
+        "author": "Stargate DAW",
+        "description": "Digital audio workstation with a sequencer, built-in instrument and effect plugins, and a wave editor.",
+        "license": "gpl-3.0",
+        "type": "tool",
+        "tags": [
+          "DAW",
+          "Sequencer",
+          "Wave Editor",
+          "Synth",
+          "Effect"
+        ],
+        "url": "https://github.com/stargatedaw/stargate",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/stargatedaw/stargate/stargate.jpg",
+        "date": "2024-01-29T02:52:08Z",
+        "changes": "Stargate DAW 24.02.2 stable release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 1715247,
+            "sha256": "850238e60a7a1529cec3c7540358988a5dd9543d28563c12c3d46fc6af3ab161",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/stargate-24.02.2-1.x86_64.rpm",
+            "downloads": 359
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 1201488,
+            "sha256": "a9f726dca1f5b30a723a512b10b73bb9f135bc08ddb574792654c34ea63ecb63",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/stargate-24.02.2-amd64.deb",
+            "downloads": 569
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 136593384,
+            "sha256": "602cb10b7b071397c6165b934fb16a9f3e8ed54e48add1c81875ef9714c0e81f",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-linux-x86_64.AppImage",
+            "downloads": 1247
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 42097329,
+            "sha256": "a7382bcc085977b0ae6f550694056d084cd72e6cd75ebf048168b55111b0432d",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-macos-intel-x86_64.dmg",
+            "downloads": 1657
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "type": "installer",
+            "size": 44299948,
+            "sha256": "e925b2b559bffe2c881af51e1fac68b4cbc8740720dcb536fdc3adc6823f40ae",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-macos-m1-arm64.dmg",
+            "downloads": 1378
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 39763343,
+            "sha256": "41dc847ece63a7bde0c6e37427fb6ec2cb8974412fbc86baa6ca0b46870091fb",
+            "url": "https://github.com/stargatedaw/stargate/releases/download/release-24.02.2/StargateDAW-24.02.2-win64-installer.exe",
+            "downloads": 3128
+          }
+        ],
+        "verified": true,
+        "downloads": 8338
+      }
+    },
+    "downloads": 8338
+  }
+}
