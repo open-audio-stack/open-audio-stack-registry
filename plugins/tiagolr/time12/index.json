@@ -272,7 +272,8 @@
           ],
           "size": 5062415,
           "type": "archive",
-          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-linux-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-linux-v1.1.8.zip",
+          "downloads": 489
         },
         {
           "architectures": [
@@ -291,7 +292,8 @@
           ],
           "size": 12402163,
           "type": "archive",
-          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-macos-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-macos-v1.1.8.zip",
+          "downloads": 864
         },
         {
           "systems": [
@@ -309,11 +311,13 @@
           "type": "archive",
           "size": 5512940,
           "sha256": "74956708450ba450728dbd69400094e1568731c315a41a16b9593f5c689aa7d3",
-          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-win-v1.1.8.zip"
+          "url": "https://github.com/tiagolr/time12/releases/download/v1.1.8/time12-win-v1.1.8.zip",
+          "downloads": 2284
         }
       ],
-      "verified": true
+      "verified": true,
+      "downloads": 3637
     }
   },
-  "downloads": 14251
+  "downloads": 17888
 }

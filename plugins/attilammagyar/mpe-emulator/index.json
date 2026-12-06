@@ -1,0 +1,232 @@
+{
+  "slug": "attilammagyar/mpe-emulator",
+  "version": "1.2.4",
+  "versions": {
+    "1.2.4": {
+      "name": "MPE Emulator",
+      "author": "Attila Magyar",
+      "description": "MIDI proxy plugin that turns non-polyphonic MIDI from ordinary controllers into MPE, using configurable mappings and keyboard split rules.",
+      "license": "gpl-3.0",
+      "type": "tool",
+      "tags": [
+        "MIDI",
+        "MPE",
+        "Polyphonic",
+        "Expression"
+      ],
+      "url": "https://github.com/attilammagyar/mpe-emulator",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/attilammagyar/mpe-emulator/mpe-emulator.jpg",
+      "date": "2026-07-05T20:17:03Z",
+      "changes": "- Fixed state saving in some DAWs on systems with a non-English locale.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "so"
+          ],
+          "type": "archive",
+          "size": 1269875,
+          "sha256": "eb2c974ec91e14b304db193a2ca77b29b4d50063f39790cfc35d747461368690",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-linux-x86-sse2-fst.zip",
+          "downloads": 29
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 1462136,
+          "sha256": "22bd4097008a9923e9702b86bf7c62cb42be59d4b38b19a4d0aa9bd8bdfb8174",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-linux-x86-sse2-vst3_single.zip",
+          "downloads": 26
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "so"
+          ],
+          "type": "archive",
+          "size": 1260991,
+          "sha256": "b901dbead5b4a241006b2e5e51dd447cd76bebe80b4fe8d148a8f7bcb1028182",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-linux-x86_64-sse2-fst.zip",
+          "downloads": 42
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 1437725,
+          "sha256": "034ec5715e7eed2e1030fbe5f93e40a35fcee59e8a49c652150811474d38c1af",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-linux-x86_64-sse2-vst3_single.zip",
+          "downloads": 52
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst"
+          ],
+          "type": "installer",
+          "size": 1310037,
+          "sha256": "eee40dd408da1571c0a02aa36a2177853b09151ba5e45252e1f6c9ce59f5d7b6",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-macos-universal-fst_bundle-signed.pkg",
+          "downloads": 64
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "installer",
+          "size": 2006279,
+          "sha256": "2b6de552a0698f3570805520d7e144790a9b3f4cebce85154f2da05b469ca3d4",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-macos-universal-vst3_bundle-signed.pkg",
+          "downloads": 67
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            },
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x32",
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 8856941,
+          "sha256": "b9db7aafd58358f82c118b7dabd6e62ede88384b323b5592b9c090eeede4894e",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-sse2-vst3_bundle.zip",
+          "downloads": 55
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "dll"
+          ],
+          "type": "archive",
+          "size": 1864240,
+          "sha256": "b489997f103515f7ca403c59f2affb61c33da3d2cbe6dc1b24ca3e4cd761c387",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-windows-x86-sse2-fst.zip",
+          "downloads": 43
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 2122493,
+          "sha256": "818b10a8707f9197f8df9a06dd1a7931ee06e81c50e9bcd7f045c907d2aba2fb",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-windows-x86-sse2-vst3_single.zip",
+          "downloads": 57
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "dll"
+          ],
+          "type": "archive",
+          "size": 1853778,
+          "sha256": "3f8cdcea47fb78f4a71e4801bfd819eb313690dab956153628083d51f17e9be4",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-windows-x86_64-sse2-fst.zip",
+          "downloads": 178
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 2093424,
+          "sha256": "c9b4ac7a24a0fb9b47b653854e1a4c0ea63baacf0427155fe5443bb805cd62a9",
+          "url": "https://github.com/attilammagyar/mpe-emulator/releases/download/v1.2.4/mpe-emulator-1_2_4-windows-x86_64-sse2-vst3_single.zip",
+          "downloads": 151
+        }
+      ],
+      "verified": true,
+      "downloads": 764
+    }
+  },
+  "downloads": 764
+}
