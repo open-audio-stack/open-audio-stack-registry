@@ -52488,7 +52488,8 @@
             "type": "installer",
             "size": 29398028,
             "sha256": "c5bcba5215076f629c3442902eaba4825a7f71ac33fc2d793c7cb729bdeb17ad",
-            "url": "https://github.com/essej/paulxstretch/releases/download/v1.6.0/paulxstretch-1.6.0-mac.dmg"
+            "url": "https://github.com/essej/paulxstretch/releases/download/v1.6.0/paulxstretch-1.6.0-mac.dmg",
+            "downloads": 2688
           },
           {
             "systems": [
@@ -52508,12 +52509,15 @@
             "type": "installer",
             "size": 5891920,
             "sha256": "98017a1cd98219bdb4e7b3029d520928e602592921455f2e726a92ead488b226",
-            "url": "https://github.com/essej/paulxstretch/releases/download/v1.6.0/paulxstretch-1.6.0-win.exe"
+            "url": "https://github.com/essej/paulxstretch/releases/download/v1.6.0/paulxstretch-1.6.0-win.exe",
+            "downloads": 1886
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 4574
       }
-    }
+    },
+    "downloads": 4574
   },
   "erroreyes/crrshrr": {
     "slug": "erroreyes/crrshrr",
@@ -61003,15 +61007,12 @@
             "type": "installer",
             "size": 34589322,
             "sha256": "604d00333d5307a893c5dac4aab139027f62999543bba8765bd7b58b40b744cd",
-            "url": "https://github.com/cjitter/JCBReverb/releases/download/v1.0.2/JCBReverb-Installer.dmg",
-            "downloads": 39
+            "url": "https://github.com/cjitter/JCBReverb/releases/download/v1.0.2/JCBReverb-Installer.dmg"
           }
         ],
-        "verified": true,
-        "downloads": 39
+        "verified": true
       }
-    },
-    "downloads": 39
+    }
   },
   "cjitter/jcbmaximizer": {
     "slug": "cjitter/jcbmaximizer",
@@ -64607,7 +64608,7 @@
             "size": 9732601,
             "sha256": "0f33aee1572c346022c6775e5f004fc1461e4800d37f9190a9301184e4e340cd",
             "url": "https://github.com/benjamindehli/overtonium/releases/download/v1.19.0/Overtonium-v1.19.0-Windows.exe",
-            "downloads": 68
+            "downloads": 69
           },
           {
             "systems": [
@@ -64631,10 +64632,10 @@
           }
         ],
         "verified": true,
-        "downloads": 236
+        "downloads": 237
       }
     },
-    "downloads": 236
+    "downloads": 237
   },
   "bananaofhappiness/soundscope": {
     "slug": "bananaofhappiness/soundscope",
