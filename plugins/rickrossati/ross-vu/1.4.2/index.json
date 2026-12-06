@@ -1,0 +1,81 @@
+{
+  "name": "ROSS VU",
+  "author": "Ricardo Rossati",
+  "description": "Needle VU meter with measured ballistics and 4x oversampled true peak.",
+  "license": "gpl-3.0",
+  "type": "tool",
+  "tags": [
+    "Metering",
+    "VU Meter",
+    "True Peak"
+  ],
+  "url": "https://github.com/RickRossati/ross-vu",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/rickrossati/ross-vu/ross-vu.jpg",
+  "date": "2026-09-19T13:14:48Z",
+  "changes": "- Added a Windows standalone application.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 2193172,
+      "sha256": "cae6aaefd53075c1c793949b1c84c5caeb4d19c4bf1e41c47f21b3bff6959ecd",
+      "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.1-linux-x86_64.tar.gz",
+      "downloads": 148
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "exe"
+      ],
+      "type": "installer",
+      "size": 1185785,
+      "sha256": "5d15951937e44a3bfe8f311cead0707faace9aea524c157a4b9bbca0caeeeb98",
+      "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.2-windows-x64-setup.exe",
+      "downloads": 33
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 2707860,
+      "sha256": "d1a01c4d61b234e1dbf5d9e91aafa659ea6fac1398fa547897c300cd4c417966",
+      "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.2-windows-x64.zip",
+      "downloads": 123
+    }
+  ],
+  "verified": true,
+  "downloads": 304
+}

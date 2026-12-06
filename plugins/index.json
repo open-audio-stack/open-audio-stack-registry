@@ -4273,6 +4273,185 @@
       }
     }
   },
+  "wasted-audio/wstd-mseq": {
+    "slug": "wasted-audio/wstd-mseq",
+    "version": "1.0.1",
+    "versions": {
+      "1.0.1": {
+        "name": "WSTD MSEQ",
+        "author": "Wasted Audio",
+        "description": "Simple, aggressive mid-side EQ plugin.",
+        "license": "gpl-3.0",
+        "type": "effect",
+        "tags": [
+          "EQ",
+          "Mid Side"
+        ],
+        "url": "https://github.com/Wasted-Audio/wstd-mseq",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/wasted-audio/wstd-mseq/wstd-mseq.jpg",
+        "date": "2026-04-22T15:40:40Z",
+        "changes": "v1.0.1 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 923072,
+            "sha256": "dacf08f78687e5efbb6db46c824af9e287781dadc0911b1fdabc2571307f07f2",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-arm64.tar.xz"
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "arm32"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 873892,
+            "sha256": "efc416929097049a570f2e64b982ebe09020c274cd2c917d3a7a81519d9e3fd1",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-armhf.tar.xz"
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x32"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 1035168,
+            "sha256": "f802407d052efc3b0ab35ea02601e689a3ec906cd16ecb145f17904bf8152006",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-i686.tar.xz"
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 997892,
+            "sha256": "6b7d137e513cf05b17454ba7ca14a5445063ad7d387bb3d18ce8769a4c21a1b5",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-x86_64.tar.xz"
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2",
+              "vst"
+            ],
+            "type": "installer",
+            "size": 3136689,
+            "sha256": "f563585d5a788daa7481ef9aa3709a48582393d68bd0c1e21a1ad0a5b81a76a4",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-intel.pkg"
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2",
+              "vst"
+            ],
+            "type": "installer",
+            "size": 5812453,
+            "sha256": "b8bbac9292da6640daddbfee5eb874f9d02a13e93f8f812aecee454875df53f7",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-universal.pkg"
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x32"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 5515761,
+            "sha256": "322d8f99f6423ee0c5b1ace8e83254cbc8a27b1af6f65334c95fa10808b32a49",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win32.zip"
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "archive",
+            "size": 5316518,
+            "sha256": "47dfa6a1436442a2f6c43283495cd4f1508285eb7a62e8461f4c1d1453a9f4bf",
+            "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win64.zip"
+          }
+        ],
+        "verified": true
+      }
+    }
+  },
   "wasted-audio/wstd-fldr": {
     "slug": "wasted-audio/wstd-fldr",
     "version": "1.1.1",
@@ -5533,8 +5712,7 @@
             "type": "archive",
             "size": 57069152,
             "sha256": "4a1dcb5dfdc6f0b67868d1440dbe4de457d43a4bc8d779c5df12d1779e06e542",
-            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.standalone",
-            "downloads": 21
+            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.standalone"
           },
           {
             "systems": [
@@ -5551,8 +5729,7 @@
             "type": "archive",
             "size": 62181160,
             "sha256": "b19471c16e8b345d6b4d230017f58dd29804565ee2d5b4fddd1a086a26d18de3",
-            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.VST3.so",
-            "downloads": 24
+            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.VST3.so"
           },
           {
             "systems": [
@@ -5569,8 +5746,7 @@
             "type": "installer",
             "size": 4706816,
             "sha256": "3a9a8dda4d7dcbe02bcd4e6e927268d9503b18c2d43079f5f27feecba10ce52d",
-            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.standalone.exe",
-            "downloads": 53
+            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.standalone.exe"
           },
           {
             "systems": [
@@ -5587,15 +5763,12 @@
             "type": "archive",
             "size": 3470848,
             "sha256": "cb3723891d1e4fa6750b725f0270db3e4dcb323f4cbcb235d975a43982b4d04e",
-            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.VST3.vst3",
-            "downloads": 75
+            "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.VST3.vst3"
           }
         ],
-        "verified": true,
-        "downloads": 173
+        "verified": true
       }
-    },
-    "downloads": 173
+    }
   },
   "vvvar/peakeater": {
     "slug": "vvvar/peakeater",
@@ -6722,11 +6895,11 @@
             "size": 2397407,
             "sha256": "f60d40af58cf55b2131f4d2fdfe283f1434c01a26722fc55389d4db5f7c1b6d1",
             "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Windows.zip",
-            "downloads": 656
+            "downloads": 657
           }
         ],
         "verified": true,
-        "downloads": 1600
+        "downloads": 1601
       },
       "1.2.1": {
         "name": "OS-251",
@@ -6807,7 +6980,7 @@
         "downloads": 3244
       }
     },
-    "downloads": 4844
+    "downloads": 4845
   },
   "usdivad/melodrumatic": {
     "slug": "usdivad/melodrumatic",
@@ -8446,11 +8619,11 @@
             "size": 5539406,
             "sha256": "b5699e49850826a8279e315d51cc8cf92636fc98d5d649bcfadd7ae026982989",
             "url": "https://github.com/tiagolr/time12/releases/download/v1.2.3/time12-win-v1.2.3.zip",
-            "downloads": 5411
+            "downloads": 5414
           }
         ],
         "verified": true,
-        "downloads": 9472
+        "downloads": 9475
       },
       "1.2.2": {
         "name": "TIME-12",
@@ -8690,7 +8863,7 @@
         "downloads": 3637
       }
     },
-    "downloads": 17891
+    "downloads": 17894
   },
   "tiagolr/tetraop": {
     "slug": "tiagolr/tetraop",
@@ -12022,11 +12195,11 @@
             "size": 183385478,
             "sha256": "6e221e05f29254508142b9e0ed76a85f22fa1b512501bebde571951e7eefecca",
             "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-setup.exe",
-            "downloads": 621925
+            "downloads": 621932
           }
         ],
         "verified": true,
-        "downloads": 911869
+        "downloads": 911876
       },
       "1.3.1": {
         "name": "Surge XT",
@@ -12153,7 +12326,7 @@
         "downloads": 84801
       }
     },
-    "downloads": 996670
+    "downloads": 996677
   },
   "surge-synthesizer/stochas": {
     "slug": "surge-synthesizer/stochas",
@@ -12533,7 +12706,7 @@
             "size": 29354268,
             "sha256": "55418702355156b34ac1561fc00af5ca6ee744a3ac8a2187f4b7f11396afb624",
             "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.exe",
-            "downloads": 8286
+            "downloads": 8287
           },
           {
             "systems": [
@@ -12556,10 +12729,10 @@
           }
         ],
         "verified": true,
-        "downloads": 21371
+        "downloads": 21372
       }
     },
-    "downloads": 21371
+    "downloads": 21372
   },
   "surge-synthesizer/monique-monosynth": {
     "slug": "surge-synthesizer/monique-monosynth",
@@ -14928,7 +15101,7 @@
             "size": 140693153,
             "sha256": "4ba6eff849973238f45e0a3538b90c9a2d64c0b001d62882d0d337f46e0ddaa9",
             "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg",
-            "downloads": 24949
+            "downloads": 24950
           },
           {
             "systems": [
@@ -14953,10 +15126,10 @@
           }
         ],
         "verified": true,
-        "downloads": 46748
+        "downloads": 46749
       }
     },
-    "downloads": 46748
+    "downloads": 46749
   },
   "solidfuel/utility": {
     "slug": "solidfuel/utility",
@@ -16509,14 +16682,14 @@
             "size": 10349826,
             "sha256": "83e2825241d4e1c0ab2c44c91c0a9be6a94941a81df0c2fbe05e83b2650470da",
             "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-Windows.exe",
-            "downloads": 230066
+            "downloads": 230069
           }
         ],
         "verified": true,
-        "downloads": 232278
+        "downloads": 232281
       }
     },
-    "downloads": 232278
+    "downloads": 232281
   },
   "simohnf/sjf-wrecklessdelay": {
     "slug": "simohnf/sjf-wrecklessdelay",
@@ -16849,7 +17022,7 @@
             "size": 11872790,
             "sha256": "62c76af58bfec05ca6ef199befca7c2508e15a5e63bca076198d94f085c14da7",
             "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-macos.pkg",
-            "downloads": 4225
+            "downloads": 4227
           },
           {
             "systems": [
@@ -16891,10 +17064,10 @@
           }
         ],
         "verified": true,
-        "downloads": 19008
+        "downloads": 19010
       }
     },
-    "downloads": 19008
+    "downloads": 19010
   },
   "sfztools/sfizz": {
     "slug": "sfztools/sfizz",
@@ -17730,14 +17903,14 @@
             "size": 481838512,
             "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
             "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
-            "downloads": 13029
+            "downloads": 13030
           }
         ],
         "verified": true,
-        "downloads": 13029
+        "downloads": 13030
       }
     },
-    "downloads": 13029
+    "downloads": 13030
   },
   "sfzinstruments/bear-sax": {
     "slug": "sfzinstruments/bear-sax",
@@ -17856,7 +18029,7 @@
             "size": 135304864,
             "sha256": "57e5b27ebab0e83d5d1d2a6a43aa8b5b5e9e7f10c4169bd5ba2af57dd492c66b",
             "url": "https://github.com/SessionLoops/PitchNet/releases/download/v1.0.2/PitchNet_Installer.exe",
-            "downloads": 1672
+            "downloads": 1675
           },
           {
             "systems": [
@@ -17883,10 +18056,10 @@
           }
         ],
         "verified": true,
-        "downloads": 2598
+        "downloads": 2601
       }
     },
-    "downloads": 2598
+    "downloads": 2601
   },
   "sdatkinson/neural-amp-modeler": {
     "slug": "sdatkinson/neural-amp-modeler",
@@ -18663,7 +18836,7 @@
             "size": 25777215,
             "sha256": "09ac8733733ea28538d664aae9c4b22439b45ad0e59733f496dd296daf780d42",
             "url": "https://github.com/ryukau/UhhyouPluginsJuce/releases/download/UhhyouPluginsJuce0.2.0/UhhyouPlugins_Linux.zip",
-            "downloads": 182
+            "downloads": 183
           },
           {
             "systems": [
@@ -18705,10 +18878,10 @@
           }
         ],
         "verified": true,
-        "downloads": 365
+        "downloads": 366
       }
     },
-    "downloads": 365
+    "downloads": 366
   },
   "ryukau/trapezoidsynth": {
     "slug": "ryukau/trapezoidsynth",
@@ -21576,6 +21749,94 @@
       }
     },
     "downloads": 75
+  },
+  "rickrossati/ross-vu": {
+    "slug": "rickrossati/ross-vu",
+    "version": "1.4.2",
+    "versions": {
+      "1.4.2": {
+        "name": "ROSS VU",
+        "author": "Ricardo Rossati",
+        "description": "Needle VU meter with measured ballistics and 4x oversampled true peak.",
+        "license": "gpl-3.0",
+        "type": "tool",
+        "tags": [
+          "Metering",
+          "VU Meter",
+          "True Peak"
+        ],
+        "url": "https://github.com/RickRossati/ross-vu",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/rickrossati/ross-vu/ross-vu.jpg",
+        "date": "2026-09-19T13:14:48Z",
+        "changes": "- Added a Windows standalone application.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 2193172,
+            "sha256": "cae6aaefd53075c1c793949b1c84c5caeb4d19c4bf1e41c47f21b3bff6959ecd",
+            "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.1-linux-x86_64.tar.gz",
+            "downloads": 148
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "installer",
+            "size": 1185785,
+            "sha256": "5d15951937e44a3bfe8f311cead0707faace9aea524c157a4b9bbca0caeeeb98",
+            "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.2-windows-x64-setup.exe",
+            "downloads": 33
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 2707860,
+            "sha256": "d1a01c4d61b234e1dbf5d9e91aafa659ea6fac1398fa547897c300cd4c417966",
+            "url": "https://github.com/RickRossati/ross-vu/releases/download/v1.4.2/ROSS-VU-1.4.2-windows-x64.zip",
+            "downloads": 123
+          }
+        ],
+        "verified": true,
+        "downloads": 304
+      }
+    },
+    "downloads": 304
   },
   "resonantdsp/swankyamp": {
     "slug": "resonantdsp/swankyamp",
@@ -24619,7 +24880,7 @@
             "size": 772567838,
             "sha256": "44344723ec6b975d59823725277e886b5513a04cb397dff0a5ce8ad8e042564b",
             "url": "https://github.com/plugdata-team/plugdata/releases/download/v0.9.3/plugdata-macOS-Universal.pkg",
-            "downloads": 16634
+            "downloads": 16636
           },
           {
             "systems": [
@@ -24791,10 +25052,10 @@
           }
         ],
         "verified": true,
-        "downloads": 41012
+        "downloads": 41014
       }
     },
-    "downloads": 50221
+    "downloads": 50223
   },
   "pixelsncodes/lumen": {
     "slug": "pixelsncodes/lumen",
@@ -26309,7 +26570,7 @@
             "size": 2354720,
             "sha256": "f69b6ceadaa22bd9f19f760a185ecc36e1213090b6f038f617b9940abb716f37",
             "url": "https://github.com/oxesoft/oxefmsynth/releases/download/v2.0.0-beta3/oxefmsynth-linux-arm64.zip",
-            "downloads": 26
+            "downloads": 27
           },
           {
             "systems": [
@@ -26371,10 +26632,10 @@
           }
         ],
         "verified": true,
-        "downloads": 222
+        "downloads": 223
       }
     },
-    "downloads": 222
+    "downloads": 223
   },
   "otodesk4193/quadmorphfilter": {
     "slug": "otodesk4193/quadmorphfilter",
@@ -26901,11 +27162,11 @@
             "size": 18995388,
             "sha256": "431b2a4a6733b95245576e8a1027c639bd4000736ca0f3bba328157c912a05e2",
             "url": "https://github.com/OTODESK4193/ANATOMY/releases/download/V1.2.0/ANATOMY.vst3.zip",
-            "downloads": 187
+            "downloads": 188
           }
         ],
         "verified": true,
-        "downloads": 187
+        "downloads": 188
       },
       "1.0.0": {
         "name": "ANATOMY",
@@ -26945,7 +27206,7 @@
         "downloads": 866
       }
     },
-    "downloads": 1053
+    "downloads": 1054
   },
   "otodesk4193/ambience1.0.1": {
     "slug": "otodesk4193/ambience1.0.1",
@@ -31862,7 +32123,7 @@
             "size": 22447365,
             "sha256": "ca5f35f9dcd9a33f06490d3c92f04061a1a798cb81257d5ca5851bdda0824c66",
             "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
-            "downloads": 81664
+            "downloads": 81667
           },
           {
             "systems": [
@@ -31888,10 +32149,10 @@
           }
         ],
         "verified": true,
-        "downloads": 152842
+        "downloads": 152845
       }
     },
-    "downloads": 152842
+    "downloads": 152845
   },
   "michaelhurst97/noizier": {
     "slug": "michaelhurst97/noizier",
@@ -37160,7 +37421,7 @@
             "size": 255576396,
             "sha256": "9a4da228743bd3f0da94bfca8b4d0dca9e151b02ed9f4f4335038247d9233edd",
             "url": "https://github.com/leomccormack/SPARTA/releases/download/v1.8.2/MacOS_SPARTA_AU_2026_01_25_v1.8.2-signed.pkg",
-            "downloads": 1642
+            "downloads": 1643
           },
           {
             "systems": [
@@ -37179,7 +37440,7 @@
             "size": 255119568,
             "sha256": "938223e1c0e7a39dff0dc45318278d69f8b179231abbf2014abae8f75e893f2c",
             "url": "https://github.com/leomccormack/SPARTA/releases/download/v1.8.2/MacOS_SPARTA_VST3_2026_01_25_v1.8.2-signed.pkg",
-            "downloads": 1340
+            "downloads": 1341
           },
           {
             "systems": [
@@ -37198,7 +37459,7 @@
             "size": 255347208,
             "sha256": "19eed9fb91fba49182962d819216e436729161686cdbe35f5e40c0c865e47e30",
             "url": "https://github.com/leomccormack/SPARTA/releases/download/v1.8.2/MacOS_SPARTA_AAX_2026_01_25_v1.8.2-signed.pkg",
-            "downloads": 775
+            "downloads": 776
           },
           {
             "systems": [
@@ -37216,7 +37477,7 @@
             "size": 152853388,
             "sha256": "b73371264674b84baf8cca09374191af42ca6352499ccad1c5c620d00f841c78",
             "url": "https://github.com/leomccormack/SPARTA/releases/download/v1.8.2/Linux_SPARTA_VST_2026_01_25_v1.8.2.zip",
-            "downloads": 649
+            "downloads": 650
           },
           {
             "systems": [
@@ -37252,7 +37513,7 @@
             "size": 160563668,
             "sha256": "a5a64ceb4534950ede09101358d6b639450713ca4d60d467852635abb0dd3310",
             "url": "https://github.com/leomccormack/SPARTA/releases/download/v1.8.2/Linux_SPARTA_VST3_2026_01_25_v1.8.2.zip",
-            "downloads": 593
+            "downloads": 594
           },
           {
             "systems": [
@@ -37310,10 +37571,10 @@
           }
         ],
         "verified": true,
-        "downloads": 17416
+        "downloads": 17421
       }
     },
-    "downloads": 17416
+    "downloads": 17421
   },
   "lbartoletti/beatit": {
     "slug": "lbartoletti/beatit",
@@ -41008,7 +41269,7 @@
             "size": 233023461,
             "sha256": "79074c4c3b7cb1af79421d977cb3e727ed579f13f1947d052aee47cac960feff",
             "url": "https://github.com/jmantra/jdrummer/releases/download/Second/jdrummer_Linux_VST3.zip",
-            "downloads": 1415
+            "downloads": 1416
           },
           {
             "systems": [
@@ -41084,10 +41345,10 @@
           }
         ],
         "verified": true,
-        "downloads": 3733
+        "downloads": 3734
       }
     },
-    "downloads": 3733
+    "downloads": 3734
   },
   "jerryuhoo/fire": {
     "slug": "jerryuhoo/fire",
@@ -47361,7 +47622,7 @@
             "size": 24593897,
             "sha256": "44e5758c19b52db2b6c0c2928805893c6091aa163e31c184f617fa56d5d8f3ed",
             "url": "https://github.com/giulioz/smol-rack/releases/download/latest/RRV10.app.macOS.zip",
-            "downloads": 197
+            "downloads": 198
           },
           {
             "systems": [
@@ -47380,7 +47641,7 @@
             "size": 12075544,
             "sha256": "ea02c192ed21bfa58d46a2e9a783db7cbadacb5d27eb844c75473779d9df62f5",
             "url": "https://github.com/giulioz/smol-rack/releases/download/latest/RRV10.component.macOS.zip",
-            "downloads": 1513
+            "downloads": 1514
           },
           {
             "systems": [
@@ -47453,14 +47714,14 @@
             "size": 12096991,
             "sha256": "70ca41e3dab4a3fede0b27e407518a3ad6e4a3a95367681a0dc2b236dccd7ea6",
             "url": "https://github.com/giulioz/smol-rack/releases/download/latest/RRV10.vst3.macOS.zip",
-            "downloads": 1334
+            "downloads": 1335
           }
         ],
         "verified": true,
-        "downloads": 7861
+        "downloads": 7864
       }
     },
-    "downloads": 7861
+    "downloads": 7864
   },
   "giulioz/rdpiano": {
     "slug": "giulioz/rdpiano",
@@ -47573,7 +47834,7 @@
             "size": 10645504,
             "sha256": "0a7093a4dd4e4e537747e76d7d5d8efe71ce43d6ff99c295f89c456de7c8f420",
             "url": "https://github.com/giulioz/rdpiano/releases/download/latest/rdpiano_juce.vst3",
-            "downloads": 7468
+            "downloads": 7469
           },
           {
             "systems": [
@@ -47631,10 +47892,10 @@
           }
         ],
         "verified": true,
-        "downloads": 17756
+        "downloads": 17757
       }
     },
-    "downloads": 17756
+    "downloads": 17757
   },
   "geraldmwangi/guitarmidi-lv2": {
     "slug": "geraldmwangi/guitarmidi-lv2",
@@ -70031,14 +70292,14 @@
             "size": 6277710,
             "sha256": "214e68cff03bb8a9dc9219698bb827554a0f3aaa58329bdfbb054fc3573194c3",
             "url": "https://github.com/aaronaanderson/Terrain/releases/download/1.2.2/Terrain_1.2.2_Windows.zip",
-            "downloads": 1505
+            "downloads": 1506
           }
         ],
         "verified": true,
-        "downloads": 3067
+        "downloads": 3068
       }
     },
-    "downloads": 3067
+    "downloads": 3068
   },
   "a2aaron/nyasynth": {
     "slug": "a2aaron/nyasynth",

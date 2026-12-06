@@ -1,0 +1,173 @@
+{
+  "name": "WSTD MSEQ",
+  "author": "Wasted Audio",
+  "description": "Simple, aggressive mid-side EQ plugin.",
+  "license": "gpl-3.0",
+  "type": "effect",
+  "tags": [
+    "EQ",
+    "Mid Side"
+  ],
+  "url": "https://github.com/Wasted-Audio/wstd-mseq",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/wasted-audio/wstd-mseq/wstd-mseq.jpg",
+  "date": "2026-04-22T15:40:40Z",
+  "changes": "v1.0.1 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 923072,
+      "sha256": "dacf08f78687e5efbb6db46c824af9e287781dadc0911b1fdabc2571307f07f2",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-arm64.tar.xz"
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 873892,
+      "sha256": "efc416929097049a570f2e64b982ebe09020c274cd2c917d3a7a81519d9e3fd1",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-armhf.tar.xz"
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x32"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 1035168,
+      "sha256": "f802407d052efc3b0ab35ea02601e689a3ec906cd16ecb145f17904bf8152006",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-i686.tar.xz"
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 997892,
+      "sha256": "6b7d137e513cf05b17454ba7ca14a5445063ad7d387bb3d18ce8769a4c21a1b5",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-x86_64.tar.xz"
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2",
+        "vst"
+      ],
+      "type": "installer",
+      "size": 3136689,
+      "sha256": "f563585d5a788daa7481ef9aa3709a48582393d68bd0c1e21a1ad0a5b81a76a4",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-intel.pkg"
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2",
+        "vst"
+      ],
+      "type": "installer",
+      "size": 5812453,
+      "sha256": "b8bbac9292da6640daddbfee5eb874f9d02a13e93f8f812aecee454875df53f7",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-universal.pkg"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x32"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 5515761,
+      "sha256": "322d8f99f6423ee0c5b1ace8e83254cbc8a27b1af6f65334c95fa10808b32a49",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win32.zip"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap",
+        "lv2"
+      ],
+      "type": "archive",
+      "size": 5316518,
+      "sha256": "47dfa6a1436442a2f6c43283495cd4f1508285eb7a62e8461f4c1d1453a9f4bf",
+      "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win64.zip"
+    }
+  ],
+  "verified": true
+}
