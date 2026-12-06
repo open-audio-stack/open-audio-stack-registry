@@ -32582,6 +32582,95 @@
         }
       }
     },
+    "mtyas/topmodel": {
+      "slug": "mtyas/topmodel",
+      "version": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "name": "TopModel",
+          "author": "mtyas",
+          "description": "Physical modelling synthesizer for struck, plucked and bowed sounds, with 202 factory presets.",
+          "license": "gpl-3.0",
+          "type": "instrument",
+          "tags": [
+            "Synthesizer",
+            "Physical Modeling",
+            "Percussion",
+            "Strings"
+          ],
+          "url": "https://github.com/mtyas/TopModel",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/mtyas/topmodel/topmodel.jpg",
+          "date": "2026-09-12T19:09:15Z",
+          "changes": "Initial release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "elf"
+              ],
+              "type": "archive",
+              "size": 15543747,
+              "sha256": "e63632076c31876446b43b7c3724243ea5521ab0e44555a0dbc4da5c4b87db78",
+              "url": "https://github.com/mtyas/TopModel/releases/download/v1.0.0/TopModel-Linux.tar.gz",
+              "downloads": 371
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "app"
+              ],
+              "type": "archive",
+              "size": 24030830,
+              "sha256": "be1e3b2b9e311584f3e9971ea6a2d08fa11fae57bd7aa01d8c13b4238a3a4e40",
+              "url": "https://github.com/mtyas/TopModel/releases/download/v1.0.0/TopModel-macOS.zip",
+              "downloads": 106
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "exe"
+              ],
+              "type": "archive",
+              "size": 6551026,
+              "sha256": "2739d85e12eeb8434def400cab9bb5432414b7f24febecf3801a305d56f2d929",
+              "url": "https://github.com/mtyas/TopModel/releases/download/v1.0.0/TopModel-Windows.zip",
+              "downloads": 351
+            }
+          ],
+          "verified": true,
+          "downloads": 828
+        }
+      },
+      "downloads": 828
+    },
     "mtyas/forge64": {
       "slug": "mtyas/forge64",
       "version": "0.95.0",
