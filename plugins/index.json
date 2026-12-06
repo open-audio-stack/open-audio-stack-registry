@@ -12121,7 +12121,7 @@
             "size": 180883859,
             "sha256": "6fe3fb20ef21672666dddb816ad73f2966e98b70edad9189183451a255c2b2d1",
             "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win32-1.3.4-setup.exe",
-            "downloads": 23216
+            "downloads": 23217
           },
           {
             "systems": [
@@ -12145,7 +12145,7 @@
           }
         ],
         "verified": true,
-        "downloads": 911853
+        "downloads": 911854
       },
       "1.3.1": {
         "name": "Surge XT",
@@ -12272,7 +12272,7 @@
         "downloads": 84801
       }
     },
-    "downloads": 996654
+    "downloads": 996655
   },
   "surge-synthesizer/stochas": {
     "slug": "surge-synthesizer/stochas",
@@ -17926,11 +17926,11 @@
             "size": 3637345,
             "sha256": "8da37afde1f0797c773d6b8709da89bdda40c0e45f67cf3e4d87291e9b5e9da5",
             "url": "https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/download/v0.7.13/NeuralAmpModeler-v0.7.13-win.zip",
-            "downloads": 284003
+            "downloads": 284004
           }
         ],
         "verified": true,
-        "downloads": 370565
+        "downloads": 370566
       },
       "0.7.12": {
         "name": "Neural Amp Modeler",
@@ -17992,7 +17992,7 @@
         "downloads": 9436
       }
     },
-    "downloads": 380001
+    "downloads": 380002
   },
   "sapista/eq10q": {
     "slug": "sapista/eq10q",
@@ -28085,6 +28085,113 @@
       }
     },
     "downloads": 1543
+  },
+  "odoare/bloom": {
+    "slug": "odoare/bloom",
+    "version": "0.1.0",
+    "versions": {
+      "0.1.0": {
+        "name": "Bloom",
+        "author": "Olivier Doaré",
+        "description": "Virtual multi-take spreader: turns a take into pitch-shifted virtual takes placed around the listener, in stereo or Ambisonics.",
+        "license": "lgpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Doubler",
+          "Pitch Shifter",
+          "Spatial",
+          "Ambisonics"
+        ],
+        "url": "https://github.com/odoare/Bloom",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/bloom/bloom.jpg",
+        "date": "2026-08-05T11:02:56Z",
+        "changes": "Initial release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 6875027,
+            "sha256": "5aff81f61e75b2506efcd1c2b7234a87c7fdcc096f18596134768e88f8279f5f",
+            "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-Linux-x86_64.zip",
+            "downloads": 416
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 17184321,
+            "sha256": "ac4e1924f2c74b71d28681f6fa63df2a24275156ff969e63976545c5c239e72c",
+            "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-macOS-universal.zip",
+            "downloads": 324
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component"
+            ],
+            "type": "installer",
+            "size": 11107832,
+            "sha256": "ec302741429fd1becfd4fc76f882282a963d716dac9fb491f13da46da33447f7",
+            "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-macOS.pkg",
+            "downloads": 289
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 5796508,
+            "sha256": "25a1bcec90afefc9dd05817bc9476641540aa482b363280200d0a41292d386bd",
+            "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-Windows-x86_64.zip",
+            "downloads": 978
+          }
+        ],
+        "verified": true,
+        "downloads": 2007
+      }
+    },
+    "downloads": 2007
   },
   "odoare/ambirr2": {
     "slug": "odoare/ambirr2",

@@ -1,0 +1,100 @@
+{
+  "name": "Bloom",
+  "author": "Olivier Doaré",
+  "description": "Virtual multi-take spreader: turns a take into pitch-shifted virtual takes placed around the listener, in stereo or Ambisonics.",
+  "license": "lgpl-3.0",
+  "type": "effect",
+  "tags": [
+    "Doubler",
+    "Pitch Shifter",
+    "Spatial",
+    "Ambisonics"
+  ],
+  "url": "https://github.com/odoare/Bloom",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/bloom/bloom.jpg",
+  "date": "2026-08-05T11:02:56Z",
+  "changes": "Initial release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 6875027,
+      "sha256": "5aff81f61e75b2506efcd1c2b7234a87c7fdcc096f18596134768e88f8279f5f",
+      "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-Linux-x86_64.zip",
+      "downloads": 416
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 17184321,
+      "sha256": "ac4e1924f2c74b71d28681f6fa63df2a24275156ff969e63976545c5c239e72c",
+      "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-macOS-universal.zip",
+      "downloads": 324
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component"
+      ],
+      "type": "installer",
+      "size": 11107832,
+      "sha256": "ec302741429fd1becfd4fc76f882282a963d716dac9fb491f13da46da33447f7",
+      "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-macOS.pkg",
+      "downloads": 289
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 5796508,
+      "sha256": "25a1bcec90afefc9dd05817bc9476641540aa482b363280200d0a41292d386bd",
+      "url": "https://github.com/odoare/Bloom/releases/download/v0.1.0/Bloom-Windows-x86_64.zip",
+      "downloads": 978
+    }
+  ],
+  "verified": true,
+  "downloads": 2007
+}
