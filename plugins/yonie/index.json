@@ -334,10 +334,12 @@
             "type": "archive",
             "size": 6578131,
             "sha256": "2d87640761b57d1df82fe8bd91db42e2bd7c70b0d8a60c81861ba6135f5d3727",
-            "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip"
+            "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip",
+            "downloads": 421
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 421
       },
       "1.2.0": {
         "name": "Wet Delay",
@@ -377,10 +379,12 @@
             "type": "archive",
             "size": 4344927,
             "sha256": "5e0e783e930963b81912bf2b7c953dc5423dbb54ec288a80d31b1d2f795a2542",
-            "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip"
+            "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip",
+            "downloads": 56
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 56
       },
       "1.1.4": {
         "name": "Wet Delay",
@@ -425,7 +429,8 @@
         ],
         "verified": true
       }
-    }
+    },
+    "downloads": 477
   },
   "yonie/wetcompressor": {
     "slug": "yonie/wetcompressor",
@@ -471,10 +476,12 @@
             "type": "archive",
             "size": 11544448,
             "sha256": "a8c54e36ee9843c6987424ed4091af046a5966cba69f3c5c09aecdf90725a5d0",
-            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip"
+            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip",
+            "downloads": 507
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 507
       },
       "1.0.0": {
         "name": "Wet Compressor",
@@ -516,12 +523,15 @@
             "type": "archive",
             "size": 5268577,
             "sha256": "150b35c9d4f5b16032b827af961e4ab5799039699c0d1be8062528143923e4ee",
-            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip"
+            "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip",
+            "downloads": 643
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 643
       }
-    }
+    },
+    "downloads": 1150
   },
   "yonie/wetchorus": {
     "slug": "yonie/wetchorus",
@@ -561,7 +571,8 @@
             "type": "archive",
             "size": 10180758,
             "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+            "downloads": 274
           },
           {
             "systems": [
@@ -581,11 +592,14 @@
             "type": "archive",
             "size": 10180758,
             "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+            "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+            "downloads": 274
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 548
       }
-    }
+    },
+    "downloads": 548
   }
 }

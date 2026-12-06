@@ -53,7 +53,7 @@
               "size": 9202795,
               "sha256": "3c4c533bda0c5059eea3ddaea752d757ee2025041f0f47e6bcb0e87f6082b29f",
               "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip",
-              "downloads": 193747
+              "downloads": 193758
             },
             {
               "systems": [
@@ -73,10 +73,10 @@
             }
           ],
           "verified": true,
-          "downloads": 589442
+          "downloads": 589453
         }
       },
-      "downloads": 589442
+      "downloads": 589453
     },
     "stemdeckapp/stemdeck": {
       "slug": "stemdeckapp/stemdeck",
@@ -809,6 +809,141 @@
         }
       },
       "downloads": 9124
+    },
+    "milkytracker/milkytracker": {
+      "slug": "milkytracker/milkytracker",
+      "version": "1.5.1",
+      "versions": {
+        "1.5.1": {
+          "name": "MilkyTracker",
+          "author": "MilkyTracker",
+          "description": "Music editor compatible with Fasttracker II modules, with a classic tracker workflow.",
+          "license": "gpl-3.0",
+          "type": "tool",
+          "tags": [
+            "Tracker",
+            "Chiptune",
+            "Fasttracker II",
+            "Module"
+          ],
+          "url": "https://github.com/milkytracker/MilkyTracker",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/milkytracker/milkytracker/milkytracker.jpg",
+          "date": "2024-11-28T10:21:48Z",
+          "changes": "v1.05.01 release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 3680441,
+              "sha256": "aad3c67d73a7e46a8e6cfee72a8f26afc427074dc29170dd88ec28a50c110c2d",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-Linux.zip",
+              "downloads": 2572
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "type": "installer",
+              "size": 3185075,
+              "sha256": "cafe8e453bd692990096b3c80d772cc5e3d461a27a41d5589ae4a1c2634fe78f",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-Universal-Ventura.dmg",
+              "downloads": 700
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "type": "installer",
+              "size": 3188070,
+              "sha256": "465e399e5174255f33d92490052c7a851019bf5c9ba798bd83fc384158b05c71",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-Universal.dmg",
+              "downloads": 2554
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x32"
+              ],
+              "type": "archive",
+              "size": 1254613,
+              "sha256": "40e3d6218a48c7a93631a59b4d22df80cea914a03556cdbfe39346dd42bdd9a5",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-win32.zip",
+              "downloads": 3951
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 1379680,
+              "sha256": "d2af55f26fe51ae411fd30890d7840d8327c78307b602b335b94fac5af6d3844",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-win64.zip",
+              "downloads": 22943
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "type": "installer",
+              "size": 2102542,
+              "sha256": "a9cdbcedc29435c4cd968c9a6502e52c9183afb08697eac427672c60807b3491",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01_mac_arm64.dmg",
+              "downloads": 1217
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 4764864,
+              "sha256": "c7091769f1ccddfcd69aa9952e1d39a87ab818e5f9531d894078040021ea75c9",
+              "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/Milkytracker-x86_64.AppImage",
+              "downloads": 7430
+            }
+          ],
+          "verified": true,
+          "downloads": 41367
+        }
+      },
+      "downloads": 41367
     },
     "michele-perrone/openpiano": {
       "slug": "michele-perrone/openpiano",
@@ -7066,10 +7201,12 @@
               "type": "archive",
               "size": 6578131,
               "sha256": "2d87640761b57d1df82fe8bd91db42e2bd7c70b0d8a60c81861ba6135f5d3727",
-              "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip"
+              "url": "https://github.com/yonie/WetDelay/releases/download/v1.4.0/WetDelay-v1.4.0.zip",
+              "downloads": 421
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 421
         },
         "1.2.0": {
           "name": "Wet Delay",
@@ -7109,10 +7246,12 @@
               "type": "archive",
               "size": 4344927,
               "sha256": "5e0e783e930963b81912bf2b7c953dc5423dbb54ec288a80d31b1d2f795a2542",
-              "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip"
+              "url": "https://github.com/yonie/WetDelay/releases/download/v1.2.0/WetDelay-v1.2.0.zip",
+              "downloads": 56
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 56
         },
         "1.1.4": {
           "name": "Wet Delay",
@@ -7157,7 +7296,8 @@
           ],
           "verified": true
         }
-      }
+      },
+      "downloads": 477
     },
     "yonie/wetcompressor": {
       "slug": "yonie/wetcompressor",
@@ -7203,10 +7343,12 @@
               "type": "archive",
               "size": 11544448,
               "sha256": "a8c54e36ee9843c6987424ed4091af046a5966cba69f3c5c09aecdf90725a5d0",
-              "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip"
+              "url": "https://github.com/yonie/WetCompressor/releases/download/v1.2.0/WetCompressor-v1.2.0.zip",
+              "downloads": 507
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 507
         },
         "1.0.0": {
           "name": "Wet Compressor",
@@ -7248,12 +7390,15 @@
               "type": "archive",
               "size": 5268577,
               "sha256": "150b35c9d4f5b16032b827af961e4ab5799039699c0d1be8062528143923e4ee",
-              "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip"
+              "url": "https://github.com/yonie/WetCompressor/releases/download/v1.0.0/WetCompressor-v1.0.0.zip",
+              "downloads": 643
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 643
         }
-      }
+      },
+      "downloads": 1150
     },
     "yonie/wetchorus": {
       "slug": "yonie/wetchorus",
@@ -7293,7 +7438,8 @@
               "type": "archive",
               "size": 10180758,
               "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-              "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+              "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+              "downloads": 274
             },
             {
               "systems": [
@@ -7313,12 +7459,15 @@
               "type": "archive",
               "size": 10180758,
               "sha256": "fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a",
-              "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip"
+              "url": "https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip",
+              "downloads": 274
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 548
         }
-      }
+      },
+      "downloads": 548
     },
     "yokemura/magical8bitplug2": {
       "slug": "yokemura/magical8bitplug2",
@@ -7359,7 +7508,8 @@
               ],
               "size": 3718577,
               "type": "archive",
-              "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-win-210508.zip"
+              "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-win-210508.zip",
+              "downloads": 8397
             },
             {
               "architectures": [
@@ -7377,12 +7527,15 @@
               ],
               "size": 6050600,
               "type": "archive",
-              "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-mac-210508.zip"
+              "url": "https://github.com/yokemura/Magical8bitPlug2/releases/download/v1.0.1/Magical8bitPlug2-mac-210508.zip",
+              "downloads": 1512
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 9909
         }
-      }
+      },
+      "downloads": 9909
     },
     "yeeking/ai-improviser-plugin": {
       "slug": "yeeking/ai-improviser-plugin",
@@ -7423,7 +7576,8 @@
               "type": "archive",
               "size": 33681871,
               "sha256": "a52af7d75b9da2bb92ce51f624f4c61a2da6fc99a948572646bb32f82c77896e",
-              "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/macos-v41.zip"
+              "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/macos-v41.zip",
+              "downloads": 52
             },
             {
               "systems": [
@@ -7440,12 +7594,15 @@
               "type": "archive",
               "size": 5855219,
               "sha256": "efb90e64928e4003c316ba3abda86e99394737974f2f238c744f9a5de05d672a",
-              "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/win_v4.zip"
+              "url": "https://github.com/yeeking/ai-improviser-plugin/releases/download/v4.0/win_v4.zip",
+              "downloads": 168
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 220
         }
-      }
+      },
+      "downloads": 220
     },
     "yan-h/midi-lattice": {
       "slug": "yan-h/midi-lattice",
@@ -7484,12 +7641,15 @@
               "type": "archive",
               "size": 7053748,
               "sha256": "b540947d25f4ea192dd74c62f4badeb17d04ff4adcc71652e7dd8c0e014ac593",
-              "url": "https://github.com/yan-h/midi_lattice/releases/download/v0.1.1/OSX.zip"
+              "url": "https://github.com/yan-h/midi_lattice/releases/download/v0.1.1/OSX.zip",
+              "downloads": 33
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 33
         }
-      }
+      },
+      "downloads": 33
     },
     "xunil-cloud/cloudreverb": {
       "slug": "xunil-cloud/cloudreverb",
@@ -7526,7 +7686,8 @@
               "type": "archive",
               "size": 7050789,
               "sha256": "81cda6a9979cdbaf4d7a261338e59b87c2d4f4a123d05049a5aeaaabe399e6d1",
-              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Linux-x86_64.zip"
+              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Linux-x86_64.zip",
+              "downloads": 517
             },
             {
               "systems": [
@@ -7547,7 +7708,8 @@
               "type": "archive",
               "size": 15082485,
               "sha256": "88b60035570f680e29ccc2465711dd1ea9886d80c6c1bcca5f8bf09b2cd49b9c",
-              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip"
+              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-macOS.zip",
+              "downloads": 249
             },
             {
               "systems": [
@@ -7566,12 +7728,15 @@
               "type": "archive",
               "size": 8238611,
               "sha256": "2674dab0c2dd58bb98cc9acdb612cc411b5baa7d896db20127b21fc6a22868a2",
-              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Windows-x86_64.zip"
+              "url": "https://github.com/xunil-cloud/CloudReverb/releases/download/v0.5/CloudReverb-v0.5-Windows-x86_64.zip",
+              "downloads": 550
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1316
         }
-      }
+      },
+      "downloads": 1316
     },
     "xivilay/scale-remapper": {
       "slug": "xivilay/scale-remapper",
@@ -7613,7 +7778,8 @@
               "type": "archive",
               "size": 2489885,
               "sha256": "387715ad8bc17f541022aaa08684ce5da10f18be14461c91bd1ef2f1073429f9",
-              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_macos.7z"
+              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_macos.7z",
+              "downloads": 69
             },
             {
               "systems": [
@@ -7632,7 +7798,8 @@
               "type": "archive",
               "size": 3148978,
               "sha256": "04f59770a01ccacb1453cf3a50d75ade8ab0d737bf1e76bdbf91bca41806adb4",
-              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_ubuntu.7z"
+              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_ubuntu.7z",
+              "downloads": 63
             },
             {
               "systems": [
@@ -7651,12 +7818,15 @@
               "type": "archive",
               "size": 2984095,
               "sha256": "941fcb0e6a6cc0ad827798a4c5a87d320a03a04a18c0fef5ee67af8c1038d89f",
-              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_windows.7z"
+              "url": "https://github.com/xivilay/scale-remapper/releases/download/v0.7.6/ScaleRemapper_windows.7z",
+              "downloads": 185
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 317
         }
-      }
+      },
+      "downloads": 317
     },
     "wormjuicedev/cypher": {
       "slug": "wormjuicedev/cypher",
@@ -7693,7 +7863,8 @@
               "type": "archive",
               "size": 915999474,
               "sha256": "314a21923b212eab6fb76b87a738d80d17290efd027ee8a4730642b99727ab12",
-              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher-v0.1.4-Linux-x86_64.zip"
+              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher-v0.1.4-Linux-x86_64.zip",
+              "downloads": 33
             },
             {
               "systems": [
@@ -7710,7 +7881,8 @@
               "type": "archive",
               "size": 909982816,
               "sha256": "2141dfdfe48c9f82971b5192c5f06a048e4eeb2c3b50b4b0d22bd3d358ee68b2",
-              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher-v0.1.4-Windows-x86_64.zip"
+              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher-v0.1.4-Windows-x86_64.zip",
+              "downloads": 44
             },
             {
               "systems": [
@@ -7727,12 +7899,15 @@
               "type": "archive",
               "size": 1049085822,
               "sha256": "c5c41b74027929d168656835b45908937a0027f0d9a5b5d8e9856df90e82d2dd",
-              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher.0.1.4.Linux.Arm64.zip"
+              "url": "https://github.com/WormJuiceDev/Cypher/releases/download/v0.1.4/Cypher.0.1.4.Linux.Arm64.zip",
+              "downloads": 32
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 109
         }
-      }
+      },
+      "downloads": 109
     },
     "wolf-plugins/wolf-spectrum": {
       "slug": "wolf-plugins/wolf-spectrum",
@@ -7770,7 +7945,8 @@
               "type": "archive",
               "size": 491519,
               "sha256": "858c16bf594ace122cee1854024fb8719c232f593d3ecf3dccee72f22c0b2a08",
-              "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-linux-vst2.tar.gz"
+              "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-linux-vst2.tar.gz",
+              "downloads": 355
             },
             {
               "systems": [
@@ -7787,12 +7963,15 @@
               "type": "archive",
               "size": 853466,
               "sha256": "7728372c985c4cb0019f5000858d9486a0444f70fed3c44cac724c05db19c94d",
-              "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-windows-vst2.zip"
+              "url": "https://github.com/wolf-plugins/wolf-spectrum/releases/download/v1.0.0/wolf-spectrum-v1.0.0-windows-vst2.zip",
+              "downloads": 1194
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1549
         }
-      }
+      },
+      "downloads": 1549
     },
     "wolf-plugins/wolf-shaper": {
       "slug": "wolf-plugins/wolf-shaper",
@@ -7834,7 +8013,8 @@
               "type": "archive",
               "size": 4923270,
               "sha256": "79a2e37416be98b8b393d0732c0e49af4f769cc9d0010ecd60e0d740233b46c2",
-              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-arm64.zip"
+              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-arm64.zip",
+              "downloads": 179
             },
             {
               "systems": [
@@ -7855,7 +8035,8 @@
               "type": "archive",
               "size": 5089663,
               "sha256": "8b844e9b535d2b8a8a07fc6cec207beae8161f7d6da36e4a856a766aa441b848",
-              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-x64.zip"
+              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-linux-x64.zip",
+              "downloads": 1351
             },
             {
               "systems": [
@@ -7877,7 +8058,8 @@
               "type": "archive",
               "size": 5980398,
               "sha256": "19bba017c8eed9b697712d0f1e769ab30eb785534c152e6783017735fe73de03",
-              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-macos-universal.zip"
+              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2-macos-universal.zip",
+              "downloads": 2838
             },
             {
               "systems": [
@@ -7898,12 +8080,15 @@
               "type": "archive",
               "size": 5481008,
               "sha256": "42a703a5f71b19855d9213d57f2261d2182c73c73d39730775188df3e4c47da9",
-              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2+20230515144200-windows-x64.zip"
+              "url": "https://github.com/wolf-plugins/wolf-shaper/releases/download/v1.0.2/wolf-shaper-v1.0.2+20230515144200-windows-x64.zip",
+              "downloads": 6722
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 11090
         }
-      }
+      },
+      "downloads": 11090
     },
     "whoadrian/midipad": {
       "slug": "whoadrian/midipad",
@@ -7939,7 +8124,8 @@
               "type": "archive",
               "size": 1638327,
               "sha256": "37570c70426deef420874217d4f5616186c397d23605b6e607982532e5c992c2",
-              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/mac_AU.zip"
+              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/mac_AU.zip",
+              "downloads": 154
             },
             {
               "systems": [
@@ -7956,7 +8142,8 @@
               "type": "archive",
               "size": 1645585,
               "sha256": "ec1ff30e347357184ba223946f00f83a4c5b0405996b68fbc34576302b36f8cf",
-              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/mac_VST3.zip"
+              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/mac_VST3.zip",
+              "downloads": 178
             },
             {
               "systems": [
@@ -7973,12 +8160,15 @@
               "type": "archive",
               "size": 1648548,
               "sha256": "cb8e1ce65056d2b5ff256dad49709d6ef9d24e888d39e53d00dba3676fc4fc57",
-              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/win_VST3.zip"
+              "url": "https://github.com/whoadrian/MidiPad/releases/download/v0.2.0/win_VST3.zip",
+              "downloads": 295
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 627
         }
-      }
+      },
+      "downloads": 627
     },
     "wheatbread1306/dcoffsetter": {
       "slug": "wheatbread1306/dcoffsetter",
@@ -8013,12 +8203,15 @@
               "type": "archive",
               "size": 2458337,
               "sha256": "3aae5e64f8a186973ffab7434f68787b148ce30c2462630220bce612c5811983",
-              "url": "https://github.com/wheatBread1306/DCOffsetter/releases/download/1.0.1/DCOffsetter_win64_1.0.1.zip"
+              "url": "https://github.com/wheatBread1306/DCOffsetter/releases/download/1.0.1/DCOffsetter_win64_1.0.1.zip",
+              "downloads": 88
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 88
         }
-      }
+      },
+      "downloads": 88
     },
     "werman/noise-suppression-for-voice": {
       "slug": "werman/noise-suppression-for-voice",
@@ -8057,7 +8250,8 @@
               "type": "archive",
               "size": 36831356,
               "sha256": "811390b6eb6e28dde023c70590c74d26e74ebb2e595bcf4b95af2341db160e99",
-              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/linux-rnnoise.zip"
+              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/linux-rnnoise.zip",
+              "downloads": 24115
             },
             {
               "systems": [
@@ -8078,7 +8272,8 @@
               "type": "archive",
               "size": 81797637,
               "sha256": "53c41fe3ce8af529b1d2d18802ecbd7e9f0b6d7ad013fd5f92f6af974472a9e9",
-              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/macos-rnnoise.zip"
+              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/macos-rnnoise.zip",
+              "downloads": 11323
             },
             {
               "systems": [
@@ -8097,12 +8292,15 @@
               "type": "archive",
               "size": 37740885,
               "sha256": "e4dcc186102850f8dcebeb766ad1bf34c24f6280bd614ef84b72dae4783fc517",
-              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/win-rnnoise.zip"
+              "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.10/win-rnnoise.zip",
+              "downloads": 372399
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 407837
         }
-      }
+      },
+      "downloads": 407837
     },
     "webprofusion/soundshed-guitar": {
       "slug": "webprofusion/soundshed-guitar",
@@ -8223,7 +8421,8 @@
               "type": "archive",
               "size": 895724,
               "sha256": "a64406286b54893eeafcf2f27223c09aa0c70a1c19a8c406d598b7fe6d19ca2b",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 26
             },
             {
               "systems": [
@@ -8243,7 +8442,8 @@
               "type": "archive",
               "size": 860324,
               "sha256": "a3b62ae0fe11f96f33039aff29cba69304120124e6834a195b9403b5efea3533",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 6
             },
             {
               "systems": [
@@ -8263,7 +8463,8 @@
               "type": "archive",
               "size": 1006840,
               "sha256": "10098a1806c16f602712c892741a9eecdd93417c59ca49e3f097234edea2b32c",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-i686.tar.xz",
+              "downloads": 6
             },
             {
               "systems": [
@@ -8283,7 +8484,8 @@
               "type": "archive",
               "size": 975864,
               "sha256": "a06fe9a142762cdac2d5fbe4076144862197bafdf0f70e35020c69acf885262b",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 159
             },
             {
               "systems": [
@@ -8303,7 +8505,8 @@
               "type": "installer",
               "size": 3094929,
               "sha256": "5fed29bf8a658885bd14ff13c55e8aa08e9c3b33074213b407c450beda82e420",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-intel.pkg",
+              "downloads": 25
             },
             {
               "systems": [
@@ -8324,7 +8527,8 @@
               "type": "installer",
               "size": 5727586,
               "sha256": "f2ecc00c75cc49e4a2e367fb3c09da428f52102677d6e74e40cbac2ec79c57c3",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-macos-universal.pkg",
+              "downloads": 51
             },
             {
               "systems": [
@@ -8344,7 +8548,8 @@
               "type": "archive",
               "size": 5426685,
               "sha256": "941fc4c8c12260da420a7d5539c06f44f99805130b37d614d6f5e75cc3799470",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win32.zip",
+              "downloads": 14
             },
             {
               "systems": [
@@ -8364,12 +8569,15 @@
               "type": "archive",
               "size": 5237881,
               "sha256": "9147a389fac46b1d83e83a0c363e903090e8005648f65ff45b571d91ce5b08a6",
-              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-smthr/releases/download/v1.1.1/wstd-smthr-v1.1.1-win64.zip",
+              "downloads": 130
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 417
         }
-      }
+      },
+      "downloads": 417
     },
     "wasted-audio/wstd-mseq": {
       "slug": "wasted-audio/wstd-mseq",
@@ -8407,7 +8615,8 @@
               "type": "archive",
               "size": 923072,
               "sha256": "dacf08f78687e5efbb6db46c824af9e287781dadc0911b1fdabc2571307f07f2",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-arm64.tar.xz",
+              "downloads": 15
             },
             {
               "systems": [
@@ -8426,7 +8635,8 @@
               "type": "archive",
               "size": 873892,
               "sha256": "efc416929097049a570f2e64b982ebe09020c274cd2c917d3a7a81519d9e3fd1",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-armhf.tar.xz",
+              "downloads": 13
             },
             {
               "systems": [
@@ -8445,7 +8655,8 @@
               "type": "archive",
               "size": 1035168,
               "sha256": "f802407d052efc3b0ab35ea02601e689a3ec906cd16ecb145f17904bf8152006",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-i686.tar.xz",
+              "downloads": 13
             },
             {
               "systems": [
@@ -8464,7 +8675,8 @@
               "type": "archive",
               "size": 997892,
               "sha256": "6b7d137e513cf05b17454ba7ca14a5445063ad7d387bb3d18ce8769a4c21a1b5",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-linux-x86_64.tar.xz",
+              "downloads": 144
             },
             {
               "systems": [
@@ -8484,7 +8696,8 @@
               "type": "installer",
               "size": 3136689,
               "sha256": "f563585d5a788daa7481ef9aa3709a48582393d68bd0c1e21a1ad0a5b81a76a4",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-intel.pkg",
+              "downloads": 18
             },
             {
               "systems": [
@@ -8505,7 +8718,8 @@
               "type": "installer",
               "size": 5812453,
               "sha256": "b8bbac9292da6640daddbfee5eb874f9d02a13e93f8f812aecee454875df53f7",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-macos-universal.pkg",
+              "downloads": 52
             },
             {
               "systems": [
@@ -8524,7 +8738,8 @@
               "type": "archive",
               "size": 5515761,
               "sha256": "322d8f99f6423ee0c5b1ace8e83254cbc8a27b1af6f65334c95fa10808b32a49",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win32.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -8543,12 +8758,15 @@
               "type": "archive",
               "size": 5316518,
               "sha256": "47dfa6a1436442a2f6c43283495cd4f1508285eb7a62e8461f4c1d1453a9f4bf",
-              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-mseq/releases/download/v1.0.1/wstd-mseq-v1.0.1-win64.zip",
+              "downloads": 114
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 387
         }
-      }
+      },
+      "downloads": 387
     },
     "wasted-audio/wstd-fldr": {
       "slug": "wasted-audio/wstd-fldr",
@@ -8587,7 +8805,8 @@
               "type": "archive",
               "size": 897052,
               "sha256": "319bf7050c0f2be1c8e224866645f8019aab2d467dbdb042e51662825066c446",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 25
             },
             {
               "systems": [
@@ -8607,7 +8826,8 @@
               "type": "archive",
               "size": 860732,
               "sha256": "69c2f3704c635a05fd43364d08d4a25b4fd24f9ae1c21437706061978316bd92",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 7
             },
             {
               "systems": [
@@ -8627,7 +8847,8 @@
               "type": "archive",
               "size": 1006016,
               "sha256": "00f225462f1d209de43b7b3c24309436bb9703dc6c9fdc428fdcf471d8fd3d35",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-i686.tar.xz",
+              "downloads": 9
             },
             {
               "systems": [
@@ -8647,7 +8868,8 @@
               "type": "archive",
               "size": 975640,
               "sha256": "279949dd02759db216c5f893eafa8bbe6867d5484bf99a382525bb2990b82759",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 138
             },
             {
               "systems": [
@@ -8667,7 +8889,8 @@
               "type": "installer",
               "size": 3094020,
               "sha256": "4e5a189630161bb04514dd40225c93c9016a50e7b72428b12a574941fb9651b1",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-intel.pkg",
+              "downloads": 19
             },
             {
               "systems": [
@@ -8688,7 +8911,8 @@
               "type": "installer",
               "size": 5727978,
               "sha256": "312bec354e2ff6fb41ee0a7f97384d92c4eaf22d904615a5dbb5d9cbbb5e7c77",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-macos-universal.pkg",
+              "downloads": 65
             },
             {
               "systems": [
@@ -8708,7 +8932,8 @@
               "type": "archive",
               "size": 5426745,
               "sha256": "f2b89e1d876e20bd0ee4b943e7a3e8982915913f7a3eff82d60af3059ce6ebe0",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win32.zip",
+              "downloads": 12
             },
             {
               "systems": [
@@ -8728,12 +8953,15 @@
               "type": "archive",
               "size": 5237122,
               "sha256": "ff02331c435f22381a1c56642140d949fedb571a000c1a9be8a83b711574bc93",
-              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-fldr/releases/download/v1.1.1/wstd-fldr-v1.1.1-win64.zip",
+              "downloads": 147
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 422
         }
-      }
+      },
+      "downloads": 422
     },
     "wasted-audio/wstd-flangr": {
       "slug": "wasted-audio/wstd-flangr",
@@ -8772,7 +9000,8 @@
               "type": "archive",
               "size": 902812,
               "sha256": "ee8c3fdd1ed3bf78c13580b0c28fbf479fa820a9aefc4a93a8a5be8537039ba5",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 49
             },
             {
               "systems": [
@@ -8792,7 +9021,8 @@
               "type": "archive",
               "size": 865880,
               "sha256": "993cda9584c7aa22059263d00c758892649b8a810fc1a39a05c3ca90515eafc6",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 7
             },
             {
               "systems": [
@@ -8812,7 +9042,8 @@
               "type": "archive",
               "size": 1012276,
               "sha256": "948310da987aa23346b9e9ea9b5ac20e92bc5ca0189e46c2382d47d7742bc896",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-i686.tar.xz",
+              "downloads": 26
             },
             {
               "systems": [
@@ -8832,7 +9063,8 @@
               "type": "archive",
               "size": 981808,
               "sha256": "71822bc6dccfc1ca6c830e98f1abf513a27d41739d39b14d3354633c06c09594",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 218
             },
             {
               "systems": [
@@ -8852,7 +9084,8 @@
               "type": "installer",
               "size": 3109936,
               "sha256": "fe577637d229821134e441e9e57ef2bde80162328193f4eb94356129dace667b",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-intel.pkg",
+              "downloads": 46
             },
             {
               "systems": [
@@ -8873,7 +9106,8 @@
               "type": "installer",
               "size": 5760847,
               "sha256": "5c9f70ff07dc14d6f7b18f9a0552c962991ee430766992d4f0ad0efbfaf28bce",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-macos-universal.pkg",
+              "downloads": 124
             },
             {
               "systems": [
@@ -8893,7 +9127,8 @@
               "type": "archive",
               "size": 5451023,
               "sha256": "3c9ec6426bd4757426de41bd65b32d311380761b846058732b10226721d06ee4",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win32.zip",
+              "downloads": 32
             },
             {
               "systems": [
@@ -8913,12 +9148,15 @@
               "type": "archive",
               "size": 5258651,
               "sha256": "cb36998f57a5a97c2b0d360024dfe6b623eed9312926852b2efcf60229ce539f",
-              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-flangr/releases/download/v1.1.1/wstd-flangr-v1.1.1-win64.zip",
+              "downloads": 221
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 723
         }
-      }
+      },
+      "downloads": 723
     },
     "wasted-audio/wstd-eq": {
       "slug": "wasted-audio/wstd-eq",
@@ -8957,7 +9195,8 @@
               "type": "archive",
               "size": 917196,
               "sha256": "a03e2074945d485e5c50a78d94292cf76f0472db6619680ca244bd3de0c951e6",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 67
             },
             {
               "systems": [
@@ -8977,7 +9216,8 @@
               "type": "archive",
               "size": 869512,
               "sha256": "f76f625df9122d242c26b4a8b33baddbb8fd999a7a929167c9f77a200df6b8bd",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 22
             },
             {
               "systems": [
@@ -8997,7 +9237,8 @@
               "type": "archive",
               "size": 1028856,
               "sha256": "1ba3b232b4291d8bd128ebb76cac5272416d5165ef5886c2be8bed8a3bba7796",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-i686.tar.xz",
+              "downloads": 39
             },
             {
               "systems": [
@@ -9017,7 +9258,8 @@
               "type": "archive",
               "size": 989692,
               "sha256": "8c79675a4379125e894416430cde82ec81734512b8b0e55c8745c939e24ddd25",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 206
             },
             {
               "systems": [
@@ -9037,7 +9279,8 @@
               "type": "installer",
               "size": 3123950,
               "sha256": "db8d231113bcf375c5f7f6eded6f232fb79bac41b9398fa15a5a70d36adede26",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-intel.pkg",
+              "downloads": 59
             },
             {
               "systems": [
@@ -9058,7 +9301,8 @@
               "type": "installer",
               "size": 5787847,
               "sha256": "436e117faeba8d10d4865336c38e202b6b943db0f69fb22d21b3f092e242cf82",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-macos-universal.pkg",
+              "downloads": 107
             },
             {
               "systems": [
@@ -9078,7 +9322,8 @@
               "type": "archive",
               "size": 5500683,
               "sha256": "7a35df66b63597167394faac6b416721181ffddc5c766a72c23debb6b78d24d3",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win32.zip",
+              "downloads": 42
             },
             {
               "systems": [
@@ -9098,12 +9343,15 @@
               "type": "archive",
               "size": 5304497,
               "sha256": "6de83eff0e7f97f35b96d4213112ebed40e13fb0b32f6481346ae8ae71cb01cb",
-              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-eq/releases/download/v1.1.1/wstd-eq-v1.1.1-win64.zip",
+              "downloads": 184
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 726
         }
-      }
+      },
+      "downloads": 726
     },
     "wasted-audio/wstd-dlay": {
       "slug": "wasted-audio/wstd-dlay",
@@ -9142,7 +9390,8 @@
               "type": "archive",
               "size": 914856,
               "sha256": "703cff530fc8d23ca0747787ef5cf7f8229d24420f4c598ebcc328eb2678f744",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 25
             },
             {
               "systems": [
@@ -9162,7 +9411,8 @@
               "type": "archive",
               "size": 875652,
               "sha256": "af73f5d5c7f4d6d3498746223a40b16a3c0b2f7813226a08ce213fe330d3f2b0",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 6
             },
             {
               "systems": [
@@ -9182,7 +9432,8 @@
               "type": "archive",
               "size": 1030828,
               "sha256": "e5f34a537b415b1b4f2887db9f7bac4b36d397c77939f81135b18bb19a0dcd79",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-i686.tar.xz",
+              "downloads": 9
             },
             {
               "systems": [
@@ -9202,7 +9453,8 @@
               "type": "archive",
               "size": 996176,
               "sha256": "211b881e16b9a2c60af9f08a7ce277a38faa6f875d39abd880e134b6e2a68a49",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 210
             },
             {
               "systems": [
@@ -9222,7 +9474,8 @@
               "type": "installer",
               "size": 3144710,
               "sha256": "86a36de8c5bf2644f6e4c7143189491ea14d5d869f310e3568e42779f7e51b9c",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-intel.pkg",
+              "downloads": 19
             },
             {
               "systems": [
@@ -9243,7 +9496,8 @@
               "type": "installer",
               "size": 5823000,
               "sha256": "ee69f6bec1714ea1768628178f5778c5435507fa0a8e7aebb6cbcbc97cb6e3d2",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-macos-universal.pkg",
+              "downloads": 81
             },
             {
               "systems": [
@@ -9263,7 +9517,8 @@
               "type": "archive",
               "size": 5481966,
               "sha256": "e335596563b620fb5ab5ac120373f41252fa0d8ead653ca54fecf45f45990d29",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win32.zip",
+              "downloads": 12
             },
             {
               "systems": [
@@ -9283,12 +9538,15 @@
               "type": "archive",
               "size": 5288107,
               "sha256": "0d9ca539d710b3c7edf97a5f9f1aa38cf2969141555166e7fc7f04411146ffee",
-              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-dlay/releases/download/v1.1.1/wstd-dlay-v1.1.1-win64.zip",
+              "downloads": 169
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 531
         }
-      }
+      },
+      "downloads": 531
     },
     "wasted-audio/wstd-crshr": {
       "slug": "wasted-audio/wstd-crshr",
@@ -9327,7 +9585,8 @@
               "type": "archive",
               "size": 889412,
               "sha256": "6c4c199969fb91d6fb75df33effe8c6ce8be97cfcb5fe939227b34b7165c4e9b",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 29
             },
             {
               "systems": [
@@ -9347,7 +9606,8 @@
               "type": "archive",
               "size": 853696,
               "sha256": "ae782458afa20f56225df239684680c4c9f19a1052798f9f5075201fc5d52a0a",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 7
             },
             {
               "systems": [
@@ -9367,7 +9627,8 @@
               "type": "archive",
               "size": 996968,
               "sha256": "a735aeb6188b8c10680dd1373609df377b5f330fa83c31786226054365c4b152",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-i686.tar.xz",
+              "downloads": 8
             },
             {
               "systems": [
@@ -9387,7 +9648,8 @@
               "type": "archive",
               "size": 968576,
               "sha256": "33f11e70a1ee4e97ead0d375520163fd5c03bc4b0edaccf2c0769f6d1798a1f8",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 168
             },
             {
               "systems": [
@@ -9407,7 +9669,8 @@
               "type": "installer",
               "size": 3074289,
               "sha256": "6f09950e0344025b4c4b11e6a206cdc57d69f0fec63021a7f05e6cb4c22e4d16",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-intel.pkg",
+              "downloads": 22
             },
             {
               "systems": [
@@ -9428,7 +9691,8 @@
               "type": "installer",
               "size": 5681350,
               "sha256": "328947ec9dee52cdacdb95e3c0459bfc049041c6c75f8ad128839f7e16592197",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-macos-universal.pkg",
+              "downloads": 68
             },
             {
               "systems": [
@@ -9448,7 +9712,8 @@
               "type": "archive",
               "size": 5415862,
               "sha256": "5058efd406c9b884ad4cbd46b20ae832a73e92432b0d0cd65af1e24d94a000f0",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win32.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -9468,12 +9733,15 @@
               "type": "archive",
               "size": 5224569,
               "sha256": "5fa9b2b867fa5293bb24cad84a4a4896ae20993fc1f4c46e3f5f8ffb13228e24",
-              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-crshr/releases/download/v1.1.1/wstd-crshr-v1.1.1-win64.zip",
+              "downloads": 149
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 469
         }
-      }
+      },
+      "downloads": 469
     },
     "wasted-audio/wstd-3q": {
       "slug": "wasted-audio/wstd-3q",
@@ -9511,7 +9779,8 @@
               "type": "archive",
               "size": 920100,
               "sha256": "06d6b7581d1cdd37ab29e2e9ac639c00329ab20d20e5ad1db693d2af317801e8",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-arm64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-arm64.tar.xz",
+              "downloads": 37
             },
             {
               "systems": [
@@ -9530,7 +9799,8 @@
               "type": "archive",
               "size": 872960,
               "sha256": "de7c899c557c9f55c054c845b52f1600783a837c6bf4443cf40c40aa32008e21",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-armhf.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-armhf.tar.xz",
+              "downloads": 24
             },
             {
               "systems": [
@@ -9549,7 +9819,8 @@
               "type": "archive",
               "size": 1032492,
               "sha256": "8bf0b83eb8c3106ec650fe7e2eea436bf75129d275bd8b2648ff695f8dc98a81",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-i686.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-i686.tar.xz",
+              "downloads": 17
             },
             {
               "systems": [
@@ -9568,7 +9839,8 @@
               "type": "archive",
               "size": 993304,
               "sha256": "7b66418ea7accb46f15573b36fd585f1a6600d6864f70bc13ba2bb0d970147ae",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-x86_64.tar.xz"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-linux-x86_64.tar.xz",
+              "downloads": 172
             },
             {
               "systems": [
@@ -9588,7 +9860,8 @@
               "type": "installer",
               "size": 3131256,
               "sha256": "f10cb50a2a2cd1b8474397255e6e02f8668928aa527ea6f6dfdb6e335b744584",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-intel.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-intel.pkg",
+              "downloads": 14
             },
             {
               "systems": [
@@ -9609,7 +9882,8 @@
               "type": "installer",
               "size": 5800332,
               "sha256": "d0a137591fa9518e48c6a73687a763fcac6af2c928e0f5701ba3b194b7bb60cf",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-universal.pkg"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-macos-universal.pkg",
+              "downloads": 49
             },
             {
               "systems": [
@@ -9628,7 +9902,8 @@
               "type": "archive",
               "size": 5508913,
               "sha256": "8e8615ebb65e2ead63efd7b51a3bdeaad5cbcf66c8e3890ac0b84938472fe8d0",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win32.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win32.zip",
+              "downloads": 29
             },
             {
               "systems": [
@@ -9647,12 +9922,15 @@
               "type": "archive",
               "size": 5313401,
               "sha256": "8ff9aeabf5be6359428127d61eee08c705573f6b019958c7d7fc6989d8994ab1",
-              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win64.zip"
+              "url": "https://github.com/Wasted-Audio/wstd-3q/releases/download/v1.1.1/wstd-3q-v1.1.1-win64.zip",
+              "downloads": 79
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 421
         }
-      }
+      },
+      "downloads": 421
     },
     "wamphyre/oxygen": {
       "slug": "wamphyre/oxygen",
@@ -9689,10 +9967,12 @@
               "type": "archive",
               "size": 3100739,
               "sha256": "68bd6aa2e03b046116b6b46e873341bd2dc453e82d02c5ed024d335c2a1c760b",
-              "url": "https://github.com/Wamphyre/oXygen/releases/download/v1.2.1/oXygen-1.2.1-Linux-x86_64.zip"
+              "url": "https://github.com/Wamphyre/oXygen/releases/download/v1.2.1/oXygen-1.2.1-Linux-x86_64.zip",
+              "downloads": 303
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 303
         },
         "1.1.1": {
           "name": "oXygen",
@@ -9725,12 +10005,15 @@
               "type": "archive",
               "size": 3086575,
               "sha256": "113dd871039c188802a8ceccf1c7381280c67b29ef1008026a888c9f58a42fde",
-              "url": "https://github.com/Wamphyre/oXygen/releases/download/v1.1.1/oXygen-1.1.1-linux-x86_64.zip"
+              "url": "https://github.com/Wamphyre/oXygen/releases/download/v1.1.1/oXygen-1.1.1-linux-x86_64.zip",
+              "downloads": 101
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 101
         }
-      }
+      },
+      "downloads": 404
     },
     "wamphyre/drumcraker": {
       "slug": "wamphyre/drumcraker",
@@ -9768,12 +10051,15 @@
               "type": "archive",
               "size": 5511536,
               "sha256": "14ec7c52110b08ea9b050982390dbbb05d8a91c9b38ff4750e4987739fb4af31",
-              "url": "https://github.com/Wamphyre/DrumCraker/releases/download/v1.3.4/DrumCraker-Linux.vst3.zip"
+              "url": "https://github.com/Wamphyre/DrumCraker/releases/download/v1.3.4/DrumCraker-Linux.vst3.zip",
+              "downloads": 279
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 279
         }
-      }
+      },
+      "downloads": 279
     },
     "waddafunk/oscilloscope": {
       "slug": "waddafunk/oscilloscope",
@@ -9810,7 +10096,8 @@
               "type": "archive",
               "size": 57069152,
               "sha256": "4a1dcb5dfdc6f0b67868d1440dbe4de457d43a4bc8d779c5df12d1779e06e542",
-              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.standalone"
+              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.standalone",
+              "downloads": 21
             },
             {
               "systems": [
@@ -9827,7 +10114,8 @@
               "type": "archive",
               "size": 62181160,
               "sha256": "b19471c16e8b345d6b4d230017f58dd29804565ee2d5b4fddd1a086a26d18de3",
-              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.VST3.so"
+              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Linux.VST3.so",
+              "downloads": 24
             },
             {
               "systems": [
@@ -9844,7 +10132,8 @@
               "type": "installer",
               "size": 4706816,
               "sha256": "3a9a8dda4d7dcbe02bcd4e6e927268d9503b18c2d43079f5f27feecba10ce52d",
-              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.standalone.exe"
+              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.standalone.exe",
+              "downloads": 53
             },
             {
               "systems": [
@@ -9861,12 +10150,15 @@
               "type": "archive",
               "size": 3470848,
               "sha256": "cb3723891d1e4fa6750b725f0270db3e4dcb323f4cbcb235d975a43982b4d04e",
-              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.VST3.vst3"
+              "url": "https://github.com/waddafunk/Oscilloscope/releases/download/v0.5.0/Windows.VST3.vst3",
+              "downloads": 75
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 173
         }
-      }
+      },
+      "downloads": 173
     },
     "vvvar/peakeater": {
       "slug": "vvvar/peakeater",
@@ -9906,7 +10198,8 @@
               ],
               "size": 4586800,
               "type": "archive",
-              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-Linux-x86_64.zip"
+              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-Linux-x86_64.zip",
+              "downloads": 3752
             },
             {
               "architectures": [
@@ -9927,7 +10220,8 @@
               ],
               "size": 10279669,
               "type": "installer",
-              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-macOS-universal.dmg"
+              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-macOS-universal.dmg",
+              "downloads": 6388
             },
             {
               "architectures": [
@@ -9946,12 +10240,15 @@
               ],
               "size": 3727973,
               "type": "archive",
-              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-Windows-x86_64.zip"
+              "url": "https://github.com/vvvar/PeakEater/releases/download/v0.8.2/peakeater-v0.8.2-Windows-x86_64.zip",
+              "downloads": 13190
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 23330
         }
-      }
+      },
+      "downloads": 23330
     },
     "vsicurella/supervirtualkeyboard": {
       "slug": "vsicurella/supervirtualkeyboard",
@@ -9991,7 +10288,8 @@
               "type": "archive",
               "size": 3929621,
               "sha256": "ff7b99dd4ff9382e778dd3d1a15cb762ea7c5354474e2300ca6ef3046f18aa2a",
-              "url": "https://github.com/vsicurella/SuperVirtualKeyboard/releases/download/0.021/SuperVirtualKeyboard_Mac_v0.021.zip"
+              "url": "https://github.com/vsicurella/SuperVirtualKeyboard/releases/download/0.021/SuperVirtualKeyboard_Mac_v0.021.zip",
+              "downloads": 103
             },
             {
               "systems": [
@@ -10009,12 +10307,15 @@
               "type": "archive",
               "size": 3736386,
               "sha256": "45ab2f3e7739a9ba009dd29e517466b172422da652f17d0e2334742a0cf7a72a",
-              "url": "https://github.com/vsicurella/SuperVirtualKeyboard/releases/download/0.021/SuperVirtualKeyboard_Win-v0.021.zip"
+              "url": "https://github.com/vsicurella/SuperVirtualKeyboard/releases/download/0.021/SuperVirtualKeyboard_Win-v0.021.zip",
+              "downloads": 297
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 400
         }
-      }
+      },
+      "downloads": 400
     },
     "vivekvjyn/sound-of-music": {
       "slug": "vivekvjyn/sound-of-music",
@@ -10051,7 +10352,8 @@
               "type": "archive",
               "size": 4997120,
               "sha256": "1b7ff51bdd7132878ab8d103a294d7afea6cd2d0bc415e0c9bce373f99aa7327",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-linux-lv2.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-linux-lv2.tar",
+              "downloads": 17
             },
             {
               "systems": [
@@ -10068,7 +10370,8 @@
               "type": "archive",
               "size": 5273600,
               "sha256": "27b35ea5af961d298ea017f7d32d2031e312c8051874af9976a3b18b680b1a77",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-linux-vst3.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-linux-vst3.tar",
+              "downloads": 36
             },
             {
               "systems": [
@@ -10086,7 +10389,8 @@
               "type": "archive",
               "size": 8335360,
               "sha256": "f837813701736dfe41fdb1db6ce06194ed02df2fa09de335d588b5481fd6df58",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-au.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-au.tar",
+              "downloads": 6
             },
             {
               "systems": [
@@ -10104,7 +10408,8 @@
               "type": "archive",
               "size": 8103936,
               "sha256": "654a9ae33e5be6808df9460e06953006e2a07131a39f7a150db14aaefbb5deb2",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-lv2.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-lv2.tar",
+              "downloads": 3
             },
             {
               "systems": [
@@ -10122,7 +10427,8 @@
               "type": "archive",
               "size": 8438784,
               "sha256": "093d16f3ace16274c798f445466da5624bb580534a4f18d6b1a782efc06512a3",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-vst3.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-macos-vst3.tar",
+              "downloads": 39
             },
             {
               "systems": [
@@ -10139,7 +10445,8 @@
               "type": "archive",
               "size": 6440960,
               "sha256": "ba1370fd56cc66094c6828f1101e7809bce639e4090738338b89d483edd67310",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-windows-lv2.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-windows-lv2.tar",
+              "downloads": 10
             },
             {
               "systems": [
@@ -10156,12 +10463,15 @@
               "type": "archive",
               "size": 6594560,
               "sha256": "0c55b3f7f2d11db15ba71444f5b76e867ef0bf7395085035b7932d1e4b63a92d",
-              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-windows-vst3.tar"
+              "url": "https://github.com/vivekvjyn/Sound-of-Music/releases/download/v1.0.0/Sound.of.Music.1-windows-vst3.tar",
+              "downloads": 82
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 193
         }
-      }
+      },
+      "downloads": 193
     },
     "vivekvjyn/pulp-fiction": {
       "slug": "vivekvjyn/pulp-fiction",
@@ -10201,7 +10511,8 @@
               "type": "archive",
               "size": 15457762,
               "sha256": "101d5cd7bb53706ec4d27a377be9f61a11719cfd7a5acdb26f5e33202a95d2e1",
-              "url": "https://github.com/vivekvjyn/Pulp-Fiction/releases/download/tremolo/Pulp_fiction_linux_vst3.zip"
+              "url": "https://github.com/vivekvjyn/Pulp-Fiction/releases/download/tremolo/Pulp_fiction_linux_vst3.zip",
+              "downloads": 185
             },
             {
               "systems": [
@@ -10218,12 +10529,15 @@
               "type": "archive",
               "size": 19843584,
               "sha256": "979f9354c62efe6f33fc0a486cc4fb19a3195897a137ae5a3a8e583d3b5edc48",
-              "url": "https://github.com/vivekvjyn/Pulp-Fiction/releases/download/tremolo/Pulp.fiction.vst3"
+              "url": "https://github.com/vivekvjyn/Pulp-Fiction/releases/download/tremolo/Pulp.fiction.vst3",
+              "downloads": 259
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 444
         }
-      }
+      },
+      "downloads": 444
     },
     "vitling/crypt": {
       "slug": "vitling/crypt",
@@ -10321,12 +10635,15 @@
               "type": "archive",
               "size": 179446,
               "sha256": "65196e9f5dc5067d33280bccb28622c3e6095db624ab04c1aac052b8657f3691",
-              "url": "https://github.com/vertver/Dynation/releases/download/1.3/dynation.zip"
+              "url": "https://github.com/vertver/Dynation/releases/download/1.3/dynation.zip",
+              "downloads": 137
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 137
         }
-      }
+      },
+      "downloads": 137
     },
     "vastdynamics/vaporizer2": {
       "slug": "vastdynamics/vaporizer2",
@@ -10372,7 +10689,8 @@
               "type": "archive",
               "size": 636191008,
               "sha256": "26817c1ad039b5a30d6259094f130831c4dee62ffc7c886ae1fc45441b625aa7",
-              "url": "https://github.com/VASTDynamics/Vaporizer2/releases/download/v3.5.0/Vaporizer2_installer_OSX64_3.5.0.zip"
+              "url": "https://github.com/VASTDynamics/Vaporizer2/releases/download/v3.5.0/Vaporizer2_installer_OSX64_3.5.0.zip",
+              "downloads": 4686
             },
             {
               "systems": [
@@ -10393,12 +10711,15 @@
               "type": "archive",
               "size": 421509729,
               "sha256": "75891d485ffa1f98b6a975e7dc0def3ca45f1cb70437a2370ac778b736cdd11e",
-              "url": "https://github.com/VASTDynamics/Vaporizer2/releases/download/v3.5.0/Vaporizer2_installer_win_3.5.0.zip"
+              "url": "https://github.com/VASTDynamics/Vaporizer2/releases/download/v3.5.0/Vaporizer2_installer_win_3.5.0.zip",
+              "downloads": 13539
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 18225
         }
-      }
+      },
+      "downloads": 18225
     },
     "valsteen/midi-bpm-detection": {
       "slug": "valsteen/midi-bpm-detection",
@@ -10436,7 +10757,8 @@
               "type": "archive",
               "size": 3746789,
               "sha256": "01a046eb6e074caf724742bfff6c0e0e79ff4c4618e78677730b210a68caeb63",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-linux-x86_64.zip",
+              "downloads": 28
             },
             {
               "systems": [
@@ -10453,7 +10775,8 @@
               "type": "archive",
               "size": 2889986,
               "sha256": "ae1cad9da66c9be8ff876a442c2ac64ec4169c34cd516b3be44b17d425b7d180",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-macos-arm64.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -10470,7 +10793,8 @@
               "type": "archive",
               "size": 3223418,
               "sha256": "925a8e7d0dd1642bc6c179fa30b6c27ac299b56ad4745edeeaef3c760f9da8eb",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-macos-x86_64.zip",
+              "downloads": 10
             },
             {
               "systems": [
@@ -10487,7 +10811,8 @@
               "type": "archive",
               "size": 3130126,
               "sha256": "d7dfdaf54f51578a86c2873c6740db8512b1c0ac9cc863541a3d0cf7859a9d12",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-windows-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-clap-windows-x86_64.zip",
+              "downloads": 20
             },
             {
               "systems": [
@@ -10504,7 +10829,8 @@
               "type": "archive",
               "size": 7733553,
               "sha256": "307e74f7077529fa21f5478dc34d6605a506ed2e7ff3985f717e07262dd28706",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-linux-x86_64.zip",
+              "downloads": 10
             },
             {
               "systems": [
@@ -10521,7 +10847,8 @@
               "type": "archive",
               "size": 6212055,
               "sha256": "80b1ab0556ad0ee3d15e1239619df6961ff90dd07b0b646ed987b8fe7134ab6e",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-macos-arm64.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -10538,7 +10865,8 @@
               "type": "archive",
               "size": 6712436,
               "sha256": "342673b4dcdcbb9f2b220881f27d82f67adb6358e62702f53eea98ec6cfef91b",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-desktop-macos-x86_64.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -10555,7 +10883,8 @@
               "type": "archive",
               "size": 3765547,
               "sha256": "c5abf2a374e648c30973f6d608c6d2eb1a3cbb81bd81e152c8b0e88bd147a03f",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-linux-x86_64.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -10572,7 +10901,8 @@
               "type": "archive",
               "size": 2906756,
               "sha256": "360d650402df6231d8014b1218aed16e8756e8b1d77b4c2fbefb75542e5e2550",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-macos-arm64.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -10589,7 +10919,8 @@
               "type": "archive",
               "size": 3234922,
               "sha256": "2e701cbbcb08d1f7b6fbeb23569353053030c56a3cf13811e75497d5e1788255",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-macos-x86_64.zip",
+              "downloads": 29
             },
             {
               "systems": [
@@ -10606,10 +10937,12 @@
               "type": "archive",
               "size": 3140474,
               "sha256": "eec04be147f58d75960f77cffd663208c8eafdf401c1e88cd9819617f3048605",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-windows-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.2.0/midi-bpm-detector-v0.2.0-vst3-windows-x86_64.zip",
+              "downloads": 64
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 257
         },
         "0.1.0": {
           "name": "MIDI BPM Detection",
@@ -10643,7 +10976,8 @@
               "type": "archive",
               "size": 3283306,
               "sha256": "6e61debe0c8ade44e5b01fec7acd339237ab2afa3d60b3cac5cc132ecfd34067",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-linux-x86_64.zip",
+              "downloads": 12
             },
             {
               "systems": [
@@ -10660,7 +10994,8 @@
               "type": "archive",
               "size": 2592232,
               "sha256": "4686f66d36421800e393a4ff3360833de183a9c2679487d9add343797f22cdf8",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-macos-arm64.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -10677,7 +11012,8 @@
               "type": "archive",
               "size": 2794403,
               "sha256": "a11a062492f6e7b9a60e0b0cb4a8127f30632ccd685b05a028fb39d7e4d08871",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-macos-x86_64.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -10694,7 +11030,8 @@
               "type": "archive",
               "size": 2719878,
               "sha256": "5e900cf431ddbfea53a867127407d755a7b99731814c7c8102dfaa2597b0a162",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-windows-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-clap-windows-x86_64.zip",
+              "downloads": 12
             },
             {
               "systems": [
@@ -10711,7 +11048,8 @@
               "type": "archive",
               "size": 7275627,
               "sha256": "9929db50aef2ea59b54daf8629e23cbaa9a7de1c232078d0c22fd3d1edbd1c57",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-linux-x86_64.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -10728,7 +11066,8 @@
               "type": "archive",
               "size": 5889624,
               "sha256": "2ac20ffc2515ebfee0d9d852fe6351c06c795b5411eccc20c4ca61c9f1b6cb85",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-macos-arm64.zip",
+              "downloads": 8
             },
             {
               "systems": [
@@ -10745,7 +11084,8 @@
               "type": "archive",
               "size": 6278430,
               "sha256": "ece145c74c6e81940b200e9dda6dbc43d00bc7fbf5dd5f630b399a2f411f5035",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-desktop-macos-x86_64.zip",
+              "downloads": 8
             },
             {
               "systems": [
@@ -10762,7 +11102,8 @@
               "type": "archive",
               "size": 3323534,
               "sha256": "b6d8c01eb5ad41d915a601e4c82d6b1d85e9426173457214b43ec336d2ee78f4",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-linux-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-linux-x86_64.zip",
+              "downloads": 8
             },
             {
               "systems": [
@@ -10779,7 +11120,8 @@
               "type": "archive",
               "size": 2621490,
               "sha256": "bbaff3bb9d5baa76a55cc982a3b385cb48067ce75b100bcddbea7ed26b2ff564",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-macos-arm64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-macos-arm64.zip",
+              "downloads": 10
             },
             {
               "systems": [
@@ -10796,7 +11138,8 @@
               "type": "archive",
               "size": 2826390,
               "sha256": "bd74117d50637214460addbf1dcb00b42325e0f319dd27d54f18b07ba2aa839f",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-macos-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-macos-x86_64.zip",
+              "downloads": 7
             },
             {
               "systems": [
@@ -10813,12 +11156,15 @@
               "type": "archive",
               "size": 2746293,
               "sha256": "6a76fc7c9dd61174298fcf96e0039471561d5c90a50d01bc4b8d5a19ef96d3a4",
-              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-windows-x86_64.zip"
+              "url": "https://github.com/valsteen/midi_bpm_detection/releases/download/v0.1.0/midi-bpm-detector-v0.1.0-vst3-windows-x86_64.zip",
+              "downloads": 15
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 107
         }
-      }
+      },
+      "downloads": 364
     },
     "valdemarorn/cloudseed": {
       "slug": "valdemarorn/cloudseed",
@@ -10853,12 +11199,15 @@
               "type": "installer",
               "size": 15721736,
               "sha256": "bdfe5e1385bff7689eead9d44801bb3ff4ac9d211d149b97c98e358236816af1",
-              "url": "https://github.com/ValdemarOrn/CloudSeed/releases/download/v1.0.1/CloudSeed-v1.0.1-Setup.exe"
+              "url": "https://github.com/ValdemarOrn/CloudSeed/releases/download/v1.0.1/CloudSeed-v1.0.1-Setup.exe",
+              "downloads": 38074
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 38074
         }
-      }
+      },
+      "downloads": 38074
     },
     "utokusa/os-251": {
       "slug": "utokusa/os-251",
@@ -10897,7 +11246,8 @@
               "type": "archive",
               "size": 8621948,
               "sha256": "862ddc6e7f63fc6a478b513bdb0d257dcb6fa0b32c7f5bd20c47c369c252eda5",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Linux.zip"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Linux.zip",
+              "downloads": 547
             },
             {
               "systems": [
@@ -10915,7 +11265,8 @@
               "type": "installer",
               "size": 14645710,
               "sha256": "06b62a2e06301957102526bc3ceb6f070c1a20cae2abc9884054a205df9b7415",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-macOS.dmg"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-macOS.dmg",
+              "downloads": 397
             },
             {
               "systems": [
@@ -10933,10 +11284,12 @@
               "type": "archive",
               "size": 2397407,
               "sha256": "f60d40af58cf55b2131f4d2fdfe283f1434c01a26722fc55389d4db5f7c1b6d1",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Windows.zip"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.3.0/OS-251-Windows.zip",
+              "downloads": 657
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1601
         },
         "1.2.1": {
           "name": "OS-251",
@@ -10971,7 +11324,8 @@
               "type": "archive",
               "size": 8872405,
               "sha256": "cc0563dbb7203a318a76ae90a2eb6fa2a2d548f18033cc791a06dac0fd500332",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-Linux.zip"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-Linux.zip",
+              "downloads": 681
             },
             {
               "systems": [
@@ -10989,7 +11343,8 @@
               "type": "installer",
               "size": 15516420,
               "sha256": "80a5547f4a3f644bca472f7c1cb33da193c6032ca20d9793109facde7d1fc857",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-macOS.dmg"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-macOS.dmg",
+              "downloads": 846
             },
             {
               "systems": [
@@ -11007,12 +11362,15 @@
               "type": "archive",
               "size": 2495739,
               "sha256": "b7d2c0ba3f25d5b8a81ef439a6822a6de9664100811bab6d3b1a1f1ec20e68c3",
-              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-Windows.zip"
+              "url": "https://github.com/utokusa/OS-251/releases/download/v1.2.1/OS-251-Windows.zip",
+              "downloads": 1717
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3244
         }
-      }
+      },
+      "downloads": 4845
     },
     "usdivad/melodrumatic": {
       "slug": "usdivad/melodrumatic",
@@ -56347,7 +56705,8 @@
               "type": "archive",
               "size": 50507494,
               "sha256": "bb52935bb68241997618b8f98f2245d99a18714852914b3caa45f598ce571528",
-              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-Linux-VST3.zip"
+              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-Linux-VST3.zip",
+              "downloads": 35
             },
             {
               "systems": [
@@ -56367,7 +56726,8 @@
               "type": "archive",
               "size": 298956091,
               "sha256": "83e34af3b01394c2200f5494da81149faaa13e4c0249f761c5f04c266d89246e",
-              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-macOS.zip"
+              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-macOS.zip",
+              "downloads": 21
             },
             {
               "systems": [
@@ -56384,12 +56744,15 @@
               "type": "archive",
               "size": 50130899,
               "sha256": "644920a7e060f860994ef862eba402d14c319b88258b199a1e400782d400eca8",
-              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-Windows-VST3.zip"
+              "url": "https://github.com/erosmarcello/The-Kiss-of-Shame-Rev2/releases/download/v2.0.1/TheKissOfShame-Windows-VST3.zip",
+              "downloads": 30
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 86
         }
-      }
+      },
+      "downloads": 86
     },
     "endolith/salamander-drumkit": {
       "slug": "endolith/salamander-drumkit",
@@ -64810,15 +65173,12 @@
               "type": "installer",
               "size": 34029113,
               "sha256": "c971a665c770e20df4bc029f2356b82924cf85f35869f8be5661eb2a169f15ec",
-              "url": "https://github.com/cjitter/JCBImager/releases/download/v1.0.2/JCBImager-Installer.dmg",
-              "downloads": 33
+              "url": "https://github.com/cjitter/JCBImager/releases/download/v1.0.2/JCBImager-Installer.dmg"
             }
           ],
-          "verified": true,
-          "downloads": 33
+          "verified": true
         }
-      },
-      "downloads": 33
+      }
     },
     "cjitter/jcbexpander": {
       "slug": "cjitter/jcbexpander",
