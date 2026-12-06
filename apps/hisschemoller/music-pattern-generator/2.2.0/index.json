@@ -1,0 +1,66 @@
+{
+  "name": "Music Pattern Generator",
+  "author": "Wouter Hisschemöller",
+  "description": "MIDI pattern generator that creates Euclidean rhythms and other patterns on a visual canvas.",
+  "license": "gpl-3.0",
+  "type": "tool",
+  "tags": [
+    "MIDI",
+    "Euclidean Rhythm",
+    "Pattern Generator",
+    "Sequencer"
+  ],
+  "url": "https://github.com/hisschemoller/music-pattern-generator",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/hisschemoller/music-pattern-generator/music-pattern-generator.jpg",
+  "date": "2020-12-24T13:57:50Z",
+  "changes": "v2.2 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 77599904,
+      "sha256": "2fcdcc0a8d53a926edfb83304575825607a0a6e60460d2eb8eb267ccf3302f01",
+      "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_lin.deb",
+      "downloads": 834
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 143729037,
+      "sha256": "5e7b58a3a3dc3634794f192e5874e4b7b96a35b1525fa81001ae5fb6f8d08bd8",
+      "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_mac.dmg",
+      "downloads": 2383
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 68721337,
+      "sha256": "745658486f06e822d2098ded58cbaec216fd8e6041a4d3c8bcab31e521a26faa",
+      "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_win.exe",
+      "downloads": 8684
+    }
+  ],
+  "verified": true,
+  "downloads": 11901
+}

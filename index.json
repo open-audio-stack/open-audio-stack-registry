@@ -1297,6 +1297,79 @@
       },
       "downloads": 138
     },
+    "hisschemoller/music-pattern-generator": {
+      "slug": "hisschemoller/music-pattern-generator",
+      "version": "2.2.0",
+      "versions": {
+        "2.2.0": {
+          "name": "Music Pattern Generator",
+          "author": "Wouter Hisschemöller",
+          "description": "MIDI pattern generator that creates Euclidean rhythms and other patterns on a visual canvas.",
+          "license": "gpl-3.0",
+          "type": "tool",
+          "tags": [
+            "MIDI",
+            "Euclidean Rhythm",
+            "Pattern Generator",
+            "Sequencer"
+          ],
+          "url": "https://github.com/hisschemoller/music-pattern-generator",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/hisschemoller/music-pattern-generator/music-pattern-generator.jpg",
+          "date": "2020-12-24T13:57:50Z",
+          "changes": "v2.2 release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 77599904,
+              "sha256": "2fcdcc0a8d53a926edfb83304575825607a0a6e60460d2eb8eb267ccf3302f01",
+              "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_lin.deb",
+              "downloads": 834
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 143729037,
+              "sha256": "5e7b58a3a3dc3634794f192e5874e4b7b96a35b1525fa81001ae5fb6f8d08bd8",
+              "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_mac.dmg",
+              "downloads": 2383
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 68721337,
+              "sha256": "745658486f06e822d2098ded58cbaec216fd8e6041a4d3c8bcab31e521a26faa",
+              "url": "https://github.com/hisschemoller/music-pattern-generator/releases/download/v2.2.0/mpg_2_2_installer_win.exe",
+              "downloads": 8684
+            }
+          ],
+          "verified": true,
+          "downloads": 11901
+        }
+      },
+      "downloads": 11901
+    },
     "henquist/camilladsp": {
       "slug": "henquist/camilladsp",
       "version": "4.1.3",
@@ -21531,14 +21604,14 @@
               "size": 458671376,
               "sha256": "54ef210b671ea38c4e77291714b5376af28f35803f7c1338737d0f402de02768",
               "url": "https://github.com/sfzinstruments/Osiris_Piano/releases/download/v0.925/Osiris_Piano_0925.zip",
-              "downloads": 4383
+              "downloads": 4384
             }
           ],
           "verified": true,
-          "downloads": 4383
+          "downloads": 4384
         }
       },
-      "downloads": 4383
+      "downloads": 4384
     },
     "sfzinstruments/nakeddrums": {
       "slug": "sfzinstruments/nakeddrums",
@@ -21914,14 +21987,14 @@
               "size": 481838512,
               "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
               "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
-              "downloads": 13060
+              "downloads": 13061
             }
           ],
           "verified": true,
-          "downloads": 13060
+          "downloads": 13061
         }
       },
-      "downloads": 13060
+      "downloads": 13061
     },
     "sfzinstruments/bear-sax": {
       "slug": "sfzinstruments/bear-sax",
@@ -22129,11 +22202,11 @@
               "size": 3637345,
               "sha256": "8da37afde1f0797c773d6b8709da89bdda40c0e45f67cf3e4d87291e9b5e9da5",
               "url": "https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/download/v0.7.13/NeuralAmpModeler-v0.7.13-win.zip",
-              "downloads": 284014
+              "downloads": 284015
             }
           ],
           "verified": true,
-          "downloads": 370579
+          "downloads": 370580
         },
         "0.7.12": {
           "name": "Neural Amp Modeler",
@@ -22195,7 +22268,7 @@
           "downloads": 9436
         }
       },
-      "downloads": 380015
+      "downloads": 380016
     },
     "sapista/eq10q": {
       "slug": "sapista/eq10q",
@@ -35318,7 +35391,7 @@
               "size": 2222822,
               "sha256": "b866d44f535b770f423f99d1083c03ddbafb07e63ed639d11e7f10c7dffb2f5e",
               "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_linux_x64.tgz",
-              "downloads": 1699
+              "downloads": 1701
             },
             {
               "systems": [
@@ -35412,7 +35485,7 @@
             }
           ],
           "verified": true,
-          "downloads": 3653
+          "downloads": 3655
         },
         "0.2.2": {
           "name": "Neural Amp Modeler LV2",
@@ -35543,7 +35616,7 @@
           "downloads": 775
         }
       },
-      "downloads": 4428
+      "downloads": 4430
     },
     "mikemorenodsp/lira-8": {
       "slug": "mikemorenodsp/lira-8",
@@ -55942,7 +56015,8 @@
               "type": "installer",
               "size": 17716690,
               "sha256": "9d6ac292b731ab17901289f47d84da6c99d053050c7f2e001b495050fb6bcf71",
-              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.pkg"
+              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.pkg",
+              "downloads": 51
             },
             {
               "systems": [
@@ -55962,7 +56036,8 @@
               "type": "archive",
               "size": 17735875,
               "sha256": "9596742872a82c1bb68e2e7475874bda885f586a6623863dc36c0aeca68eefcd",
-              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.zip"
+              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -55980,12 +56055,15 @@
               "type": "archive",
               "size": 7179250,
               "sha256": "dd66d28b6a4be0cbf1a0bb4e1bf002c671e0c528aa3bf33cb984578b2e1b7b11",
-              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-Windows.zip"
+              "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-Windows.zip",
+              "downloads": 88
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 155
         }
-      }
+      },
+      "downloads": 155
     },
     "ewonrael/billiedrum": {
       "slug": "ewonrael/billiedrum",
@@ -64511,8 +64589,7 @@
               "type": "archive",
               "size": 1437316,
               "sha256": "714c10fa2f6c0163b98c3186361f6ed673eb67b566d8e81284da3babff67f581",
-              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip",
-              "downloads": 3482
+              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip"
             },
             {
               "systems": [
@@ -64530,8 +64607,7 @@
               "type": "archive",
               "size": 5123506,
               "sha256": "d0068e3eefb24265880702f2e11d8129f8b5acfd3a3a5d0faa9a6ecb136ac02c",
-              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip",
-              "downloads": 841
+              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip"
             },
             {
               "systems": [
@@ -64549,15 +64625,12 @@
               "type": "archive",
               "size": 5988233,
               "sha256": "238725071586c29746f77ff205afcc407809f454ee9e6c5d9bde0362dc2e91a5",
-              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip",
-              "downloads": 9904
+              "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip"
             }
           ],
-          "verified": true,
-          "downloads": 14227
+          "verified": true
         }
-      },
-      "downloads": 14227
+      }
     },
     "clearly-broken-software/drops": {
       "slug": "clearly-broken-software/drops",

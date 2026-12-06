@@ -17844,14 +17844,14 @@
             "size": 458671376,
             "sha256": "54ef210b671ea38c4e77291714b5376af28f35803f7c1338737d0f402de02768",
             "url": "https://github.com/sfzinstruments/Osiris_Piano/releases/download/v0.925/Osiris_Piano_0925.zip",
-            "downloads": 4383
+            "downloads": 4384
           }
         ],
         "verified": true,
-        "downloads": 4383
+        "downloads": 4384
       }
     },
-    "downloads": 4383
+    "downloads": 4384
   },
   "sfzinstruments/nakeddrums": {
     "slug": "sfzinstruments/nakeddrums",
@@ -18227,14 +18227,14 @@
             "size": 481838512,
             "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
             "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
-            "downloads": 13060
+            "downloads": 13061
           }
         ],
         "verified": true,
-        "downloads": 13060
+        "downloads": 13061
       }
     },
-    "downloads": 13060
+    "downloads": 13061
   },
   "sfzinstruments/bear-sax": {
     "slug": "sfzinstruments/bear-sax",
@@ -18442,11 +18442,11 @@
             "size": 3637345,
             "sha256": "8da37afde1f0797c773d6b8709da89bdda40c0e45f67cf3e4d87291e9b5e9da5",
             "url": "https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/download/v0.7.13/NeuralAmpModeler-v0.7.13-win.zip",
-            "downloads": 284014
+            "downloads": 284015
           }
         ],
         "verified": true,
-        "downloads": 370579
+        "downloads": 370580
       },
       "0.7.12": {
         "name": "Neural Amp Modeler",
@@ -18508,7 +18508,7 @@
         "downloads": 9436
       }
     },
-    "downloads": 380015
+    "downloads": 380016
   },
   "sapista/eq10q": {
     "slug": "sapista/eq10q",
@@ -31631,7 +31631,7 @@
             "size": 2222822,
             "sha256": "b866d44f535b770f423f99d1083c03ddbafb07e63ed639d11e7f10c7dffb2f5e",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_linux_x64.tgz",
-            "downloads": 1699
+            "downloads": 1701
           },
           {
             "systems": [
@@ -31725,7 +31725,7 @@
           }
         ],
         "verified": true,
-        "downloads": 3653
+        "downloads": 3655
       },
       "0.2.2": {
         "name": "Neural Amp Modeler LV2",
@@ -31856,7 +31856,7 @@
         "downloads": 775
       }
     },
-    "downloads": 4428
+    "downloads": 4430
   },
   "mikemorenodsp/lira-8": {
     "slug": "mikemorenodsp/lira-8",
@@ -52255,7 +52255,8 @@
             "type": "installer",
             "size": 17716690,
             "sha256": "9d6ac292b731ab17901289f47d84da6c99d053050c7f2e001b495050fb6bcf71",
-            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.pkg"
+            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.pkg",
+            "downloads": 51
           },
           {
             "systems": [
@@ -52275,7 +52276,8 @@
             "type": "archive",
             "size": 17735875,
             "sha256": "9596742872a82c1bb68e2e7475874bda885f586a6623863dc36c0aeca68eefcd",
-            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.zip"
+            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-macOS.zip",
+            "downloads": 16
           },
           {
             "systems": [
@@ -52293,12 +52295,15 @@
             "type": "archive",
             "size": 7179250,
             "sha256": "dd66d28b6a4be0cbf1a0bb4e1bf002c671e0c528aa3bf33cb984578b2e1b7b11",
-            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-Windows.zip"
+            "url": "https://github.com/EyalDelarea/Cycloscope/releases/download/v0.2.0/Cycloscope-0.2.0-Windows.zip",
+            "downloads": 88
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 155
       }
-    }
+    },
+    "downloads": 155
   },
   "ewonrael/billiedrum": {
     "slug": "ewonrael/billiedrum",
@@ -60824,8 +60829,7 @@
             "type": "archive",
             "size": 1437316,
             "sha256": "714c10fa2f6c0163b98c3186361f6ed673eb67b566d8e81284da3babff67f581",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip",
-            "downloads": 3482
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-linux64.zip"
           },
           {
             "systems": [
@@ -60843,8 +60847,7 @@
             "type": "archive",
             "size": 5123506,
             "sha256": "d0068e3eefb24265880702f2e11d8129f8b5acfd3a3a5d0faa9a6ecb136ac02c",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip",
-            "downloads": 841
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-macos.zip"
           },
           {
             "systems": [
@@ -60862,15 +60865,12 @@
             "type": "archive",
             "size": 5988233,
             "sha256": "238725071586c29746f77ff205afcc407809f454ee9e6c5d9bde0362dc2e91a5",
-            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip",
-            "downloads": 9904
+            "url": "https://github.com/clearly-broken-software/ninjas2/releases/download/v0.2.0/ninjas2-win64.zip"
           }
         ],
-        "verified": true,
-        "downloads": 14227
+        "verified": true
       }
-    },
-    "downloads": 14227
+    }
   },
   "clearly-broken-software/drops": {
     "slug": "clearly-broken-software/drops",

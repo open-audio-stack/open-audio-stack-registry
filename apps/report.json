@@ -265,6 +265,20 @@
       ]
     }
   },
+  "hisschemoller/music-pattern-generator": {
+    "2.2.0": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        }
+      ]
+    }
+  },
   "helio-fm/helio-sequencer": {
     "3.17.0": {
       "recs": [
