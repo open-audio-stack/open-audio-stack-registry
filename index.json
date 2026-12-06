@@ -32582,6 +32582,95 @@
         }
       }
     },
+    "mtyas/forge64": {
+      "slug": "mtyas/forge64",
+      "version": "0.95.0",
+      "versions": {
+        "0.95.0": {
+          "name": "FORGE64",
+          "author": "mtyas",
+          "description": "64-pad modular drum sampler and synthesizer workstation with Lua DSP scripting and a step sequencer.",
+          "license": "gpl-3.0",
+          "type": "sampler",
+          "tags": [
+            "Drum Machine",
+            "Sampler",
+            "Sequencer",
+            "Lua"
+          ],
+          "url": "https://github.com/mtyas/FORGE64",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/mtyas/forge64/forge64.jpg",
+          "date": "2026-10-03T07:36:19Z",
+          "changes": "v0.95 release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "elf"
+              ],
+              "type": "archive",
+              "size": 17690373,
+              "sha256": "fc37fc2cb8cc326fb4cfd14b28e9e632500c00fce9a7d1b21ede5d87f0f7c030",
+              "url": "https://github.com/mtyas/FORGE64/releases/download/v0.95/FORGE64-Linux.tar.gz",
+              "downloads": 245
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "app"
+              ],
+              "type": "archive",
+              "size": 27564521,
+              "sha256": "35e44ab0e84f074f752fc33cd2db03dfb78068da2aec142fc8d98b3bd17dd85c",
+              "url": "https://github.com/mtyas/FORGE64/releases/download/v0.95/FORGE64-macOS.zip",
+              "downloads": 41
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap",
+                "exe"
+              ],
+              "type": "archive",
+              "size": 8946339,
+              "sha256": "28d765ab387e8039fc5379620e741ae9bee315991ec89c6ba344df1c33c54832",
+              "url": "https://github.com/mtyas/FORGE64/releases/download/v0.95/FORGE64-Windows.zip",
+              "downloads": 91
+            }
+          ],
+          "verified": true,
+          "downloads": 377
+        }
+      },
+      "downloads": 377
+    },
     "mrugalla/xen": {
       "slug": "mrugalla/xen",
       "version": "20251209.0.0",
