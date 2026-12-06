@@ -1,0 +1,89 @@
+{
+  "slug": "chmod666music/dyrekreds",
+  "version": "0.9.0-beta.15",
+  "versions": {
+    "0.9.0-beta.15": {
+      "name": "Dyrekreds",
+      "author": "Fuimadane",
+      "description": "Synthesizer plugin derived from Galdr, with its own identity and ongoing development. Public beta.",
+      "license": "gpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "Synthesizer",
+        "Galdr",
+        "Black Metal",
+        "Dark Ambient"
+      ],
+      "url": "https://github.com/Chmod666music/dyrekreds",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/chmod666music/dyrekreds/dyrekreds.jpg",
+      "date": "2026-10-04T15:47:53Z",
+      "changes": "- Fixed sample loading.\n- Lowered the macOS deployment target to Catalina.\n- Corrected artifact contents.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "clap",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 9663301,
+          "sha256": "b4571474212429b2377e1b7ae6bc8b0aaecb0de5cab70b820a41269f24127959",
+          "url": "https://github.com/Chmod666music/dyrekreds/releases/download/v0.9.0-beta.15/Dyrekreds-v0.9.0-beta.15-Linux.tar.gz",
+          "downloads": 80
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "clap",
+            "app"
+          ],
+          "type": "archive",
+          "size": 20802607,
+          "sha256": "3dbc334de32f22c66f025002889da083beddf204c994f1fe031ece1c93f56265",
+          "url": "https://github.com/Chmod666music/dyrekreds/releases/download/v0.9.0-beta.15/Dyrekreds-v0.9.0-beta.15-macOS.tar.gz",
+          "downloads": 59
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "clap"
+          ],
+          "type": "archive",
+          "size": 9961361,
+          "sha256": "13dc9c1e11ed8d81d0bc59ba04ea68c9d1e6e2643f1789f35d84820a7b4db6b1",
+          "url": "https://github.com/Chmod666music/dyrekreds/releases/download/v0.9.0-beta.15/Dyrekreds-v0.9.0-beta.15-Windows.zip",
+          "downloads": 156
+        }
+      ],
+      "verified": true,
+      "downloads": 295
+    }
+  },
+  "downloads": 295
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "tildearrow/furnace",
+  "version": "0.6.8",
+  "versions": {
+    "0.6.8": {
+      "name": "Furnace",
+      "author": "tildearrow",
+      "description": "Multi-system chiptune tracker compatible with DefleMask modules.",
+      "license": "gpl-3.0",
+      "type": "tool",
+      "tags": [
+        "Tracker",
+        "Chiptune",
+        "DefleMask",
+        "Emulation"
+      ],
+      "url": "https://github.com/tildearrow/furnace",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/tildearrow/furnace/furnace.jpg",
+      "date": "2025-06-12T09:02:15Z",
+      "changes": "Furnace 0.6.8.3 release.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "arm64"
+          ],
+          "type": "archive",
+          "size": 37757446,
+          "sha256": "61db0899b0be35a24f2ab9c23f8baab76af9cac2f2be8e2d6dcf81ed031ec5c2",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-linux-aarch64.tar.gz",
+          "downloads": 1233
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "arm32"
+          ],
+          "type": "archive",
+          "size": 37379296,
+          "sha256": "cfbcea7228c3200a4209e94fc05c53a99940f6292d39618b95c19e330dbf1673",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-linux-armhf.tar.gz",
+          "downloads": 386
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 37610122,
+          "sha256": "298a4e30bbdfe5ad88ed7f3bd90bd657a3f0b2e6e7dfc2091663dda71424d555",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-linux-x86_64.tar.gz",
+          "downloads": 8549
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64"
+          ],
+          "type": "installer",
+          "size": 37097874,
+          "sha256": "3f2a925911c5e8babaedbee891bfda669305930a024af95b83a1103e55535755",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-mac-arm64.dmg",
+          "downloads": 6924
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "installer",
+          "size": 37875105,
+          "sha256": "f901c98d96b89d68bd84e4df9e73b2e16e6566ddc75c91ec24cc1dd09300f4ae",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-mac-Intel.dmg",
+          "downloads": 2727
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "type": "archive",
+          "size": 35515017,
+          "sha256": "8ebf60a773f73c9b56030cc4c7ae8add0e1fc1eedf92032202e9c96b91c85a0a",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win32-XP-ONLY.zip",
+          "downloads": 931
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "type": "archive",
+          "size": 36944092,
+          "sha256": "b1cc82ce364783ff59f08631c4cf1179458231453be846996d6e800083b51919",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win32.zip",
+          "downloads": 2797
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 36033773,
+          "sha256": "2e2e6c9724a99355a40529f82f99a8602f8a808487e6ba31e30e3a77a59db369",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win64-console.zip",
+          "downloads": 1813
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 36138576,
+          "sha256": "040c30cb522c9446d76bf2f17995c8ad3f21b34e4984b4cca6db8e2a9bf0fd87",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win64.zip",
+          "downloads": 40756
+        },
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 21247168,
+          "sha256": "acb05c21a6a41bf8ca4ed10eb13c049b0baba27352cd15c4e7f6fbd911c2b69e",
+          "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/Furnace-0.6.8.3-x86_64.AppImage",
+          "downloads": 3359
+        }
+      ],
+      "verified": true,
+      "downloads": 69475
+    }
+  },
+  "downloads": 69475
+}
