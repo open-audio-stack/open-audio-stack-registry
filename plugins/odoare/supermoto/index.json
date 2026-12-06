@@ -1,0 +1,108 @@
+{
+  "slug": "odoare/supermoto",
+  "version": "0.1.0",
+  "versions": {
+    "0.1.0": {
+      "name": "SuperMoTo",
+      "author": "FX-Mechanics",
+      "description": "Studio monitoring plugin: routing matrix, room correction (measurement, FIR design), subwoofer phase alignment and Ambisonics decoding.",
+      "license": "agpl-3.0",
+      "type": "tool",
+      "tags": [
+        "Monitoring",
+        "Room Correction",
+        "Ambisonics",
+        "Routing",
+        "Measurement"
+      ],
+      "url": "https://github.com/odoare/SuperMoTo",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/supermoto/supermoto.jpg",
+      "date": "2026-09-24T17:06:05Z",
+      "changes": "Initial release.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 7012679,
+          "sha256": "4b68925ae5218e67cca5338a67b885c1a41189ef28fffdd63a37121703fd5d5f",
+          "url": "https://github.com/odoare/SuperMoTo/releases/download/v0.1.0/SuperMoTo-Linux-x86_64.zip",
+          "downloads": 61
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 17249503,
+          "sha256": "073a87a410e5daaa5cd19ebe4d5607d48001393c27ceaf6750a9f8ccd4b7e281",
+          "url": "https://github.com/odoare/SuperMoTo/releases/download/v0.1.0/SuperMoTo-macOS-universal.zip",
+          "downloads": 48
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "installer",
+          "size": 11345082,
+          "sha256": "8643037f0a301e5a2fadedb3163350f5155717d64e415d2ded7a7c3d474de359",
+          "url": "https://github.com/odoare/SuperMoTo/releases/download/v0.1.0/SuperMoTo-macOS.pkg",
+          "downloads": 34
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 4944446,
+          "sha256": "809c1c5013fe872ae737d4191bc8405a71ca754aec7fbbd14025fb7bd6b1a79c",
+          "url": "https://github.com/odoare/SuperMoTo/releases/download/v0.1.0/SuperMoTo-Windows-x86_64.zip",
+          "downloads": 128
+        }
+      ],
+      "verified": true,
+      "downloads": 271
+    }
+  },
+  "downloads": 271
+}
