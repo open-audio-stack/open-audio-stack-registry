@@ -1,0 +1,202 @@
+{
+  "name": "CamillaDSP",
+  "author": "Henrik Enquist",
+  "description": "Flexible cross-platform IIR and FIR filter engine for crossovers, room correction and other audio processing.",
+  "license": "gpl-3.0",
+  "type": "tool",
+  "tags": [
+    "DSP",
+    "Room Correction",
+    "Crossover",
+    "FIR",
+    "IIR"
+  ],
+  "url": "https://github.com/HEnquist/camilladsp",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/henquist/camilladsp/camilladsp.jpg",
+  "date": "2026-04-09T19:55:09Z",
+  "changes": "v4.1.3 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 2632436,
+      "sha256": "d9a17092923ebfe5d20a770c6b6a7eb2268f9700f999bf604b9db09f518aca5a",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-aarch64.tar.gz",
+      "downloads": 3801
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 2931909,
+      "sha256": "55f5ec2ed80fcc79a543672f9f89ace4557d290d80584ef31ee0442111bd0b11",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-amd64.tar.gz",
+      "downloads": 5947
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "type": "archive",
+      "size": 2650937,
+      "sha256": "8b7f13df287722175855fe7abc20fe953801cfdef0931af92c998c6d963d1ea4",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-armv6.tar.gz",
+      "downloads": 219
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm32"
+      ],
+      "type": "archive",
+      "size": 2622960,
+      "sha256": "dd1af57129e078383e2a1d5dc28cc13f3f02a78dce9247eb7d9232731b8f7609",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-armv7.tar.gz",
+      "downloads": 7087
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 2702543,
+      "sha256": "ca8b6cc32bda29bd7cb38f7bcda5fcc6f5e69690b3d0efaa23b6c3c05c45696c",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pipewire-aarch64.tar.gz",
+      "downloads": 446
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 3010119,
+      "sha256": "04388dfbf0999732c51a972fa7c3dc7fa17437333124af7918022445c459851a",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pipewire-amd64.tar.gz",
+      "downloads": 942
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 2654015,
+      "sha256": "fb3b2917c4a9a5b9a518445d945256173f48ac8d516f744384dbf88f1466675b",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pulseaudio-aarch64.tar.gz",
+      "downloads": 160
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 2957836,
+      "sha256": "357e68f8d2245d97ca682e04db54b4bfa34f11283a9796d695013b225282860d",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pulseaudio-amd64.tar.gz",
+      "downloads": 297
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 2528194,
+      "sha256": "70628ac7b66f67da04522e9040d484c2cbd61e9379d227c595f46dc61355bef8",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-macos-aarch64.tar.gz",
+      "downloads": 1855
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 2819320,
+      "sha256": "b66ff5fd036344340e10e46060eaf07a1fb45b5c092fba46f116457550085564",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-macos-amd64.tar.gz",
+      "downloads": 521
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 2658787,
+      "sha256": "d949de5ac5fc13282dd47155e0ac67087c09dd84baf7c7d568616bfc6e43d190",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-windows-amd64.zip",
+      "downloads": 2074
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 2723639,
+      "sha256": "ffd6586bf24eaaad9eca7c2180160a7c5f4695e5926fc9a1a0a59c0b9f7c39bf",
+      "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-windows-asio-amd64.zip",
+      "downloads": 1122
+    }
+  ],
+  "verified": true,
+  "downloads": 24471
+}
