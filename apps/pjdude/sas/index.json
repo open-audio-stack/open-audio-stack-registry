@@ -1,0 +1,58 @@
+{
+  "slug": "pjdude/sas",
+  "version": "2.124.549",
+  "versions": {
+    "2.124.549": {
+      "name": "Simple Audio Sweeper",
+      "author": "Piotr Jochymek",
+      "description": "Generates test tones and sweeps and analyses an audio system's frequency response.",
+      "license": "mit",
+      "type": "tool",
+      "tags": [
+        "Test Tone",
+        "Frequency Response",
+        "Sweep",
+        "Measurement"
+      ],
+      "url": "https://github.com/PJDude/sas",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/pjdude/sas/sas.jpg",
+      "date": "2026-06-24T18:19:50Z",
+      "changes": "v2.0124.549 release.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 31664184,
+          "sha256": "4186be884501864924e340fab8c16f3b6b6e9269f535d8cd8533615e1e793cfb",
+          "url": "https://github.com/PJDude/sas/releases/download/v2.0124.549/sas.v2.0124.549.lin.zip",
+          "downloads": 170
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "type": "archive",
+          "size": 28745531,
+          "sha256": "3b5f5bca8f8d3b9084cc78f39e51025cb63b7ac3bf28c67252e6ea06bdae7bf5",
+          "url": "https://github.com/PJDude/sas/releases/download/v2.0124.549/sas.v2.0124.549.win.zip",
+          "downloads": 421
+        }
+      ],
+      "verified": true,
+      "downloads": 591
+    }
+  },
+  "downloads": 591
+}
