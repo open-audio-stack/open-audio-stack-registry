@@ -34,7 +34,8 @@
             "type": "archive",
             "size": 2805234,
             "sha256": "06dff8bada3da8b0f232b84915ce086650d0d705e3a58210ef6139236262fba1",
-            "url": "https://github.com/emprcl/sektron/releases/download/v0.2.1/sektron_v0.2.1_Linux.tar.gz"
+            "url": "https://github.com/emprcl/sektron/releases/download/v0.2.1/sektron_v0.2.1_Linux.tar.gz",
+            "downloads": 112
           },
           {
             "systems": [
@@ -51,11 +52,14 @@
             "type": "archive",
             "size": 2949253,
             "sha256": "3d59db23d623c05546d57d0245f98299257137ee94efe053fdf5e19593b1dace",
-            "url": "https://github.com/emprcl/sektron/releases/download/v0.2.1/sektron_v0.2.1_macOS.tar.gz"
+            "url": "https://github.com/emprcl/sektron/releases/download/v0.2.1/sektron_v0.2.1_macOS.tar.gz",
+            "downloads": 40
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 152
       }
-    }
+    },
+    "downloads": 152
   }
 }
