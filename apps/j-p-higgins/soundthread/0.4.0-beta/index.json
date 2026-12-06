@@ -1,0 +1,82 @@
+{
+  "name": "SoundThread",
+  "author": "Jonathan Higgins",
+  "description": "Node-based graphical interface for the Composers Desktop Project sound transformation tools.",
+  "license": "mit",
+  "type": "tool",
+  "tags": [
+    "Sound Design",
+    "Node Based",
+    "Composers Desktop Project",
+    "Experimental"
+  ],
+  "url": "https://github.com/j-p-higgins/SoundThread",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/j-p-higgins/soundthread/soundthread.jpg",
+  "date": "2025-11-01T17:29:22Z",
+  "changes": "v0.4.0 beta release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 25953703,
+      "sha256": "31f0764843171233185360abe07a5ea02e3b444ec0fa0f8f82691223706a2fa9",
+      "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_linux_arm64.tar.gz",
+      "downloads": 425
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 57856444,
+      "sha256": "6899693155c4941316baf546b0f7b406e7de0163e32a815cc4e865acc91b1f09",
+      "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_linux_x86_64.tar.gz",
+      "downloads": 2611
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64",
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 59395504,
+      "sha256": "2eb1e98dce6c756a5467a8c776ba9ff3228fbae0db41a10da69d164196a21955",
+      "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_macos.zip",
+      "downloads": 5120
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 34677134,
+      "sha256": "21fcd21ebb45066ec8761548334e89eefbfcca3a1bf753660cad9c238be888f9",
+      "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_windows.zip",
+      "downloads": 9433
+    }
+  ],
+  "verified": true,
+  "downloads": 17589
+}
