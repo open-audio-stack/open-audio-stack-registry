@@ -1,0 +1,40 @@
+name: WetChorus
+author: yonie
+description: Bucket-brigade stereo chorus modelled on the circuit in a 1970s solid-state guitar combo.
+license: mit
+type: effect
+tags:
+  - Chorus
+  - Modulation
+  - Guitar
+  - Emulation
+url: https://github.com/yonie/WetChorus
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/yonie/wetchorus/wetchorus.jpg
+date: '2026-11-20T13:31:27Z'
+changes: |-
+  - Linux: the plug-in now loads on systems without libxcb-cursor installed.
+  - The sound and saved settings are unchanged.
+files:
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+    type: archive
+    size: 10180758
+    sha256: fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a
+    url: https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip
+  - systems:
+      - type: win
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 10180758
+    sha256: fca4a06f6b6a8ffb2890cb18e4b84ec647a710cde96eb4357dbd3d8066e1bc5a
+    url: https://github.com/yonie/WetChorus/releases/download/v1.1.1/WetChorus-v1.1.1.zip
