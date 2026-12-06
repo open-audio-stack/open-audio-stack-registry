@@ -63,7 +63,8 @@ if (imageResult.status === 'error') {
 // Loop through files in yaml file
 for (const type in pkgJson.files) {
   const file: PluginFile | PresetFile | ProjectFile = pkgJson.files[type];
-  const fileName: string = path.basename(file.url);
+  // Sanitised: the basename comes from a PR-controlled url and ends up in paths and CI output.
+  const fileName: string = path.basename(file.url).replace(/[^\w.-]/g, '_');
   // Prefix with the file's own index so two entries that happen to share a
   // basename (e.g. re-uploaded GitHub attachment URLs) never collide and
   // silently validate against the wrong downloaded bytes.

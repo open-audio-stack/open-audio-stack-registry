@@ -3,8 +3,8 @@
 // Review the printed output for: type, tags, changes, and any "contains" fields flagged as unknown.
 
 import { createHash } from 'crypto';
-import { execFileSync, execSync } from 'child_process';
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'fs';
+import { execFileSync, spawnSync } from 'child_process';
+import { copyFileSync, existsSync, lstatSync, mkdirSync, readdirSync, rmdirSync, rmSync, writeFileSync } from 'fs';
 import path from 'path';
 import yaml from 'js-yaml';
 import * as semver from 'semver';
@@ -32,13 +32,56 @@ const FILE_KEY_ORDER = ['systems', 'architectures', 'contains', 'format', 'type'
 
 // ── gh CLI helper ─────────────────────────────────────────────────────────────
 
-function ghJson(args: string): any {
-  return JSON.parse(execSync(`gh ${args}`, { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] }));
+// Every external command in this file goes through execFileSync with an argv array (never a
+// shell string): release archives are untrusted, so file names discovered inside them - and
+// branch names from the GitHub API - can contain $(...), backticks, quotes etc. and must never
+// reach a shell.
+function ghJson(args: string[]): any {
+  return JSON.parse(execFileSync('gh', args, { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] }));
+}
+
+interface WalkEntry {
+  path: string;
+  isFile: boolean;
+  isDir: boolean;
+  mode: number;
+  depth: number; // 1 = directly inside the walked directory (like find's -maxdepth)
+}
+
+// Node replacement for `find`: lists entries below dir without following symlinks. Symlinks are
+// skipped entirely (find -type f / -not -type l semantics). Unreadable directories are skipped.
+function walk(dir: string, maxDepth = Infinity, depth = 1): WalkEntry[] {
+  const out: WalkEntry[] = [];
+  let names: string[];
+  try {
+    names = readdirSync(dir);
+  } catch {
+    return out;
+  }
+  for (const name of names) {
+    const full = path.join(dir, name);
+    let st;
+    try {
+      st = lstatSync(full);
+    } catch {
+      continue;
+    }
+    if (st.isSymbolicLink()) continue;
+    out.push({ path: full, isFile: st.isFile(), isDir: st.isDirectory(), mode: st.mode, depth });
+    if (st.isDirectory() && depth < maxDepth) out.push(...walk(full, maxDepth, depth + 1));
+  }
+  return out;
+}
+
+function findFiles(dir: string, namePattern: RegExp, maxDepth = Infinity): string[] {
+  return walk(dir, maxDepth)
+    .filter(e => e.isFile && namePattern.test(path.basename(e.path)))
+    .map(e => e.path);
 }
 
 function ghUserDisplayName(login: string): string {
   try {
-    const user = ghJson(`api users/${login}`);
+    const user = ghJson(['api', `users/${login}`]);
     return user.name || login;
   } catch {
     return login;
@@ -277,8 +320,7 @@ const INSPECTABLE_ASSET = new RegExp(
 
 function commandExists(cmd: string): boolean {
   try {
-    execSync(`command -v ${cmd}`, { stdio: 'pipe' });
-    return true;
+    return spawnSync('which', [cmd], { stdio: 'pipe' }).status === 0;
   } catch {
     return false;
   }
@@ -286,9 +328,7 @@ function commandExists(cmd: string): boolean {
 
 function dirHasFiles(dir: string): boolean {
   try {
-    return (
-      execSync(`find "${dir}" -type f 2>/dev/null | head -1`, { encoding: 'utf8', stdio: 'pipe' }).trim().length > 0
-    );
+    return walk(dir).some(e => e.isFile);
   } catch {
     return false;
   }
@@ -312,13 +352,9 @@ function expandPkg(pkgPath: string, outDir: string): boolean {
     path.join(expandDir, 'Payload'), // flat/single-component pkg
     ...(() => {
       try {
-        return execSync(`find "${expandDir}" -mindepth 1 -maxdepth 1 -iname "*.pkg" -type d`, {
-          encoding: 'utf8',
-          stdio: 'pipe',
-        })
-          .split('\n')
-          .filter(Boolean)
-          .map(sub => path.join(sub, 'Payload'));
+        return readdirSync(expandDir, { withFileTypes: true })
+          .filter(e => e.isDirectory() && /\.pkg$/i.test(e.name))
+          .map(e => path.join(expandDir, e.name, 'Payload'));
       } catch {
         return [];
       }
@@ -327,7 +363,9 @@ function expandPkg(pkgPath: string, outDir: string): boolean {
   for (const payload of payloads) {
     if (!existsSync(payload)) continue;
     try {
-      execSync(`sh -c 'gunzip -c "${payload}" | (cd "${outDir}" && cpio -id --quiet)'`, { stdio: 'pipe' });
+      // gunzip | cpio without a shell: pipe the decompressed bytes into cpio's stdin.
+      const gz = execFileSync('gunzip', ['-c', payload], { maxBuffer: 2 ** 31 - 1, stdio: ['pipe', 'pipe', 'pipe'] });
+      execFileSync('cpio', ['-id', '--quiet'], { cwd: outDir, input: gz, stdio: ['pipe', 'pipe', 'pipe'] });
     } catch {
       /* individual sub-package payload failed to decompress — skip, keep the rest */
     }
@@ -341,9 +379,7 @@ function expandPkg(pkgPath: string, outDir: string): boolean {
 function expandNestedPkgs(dir: string): void {
   if (!commandExists('pkgutil')) return;
   try {
-    const pkgFiles = execSync(`find "${dir}" -maxdepth 3 -iname "*.pkg" -type f`, { encoding: 'utf8', stdio: 'pipe' })
-      .split('\n')
-      .filter(Boolean);
+    const pkgFiles = findFiles(dir, /\.pkg$/i, 3);
     for (const pkgFile of pkgFiles) {
       const subOut = `${pkgFile}-expanded`;
       if (expandPkg(pkgFile, subOut)) {
@@ -365,12 +401,10 @@ function expandNestedPkgs(dir: string): void {
 function expandNestedZips(dir: string, depth = 0): void {
   if (depth >= 3) return;
   try {
-    const zipFiles = execSync(`find "${dir}" -maxdepth 3 -iname "*.zip" -type f`, { encoding: 'utf8', stdio: 'pipe' })
-      .split('\n')
-      .filter(Boolean);
+    const zipFiles = findFiles(dir, /\.zip$/i, 3);
     for (const zipFile of zipFiles) {
       try {
-        execSync(`unzip -oq "${zipFile}" -d "${dir}"`, { stdio: 'pipe' });
+        execFileSync('unzip', ['-oq', zipFile, '-d', dir], { stdio: 'pipe' });
         execFileSync('rm', ['-f', zipFile], { stdio: 'pipe' });
       } catch {
         /* leave this zip in place if it can't be extracted */
@@ -395,12 +429,8 @@ function expandNestedZips(dir: string, depth = 0): void {
 function expandNestedInstallers(dir: string, depth = 0): void {
   if (depth >= 3) return;
   try {
-    const exeFiles = execSync(`find "${dir}" -maxdepth 3 -iname "*.exe" -type f`, { encoding: 'utf8', stdio: 'pipe' })
-      .split('\n')
-      .filter(Boolean);
-    const msiFiles = execSync(`find "${dir}" -maxdepth 3 -iname "*.msi" -type f`, { encoding: 'utf8', stdio: 'pipe' })
-      .split('\n')
-      .filter(Boolean);
+    const exeFiles = findFiles(dir, /\.exe$/i, 3);
+    const msiFiles = findFiles(dir, /\.msi$/i, 3);
     let expandedAny = false;
     for (const exeFile of exeFiles) {
       const subOut = `${exeFile}-expanded`;
@@ -435,23 +465,27 @@ function expandDmg(dmgPath: string, outDir: string): boolean {
   const mountPoint = `/tmp/oas-fetch-dmg-${Date.now()}-${Math.random().toString(36).slice(2)}`;
   try {
     mkdirSync(mountPoint, { recursive: true });
-    execSync(`yes | hdiutil attach "${dmgPath}" -nobrowse -mountpoint "${mountPoint}"`, { stdio: 'pipe' });
+    // `input` answers the license prompt (what `yes |` did) without needing a shell.
+    execFileSync('hdiutil', ['attach', dmgPath, '-nobrowse', '-mountpoint', mountPoint], {
+      input: 'y\n'.repeat(100),
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
   } catch {
     return false; // not a mountable disk image, or hdiutil unavailable
   }
   try {
     mkdirSync(outDir, { recursive: true });
-    execSync(`cp -R "${mountPoint}/." "${outDir}"`, { stdio: 'pipe' });
+    execFileSync('cp', ['-R', `${mountPoint}/.`, outDir], { stdio: 'pipe' });
   } catch {
     return false;
   } finally {
     try {
-      execSync(`hdiutil detach "${mountPoint}" -force`, { stdio: 'pipe' });
+      execFileSync('hdiutil', ['detach', mountPoint, '-force'], { stdio: 'pipe' });
     } catch {
       /* best-effort unmount */
     }
     try {
-      execSync(`rmdir "${mountPoint}"`, { stdio: 'pipe' });
+      rmdirSync(mountPoint);
     } catch {
       /* leftover empty mountpoint dir, not worth failing over */
     }
@@ -467,7 +501,10 @@ function expandDeb(debPath: string, outDir: string): boolean {
   if (!commandExists('ar')) return false;
   mkdirSync(outDir, { recursive: true });
   try {
-    execSync(`sh -c 'cd "${outDir}" && ar x "${debPath}" && tar -xf data.tar.*'`, { stdio: 'pipe' });
+    execFileSync('ar', ['x', debPath], { cwd: outDir, stdio: 'pipe' });
+    for (const name of readdirSync(outDir).filter(n => /^data\.tar\./.test(n))) {
+      execFileSync('tar', ['-xf', path.join(outDir, name), '-C', outDir], { stdio: 'pipe' });
+    }
     return dirHasFiles(outDir);
   } catch {
     return false;
@@ -483,7 +520,7 @@ function expandExe(exePath: string, outDir: string): boolean {
   mkdirSync(outDir, { recursive: true });
   if (commandExists('innoextract')) {
     try {
-      execSync(`innoextract -m -d "${outDir}" "${exePath}"`, { stdio: 'pipe' });
+      execFileSync('innoextract', ['-m', '-d', outDir, exePath], { stdio: 'pipe' });
       if (dirHasFiles(outDir)) return true;
     } catch {
       /* not an Inno Setup installer, or unsupported loader revision — try 7z instead */
@@ -491,13 +528,13 @@ function expandExe(exePath: string, outDir: string): boolean {
   }
   if (commandExists('7z')) {
     try {
-      execSync(`7z x "${exePath}" -o"${outDir}" -y`, { stdio: 'pipe' });
+      execFileSync('7z', ['x', exePath, `-o${outDir}`, '-y'], { stdio: 'pipe' });
       if (dirHasFiles(outDir)) return true;
     } catch {
       /* fall through to explicit NSIS type hint */
     }
     try {
-      execSync(`7z x -tnsis "${exePath}" -o"${outDir}" -y`, { stdio: 'pipe' });
+      execFileSync('7z', ['x', '-tnsis', exePath, `-o${outDir}`, '-y'], { stdio: 'pipe' });
       if (dirHasFiles(outDir)) return true;
     } catch {
       /* neither generic nor NSIS-typed extraction worked — likely InstallShield or similar,
@@ -512,7 +549,7 @@ function expandMsi(msiPath: string, outDir: string): boolean {
   if (!commandExists('7z')) return false;
   mkdirSync(outDir, { recursive: true });
   try {
-    execSync(`7z x "${msiPath}" -o"${outDir}" -y`, { stdio: 'pipe' });
+    execFileSync('7z', ['x', msiPath, `-o${outDir}`, '-y'], { stdio: 'pipe' });
     return dirHasFiles(outDir);
   } catch {
     return false;
@@ -526,7 +563,7 @@ function expand7z(archivePath: string, outDir: string): boolean {
   if (!commandExists('7z')) return false;
   mkdirSync(outDir, { recursive: true });
   try {
-    execSync(`7z x "${archivePath}" -o"${outDir}" -y`, { stdio: 'pipe' });
+    execFileSync('7z', ['x', archivePath, `-o${outDir}`, '-y'], { stdio: 'pipe' });
     return dirHasFiles(outDir);
   } catch {
     return false;
@@ -539,7 +576,7 @@ function extractArchive(tmpFile: string, filename: string): string | null {
     if (/\.zip$/i.test(filename)) {
       mkdirSync(dir, { recursive: true });
       try {
-        execSync(`unzip -oq "${tmpFile}" -d "${dir}"`, { stdio: 'pipe' });
+        execFileSync('unzip', ['-oq', tmpFile, '-d', dir], { stdio: 'pipe' });
       } catch {
         // unzip exits 1 for warnings it still recovers from — e.g. "appears to use backslashes
         // as path separators" (routine for Windows-built zips) — with the archive otherwise
@@ -553,13 +590,13 @@ function extractArchive(tmpFile: string, filename: string): string | null {
       expandNestedInstallers(dir); // zip may wrap a full installer .exe/.msi rather than a raw bundle
     } else if (/\.tar\.gz$|\.tgz$/i.test(filename)) {
       mkdirSync(dir, { recursive: true });
-      execSync(`tar -xzf "${tmpFile}" -C "${dir}"`, { stdio: 'pipe' });
+      execFileSync('tar', ['-xzf', tmpFile, '-C', dir], { stdio: 'pipe' });
     } else if (/\.tar\.xz$/i.test(filename)) {
       mkdirSync(dir, { recursive: true });
-      execSync(`tar -xJf "${tmpFile}" -C "${dir}"`, { stdio: 'pipe' });
+      execFileSync('tar', ['-xJf', tmpFile, '-C', dir], { stdio: 'pipe' });
     } else if (/\.tar\.bz2$/i.test(filename)) {
       mkdirSync(dir, { recursive: true });
-      execSync(`tar -xjf "${tmpFile}" -C "${dir}"`, { stdio: 'pipe' });
+      execFileSync('tar', ['-xjf', tmpFile, '-C', dir], { stdio: 'pipe' });
     } else if (/\.pkg$/i.test(filename)) {
       if (!expandPkg(tmpFile, dir)) return null;
     } else if (/\.dmg$/i.test(filename)) {
@@ -594,7 +631,7 @@ function extractArchive(tmpFile: string, filename: string): string | null {
     // files below it and the whole extraction looks empty even though it succeeded — force
     // sane, readable/traversable permissions on everything we just extracted before checking.
     try {
-      execSync(`chmod -R u+rwX "${dir}"`, { stdio: 'pipe' });
+      execFileSync('chmod', ['-R', 'u+rwX', dir], { stdio: 'pipe' });
     } catch {
       /* best-effort — if chmod itself fails, dirHasFiles below will correctly report empty */
     }
@@ -651,10 +688,8 @@ function inspectExtractedDir(dir: string): ArchiveInspection {
     // Exclude symlinks: some JUCE/CMake post-build steps leave a broken symlink named
     // "Plugin.vst3" pointing at the local machine's system plugin folder — a leftover of a
     // local "install" step, not a real bundle. Only a genuine directory counts as evidence.
-    listing = execSync(`find "${dir}" -not -type l`, {
-      encoding: 'utf8',
-      stdio: ['pipe', 'pipe', 'pipe'],
-    }).toLowerCase();
+    if (!existsSync(dir)) return result;
+    listing = [dir, ...walk(dir).map(e => e.path)].join('\n').toLowerCase();
   } catch {
     return result;
   }
@@ -691,12 +726,15 @@ function inspectExtractedDir(dir: string): ArchiveInspection {
     // convention it has *no extension at all* (just the bundle's product name), so it can't be
     // caught by any of the name patterns above either — only the Contents/MacOS/ path shape
     // identifies it, hence the dedicated -path clause.
-    const candidates = execSync(
-      `find "${dir}" -type f \\( -name "*.dylib" -o -name "*.so" -o -name "*.dll" -o -name "*.exe" -o -name "*.vst3" -o -name "*.component" -o -name "*.clap" -o -name "*.lv2" -o -path "*/Contents/MacOS/*" -o -perm -100 -o -perm -010 -o -perm -001 \\)`,
-      { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] },
-    )
-      .split('\n')
-      .filter(Boolean)
+    const candidates = walk(dir)
+      .filter(
+        e =>
+          e.isFile &&
+          (/\.(dylib|so|dll|exe|vst3|component|clap|lv2)$/.test(path.basename(e.path)) ||
+            e.path.includes('/Contents/MacOS/') ||
+            (e.mode & 0o111) !== 0),
+      )
+      .map(e => e.path)
       .slice(0, 20); // cap — large bundles can contain hundreds of resource files
     const winStandaloneCandidates: string[] = [];
     const linuxStandaloneCandidates: string[] = [];
@@ -877,7 +915,7 @@ async function findImageUrl(org: string, repo: string, branch: string, readme: s
   // ScreenShots, docs/img, a bare root-level file, ...) and GitHub's contents API is
   // case-sensitive, so a short hardcoded directory list misses most of them.
   try {
-    const treeData = ghJson(`api repos/${org}/${repo}/git/trees/${branch}?recursive=1`);
+    const treeData = ghJson(['api', `repos/${org}/${repo}/git/trees/${encodeURIComponent(branch)}?recursive=1`]);
     const imgs = (treeData.tree as any[]).filter(
       (f: any) => f.type === 'blob' && /\.(png|jpe?g|gif|webp)$/i.test(f.path) && !IMAGE_URL_EXCLUDE.test(f.path),
     );
@@ -901,7 +939,7 @@ async function downloadAndConvertImage(url: string, destPath: string): Promise<v
   try {
     convertImageToJpg(tmp, destPath);
   } finally {
-    execSync(`rm -f "${tmp}"`);
+    rmSync(tmp, { force: true });
   }
 }
 
@@ -922,9 +960,9 @@ async function downloadAndConvertAudio(url: string, destPath: string): Promise<v
   if (!res.ok) throw new Error(`HTTP ${res.status} fetching audio`);
   writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
   try {
-    execSync(`ffmpeg -i "${tmp}" -t 10 -c:a flac "${destPath}" -y`, { stdio: 'pipe' });
+    execFileSync('ffmpeg', ['-i', tmp, '-t', '10', '-c:a', 'flac', destPath, '-y'], { stdio: 'pipe' });
   } finally {
-    execSync(`rm -f "${tmp}"`);
+    rmSync(tmp, { force: true });
   }
 }
 
@@ -963,15 +1001,19 @@ async function main() {
   console.log(`\nFetching ${ghOrg}/${ghRepo}...`);
 
   // Repo metadata
-  const repoInfo = ghJson(
-    `repo view ${ghOrg}/${ghRepo} --json name,description,homepageUrl,licenseInfo,repositoryTopics,defaultBranchRef`,
-  );
+  const repoInfo = ghJson([
+    'repo',
+    'view',
+    `${ghOrg}/${ghRepo}`,
+    '--json',
+    'name,description,homepageUrl,licenseInfo,repositoryTopics,defaultBranchRef',
+  ]);
   const branch: string = repoInfo.defaultBranchRef?.name ?? 'main';
   let license: string = repoInfo.licenseInfo?.key ?? '';
   let licenseDetectedFromText = false;
   if (!license || license === 'other') {
     try {
-      const licenseFile = ghJson(`api repos/${ghOrg}/${ghRepo}/license`);
+      const licenseFile = ghJson(['api', `repos/${ghOrg}/${ghRepo}/license`]);
       const licenseText = Buffer.from(licenseFile.content, 'base64').toString();
       const detected = detectLicenseFromText(licenseText);
       if (detected) {
@@ -987,7 +1029,7 @@ async function main() {
   // README
   let readme = '';
   try {
-    const r = ghJson(`api repos/${ghOrg}/${ghRepo}/readme`);
+    const r = ghJson(['api', `repos/${ghOrg}/${ghRepo}/readme`]);
     readme = Buffer.from(r.content, 'base64').toString();
   } catch {
     /* no readme */
@@ -1004,10 +1046,16 @@ async function main() {
   }
 
   // Release
-  const releaseCmd = versionArg
-    ? `release view ${versionArg} --repo ${ghOrg}/${ghRepo} --json tagName,publishedAt,body,assets`
-    : `release view --repo ${ghOrg}/${ghRepo} --json tagName,publishedAt,body,assets`;
-  const release = ghJson(releaseCmd);
+  const releaseArgs = [
+    'release',
+    'view',
+    ...(versionArg ? [versionArg] : []),
+    '--repo',
+    `${ghOrg}/${ghRepo}`,
+    '--json',
+    'tagName,publishedAt,body,assets',
+  ];
+  const release = ghJson(releaseArgs);
   const version = versionNormalize(release.tagName);
 
   // Assets → files
@@ -1134,7 +1182,7 @@ async function main() {
   }
   for (const p of cleanupPaths) {
     try {
-      execSync(`rm -rf "${p}"`, { stdio: 'pipe' });
+      rmSync(p, { recursive: true, force: true });
     } catch {
       /* best-effort cleanup of /tmp scratch files */
     }
