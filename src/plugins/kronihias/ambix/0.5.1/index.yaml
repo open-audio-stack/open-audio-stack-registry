@@ -1,0 +1,36 @@
+name: ambiX
+author: Matthias Kronlachner
+description: Cross-platform Ambisonic plug-in suite with variable order (ACN channel order, SN3D normalization) for use in DAWs such as Reaper.
+license: gpl-2.0
+type: effect
+tags:
+  - Effect
+  - Ambisonics
+  - Spatial
+  - Surround
+url: https://github.com/kronihias/ambix
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/kronihias/ambix/ambix.jpg
+date: '2026-10-19T19:07:12Z'
+changes: Latest release.
+files:
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+    type: installer
+    size: 77195300
+    sha256: 926f5d0fa09db60bf9ed3f6b6abbd9c1adfeee9406061f98e763d93142be83b4
+    url: https://github.com/kronihias/ambix/releases/download/v0.5.1/ambix_v0.5.1_macos_vst3.pkg
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: installer
+    size: 34038303
+    sha256: 940123451dbcbb6f64e83c62cc002b02286480a325e699ad0b517b7072a9ab48
+    url: https://github.com/kronihias/ambix/releases/download/v0.5.1/ambix_v0.5.1_VST3_win64.exe
