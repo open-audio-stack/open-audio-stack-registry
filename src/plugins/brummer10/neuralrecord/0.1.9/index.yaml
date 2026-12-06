@@ -1,0 +1,110 @@
+name: NeuralRecord
+author: Hermann
+description: Neural recorder plugin that makes cloning external software and hardware (for use with neural amp models) more comfortable.
+license: isc
+type: tool
+tags:
+  - Tool
+  - Recorder
+  - Neural Model
+  - Guitar
+url: https://github.com/brummer10/neuralrecord
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/brummer10/neuralrecord/neuralrecord.jpg
+date: '2023-11-25T09:07:51Z'
+changes: Latest release.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 50034836
+    sha256: 728bc44298cbe44303a8d932a729766760f1c36c5c916fe17e4ceb96e83f088b
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-linux-arm64.tar.xz
+  - systems:
+      - type: linux
+    architectures:
+      - arm32
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 48402956
+    sha256: 4a2d301fb5154415f34d20b95d0efabee95794063e9816957074bc49a54df0b6
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-linux-armhf.tar.xz
+  - systems:
+      - type: linux
+    architectures:
+      - x32
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 50742200
+    sha256: 616f707680f5961c92adfa074c9c2bdf12d6a987357f7a95643f021f293bc26f
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-linux-i686.tar.xz
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 50997572
+    sha256: 39175d2113ed1ce16e14cc3a81c2ece70aff950206b430e2bb7edef747f007cd
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-linux-x86_64.tar.xz
+  - systems:
+      - type: mac
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - app
+    type: installer
+    size: 48839000
+    sha256: 6fb94e9a4f821b98cdc109ff8f1364c5762296fc7d676140c2ba5fe4c61dedb1
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-macos-intel.dmg
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - app
+    type: installer
+    size: 52747294
+    sha256: 0bd3d0b903c21853863fe4ee8e6d2de2382b77b85dfc4e652377ec7ca4dbd861
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-macos-universal.dmg
+  - systems:
+      - type: win
+    architectures:
+      - x32
+    contains:
+      - vst3
+      - lv2
+    type: archive
+    size: 50257858
+    sha256: 7eb128429e126f21a904b370fc1d742661f2fb5fa5d8d7bb737a1496b3a22eff
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-win32.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+    type: archive
+    size: 54065284
+    sha256: 1b472be0e5a8177ccc839e43be4ed10298beb89f867180e8555fb43ee8dacf74
+    url: https://github.com/brummer10/neuralrecord/releases/download/v0.1.9/neuralrecord-v0.1.9-win64.zip
