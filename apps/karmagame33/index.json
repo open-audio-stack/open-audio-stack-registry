@@ -1,0 +1,60 @@
+{
+  "karmagame33/audioabcomparator": {
+    "slug": "karmagame33/audioabcomparator",
+    "version": "1.0.1",
+    "versions": {
+      "1.0.1": {
+        "name": "Audio A/B Comparator",
+        "author": "KarmaGame33",
+        "description": "A/B audio comparator for mixing, mastering and blind listening tests, with live paired meters.",
+        "license": "gpl-3.0",
+        "type": "tool",
+        "tags": [
+          "A/B Testing",
+          "Blind Test",
+          "Mastering",
+          "Metering"
+        ],
+        "url": "https://github.com/KarmaGame33/AudioABComparator",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/karmagame33/audioabcomparator/audioabcomparator.jpg",
+        "date": "2026-08-23T12:49:29Z",
+        "changes": "v1.0.1 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 53373432,
+            "sha256": "5f9c524aeefa3c711093045afcb2ca37f5e043f9efc487066e80c04456ac935f",
+            "url": "https://github.com/KarmaGame33/AudioABComparator/releases/download/v1.0.1/AudioABComparator-1.0.1-linux-x86_64.AppImage",
+            "downloads": 109
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 54300945,
+            "sha256": "db54157d700d6fb3f1177359a97902f2cceabfae6982e5a929e477b39bbe80cb",
+            "url": "https://github.com/KarmaGame33/AudioABComparator/releases/download/v1.0.1/AudioABComparator-1.0.1-windows-x86_64.zip",
+            "downloads": 150
+          }
+        ],
+        "verified": true,
+        "downloads": 259
+      }
+    },
+    "downloads": 259
+  }
+}

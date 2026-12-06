@@ -33,7 +33,7 @@
             "size": 5911681,
             "sha256": "c01c49d8063965c4c2dea8324468336768f5c9139e0b1caebde14c2400b55352",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Linux.zip",
-            "downloads": 111854
+            "downloads": 111862
           },
           {
             "systems": [
@@ -69,10 +69,10 @@
           }
         ],
         "verified": true,
-        "downloads": 589434
+        "downloads": 589442
       }
     },
-    "downloads": 589434
+    "downloads": 589442
   },
   "stemdeckapp/stemdeck": {
     "slug": "stemdeckapp/stemdeck",
@@ -1168,6 +1168,64 @@
       }
     },
     "downloads": 106
+  },
+  "karmagame33/audioabcomparator": {
+    "slug": "karmagame33/audioabcomparator",
+    "version": "1.0.1",
+    "versions": {
+      "1.0.1": {
+        "name": "Audio A/B Comparator",
+        "author": "KarmaGame33",
+        "description": "A/B audio comparator for mixing, mastering and blind listening tests, with live paired meters.",
+        "license": "gpl-3.0",
+        "type": "tool",
+        "tags": [
+          "A/B Testing",
+          "Blind Test",
+          "Mastering",
+          "Metering"
+        ],
+        "url": "https://github.com/KarmaGame33/AudioABComparator",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/karmagame33/audioabcomparator/audioabcomparator.jpg",
+        "date": "2026-08-23T12:49:29Z",
+        "changes": "v1.0.1 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 53373432,
+            "sha256": "5f9c524aeefa3c711093045afcb2ca37f5e043f9efc487066e80c04456ac935f",
+            "url": "https://github.com/KarmaGame33/AudioABComparator/releases/download/v1.0.1/AudioABComparator-1.0.1-linux-x86_64.AppImage",
+            "downloads": 109
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 54300945,
+            "sha256": "db54157d700d6fb3f1177359a97902f2cceabfae6982e5a929e477b39bbe80cb",
+            "url": "https://github.com/KarmaGame33/AudioABComparator/releases/download/v1.0.1/AudioABComparator-1.0.1-windows-x86_64.zip",
+            "downloads": 150
+          }
+        ],
+        "verified": true,
+        "downloads": 259
+      }
+    },
+    "downloads": 259
   },
   "juzzlin/noteahead": {
     "slug": "juzzlin/noteahead",
@@ -2549,7 +2607,7 @@
             "size": 140345634,
             "sha256": "1811b32438d907b122a216aaec97afd675e3af2cdb0ca4f9b91c5882c7b2b721",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-osx-arm64.dmg",
-            "downloads": 8579
+            "downloads": 8582
           },
           {
             "systems": [
@@ -2585,7 +2643,7 @@
           }
         ],
         "verified": true,
-        "downloads": 11166
+        "downloads": 11169
       },
       "1.33.1": {
         "name": "OwlPlug",
@@ -2687,7 +2745,7 @@
         "downloads": 2534
       }
     },
-    "downloads": 13700
+    "downloads": 13703
   },
   "dimtpap/coppwr": {
     "slug": "dimtpap/coppwr",
@@ -3779,7 +3837,7 @@
             "size": 54394541,
             "sha256": "4bf24e9f68e4af31dc47a6b1d02a44a74b537bdb88298d3bc14be55fb1fe6e58",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg",
-            "downloads": 62409
+            "downloads": 62421
           },
           {
             "systems": [
@@ -3844,10 +3902,10 @@
         ],
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
         "verified": true,
-        "downloads": 1798164
+        "downloads": 1798176
       }
     },
-    "downloads": 1798164
+    "downloads": 1798176
   },
   "anjok07/ultimatevocalremovergui": {
     "slug": "anjok07/ultimatevocalremovergui",
@@ -3883,7 +3941,7 @@
             "size": 483753929,
             "sha256": "3b3d925c0af0a3a72e44629db137240f4d22ac1e8b3156599c36164fffe55249",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg",
-            "downloads": 658210
+            "downloads": 658221
           },
           {
             "systems": [
@@ -3948,10 +4006,10 @@
           }
         ],
         "verified": true,
-        "downloads": 4957788
+        "downloads": 4957799
       }
     },
-    "downloads": 4957788
+    "downloads": 4957799
   },
   "alemidev/scope-tui": {
     "slug": "alemidev/scope-tui",
