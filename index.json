@@ -2401,6 +2401,153 @@
       },
       "downloads": 959
     },
+    "danielravina/stemkit": {
+      "slug": "danielravina/stemkit",
+      "version": "0.3.0",
+      "versions": {
+        "0.3.0": {
+          "name": "StemKit",
+          "author": "Daniel Ravina",
+          "description": "Split any YouTube song into stems, locally on your computer.",
+          "license": "mit",
+          "type": "tool",
+          "tags": [
+            "Stem Separation",
+            "YouTube",
+            "Machine Learning"
+          ],
+          "url": "https://github.com/danielravina/stemkit",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/danielravina/stemkit/stemkit.jpg",
+          "date": "2026-11-12T21:06:58Z",
+          "changes": "v0.3.0 release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 96760468,
+              "sha256": "9b3b98086ea5917153d3fb8f4d4e38409e21a7d6e671a892bb18deae4b161a54",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-linux-amd64.deb",
+              "downloads": 86
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 138652582,
+              "sha256": "1ba3af8151e6ab04a4eb776b5f89ce99045aa1506ab88de652db2c29c7fc1c28",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-linux-x86_64.AppImage",
+              "downloads": 248
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "type": "installer",
+              "size": 119971624,
+              "sha256": "2291bd3a1d2921d39efb3e2f370c7a6243cc9d70895539bc79fbb84e25cc3931",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-mac-arm64.dmg",
+              "downloads": 183
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "type": "archive",
+              "size": 115436265,
+              "sha256": "6878dc7dc7a832205eff8833c707c1454ffc2852d19e2fb998c075d0f227f4e0",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-mac-arm64.zip",
+              "downloads": 304
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 127098095,
+              "sha256": "d3b745b37e3f12b0801ecec6dee28e7c8ec2832dec0741a6a3161fba449c05a7",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-mac-x64.dmg",
+              "downloads": 58
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 122589754,
+              "sha256": "ed26ebbcadf136af37015e12b9d721f6fcea77ca5c891da417fc7de7fce10ed3",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-mac-x64.zip",
+              "downloads": 46
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "installer",
+              "size": 128600620,
+              "sha256": "889635d5aa5eabee72ca1bc058e1c7b8fa06a0d33c500197edd7da027c5fe5a8",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-win-x64.exe",
+              "downloads": 1480
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 173721783,
+              "sha256": "870aee3fd912520a255959da0d014ae327c34769401301c781cfd99dd7d31736",
+              "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-win-x64.zip",
+              "downloads": 208
+            }
+          ],
+          "verified": true,
+          "downloads": 2613
+        }
+      },
+      "downloads": 2613
+    },
     "christofmuc/knobkraft-orm": {
       "slug": "christofmuc/knobkraft-orm",
       "version": "2.10.2",
@@ -9554,15 +9701,12 @@
               "type": "archive",
               "size": 179446,
               "sha256": "65196e9f5dc5067d33280bccb28622c3e6095db624ab04c1aac052b8657f3691",
-              "url": "https://github.com/vertver/Dynation/releases/download/1.3/dynation.zip",
-              "downloads": 137
+              "url": "https://github.com/vertver/Dynation/releases/download/1.3/dynation.zip"
             }
           ],
-          "verified": true,
-          "downloads": 137
+          "verified": true
         }
-      },
-      "downloads": 137
+      }
     },
     "vastdynamics/vaporizer2": {
       "slug": "vastdynamics/vaporizer2",
@@ -13063,7 +13207,8 @@
               ],
               "size": 5135883,
               "type": "archive",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-linux-v1.3.3.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-linux-v1.3.3.zip",
+              "downloads": 1407
             },
             {
               "architectures": [
@@ -13082,7 +13227,8 @@
               ],
               "size": 12505885,
               "type": "archive",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-macos-v1.3.3.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-macos-v1.3.3.zip",
+              "downloads": 1432
             },
             {
               "systems": [
@@ -13100,10 +13246,12 @@
               "type": "archive",
               "size": 6383770,
               "sha256": "93b1056a40a341452804260a165ce9ce0feaad65eedbcf192319910671f54cf5",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-win-v1.3.3.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.3/gate12-win-v1.3.3.zip",
+              "downloads": 3595
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 6434
         },
         "1.3.2": {
           "name": "GATE-12",
@@ -13137,7 +13285,8 @@
               ],
               "size": 5136066,
               "type": "archive",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-linux-v1.3.2.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-linux-v1.3.2.zip",
+              "downloads": 19
             },
             {
               "architectures": [
@@ -13156,7 +13305,8 @@
               ],
               "size": 12504581,
               "type": "archive",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-macos-v1.3.2.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-macos-v1.3.2.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -13174,10 +13324,12 @@
               "type": "archive",
               "size": 6383922,
               "sha256": "18135fe98d46ac359bf73d7d1929e9141a151663afd7f29479def5c44d85b78f",
-              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-win-v1.3.2.zip"
+              "url": "https://github.com/tiagolr/gate12/releases/download/v1.3.2/gate12-win-v1.3.2.zip",
+              "downloads": 51
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 86
         },
         "1.3.1": {
           "name": "GATE-12",
@@ -13336,7 +13488,7 @@
           "downloads": 3194
         }
       },
-      "downloads": 3262
+      "downloads": 9782
     },
     "tiagolr/filtr": {
       "slug": "tiagolr/filtr",
@@ -13375,7 +13527,8 @@
               "type": "archive",
               "size": 5487278,
               "sha256": "30840e30ed7cf323e7f8142aaba260b538fcdd531be74d2fdf796fb6f0dacfa0",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-linux-v1.3.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-linux-v1.3.0.zip",
+              "downloads": 720
             },
             {
               "systems": [
@@ -13394,7 +13547,8 @@
               "type": "archive",
               "size": 13395910,
               "sha256": "4a3c2f6128dd6c9b883857ac1bf37d8265dd3e44c9fe77a03f8c61d2834f43f1",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-macos-v1.3.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-macos-v1.3.0.zip",
+              "downloads": 602
             },
             {
               "systems": [
@@ -13412,10 +13566,12 @@
               "type": "archive",
               "size": 6599776,
               "sha256": "7d77c3369ebc6ca8cc85baef08b1d9d8164cf79da2a2f3f4ca48fb54a9d87b98",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-win-v1.3.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.3.0/filtr-win-v1.3.0.zip",
+              "downloads": 1317
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 2639
         },
         "1.1.0": {
           "name": "FILT-R",
@@ -13450,7 +13606,8 @@
               ],
               "size": 5311016,
               "type": "archive",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-linux-v1.1.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-linux-v1.1.0.zip",
+              "downloads": 568
             },
             {
               "architectures": [
@@ -13469,7 +13626,8 @@
               ],
               "size": 12946282,
               "type": "archive",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-macos-v1.1.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-macos-v1.1.0.zip",
+              "downloads": 694
             },
             {
               "systems": [
@@ -13487,10 +13645,12 @@
               "type": "archive",
               "size": 6496292,
               "sha256": "67981cf69f2ad5f95e49888db67f80bcb4eb8fa3f14da636222f1bde1b52a4f3",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-win-v1.1.0.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.1.0/filtr-win-v1.1.0.zip",
+              "downloads": 1859
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3121
         },
         "1.0.9": {
           "name": "FILT-R",
@@ -13525,7 +13685,8 @@
               ],
               "size": 5306308,
               "type": "archive",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-linux-v1.0.9.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-linux-v1.0.9.zip",
+              "downloads": 477
             },
             {
               "architectures": [
@@ -13544,7 +13705,8 @@
               ],
               "size": 13063606,
               "type": "archive",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-macos-v1.0.9.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-macos-v1.0.9.zip",
+              "downloads": 608
             },
             {
               "systems": [
@@ -13562,12 +13724,15 @@
               "type": "archive",
               "size": 6467999,
               "sha256": "fb80afe8cf8641427864a4b985aa56e737e69a4f42e5c6f866d6bf92ae41eeef",
-              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-win-v1.0.9.zip"
+              "url": "https://github.com/tiagolr/filtr/releases/download/v1.0.9/filtr-win-v1.0.9.zip",
+              "downloads": 1738
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 2823
         }
-      }
+      },
+      "downloads": 8583
     },
     "thiagohgl/dyers-dynamic-resonance-suppressor": {
       "slug": "thiagohgl/dyers-dynamic-resonance-suppressor",
@@ -13605,7 +13770,8 @@
               "type": "archive",
               "size": 1540951,
               "sha256": "99174bcd35dceaa675124357e7f37f8ec0d31a987db1e579884ce6ff47e770f0",
-              "url": "https://github.com/Thiagohgl/DyERS-dynamic-resonance-suppressor/releases/download/v0.3/DynamicEqualizer-AU-MacOS.zip"
+              "url": "https://github.com/Thiagohgl/DyERS-dynamic-resonance-suppressor/releases/download/v0.3/DynamicEqualizer-AU-MacOS.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -13622,12 +13788,15 @@
               "type": "archive",
               "size": 1535910,
               "sha256": "acf25ca4d13a2a6d84686860e1769b08f51903c80daaafb847d38e42a6150ad0",
-              "url": "https://github.com/Thiagohgl/DyERS-dynamic-resonance-suppressor/releases/download/v0.3/DynamicEqualizer-VST-MacOS.zip"
+              "url": "https://github.com/Thiagohgl/DyERS-dynamic-resonance-suppressor/releases/download/v0.3/DynamicEqualizer-VST-MacOS.zip",
+              "downloads": 44
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 60
         }
-      }
+      },
+      "downloads": 60
     },
     "thewisker/cavasik": {
       "slug": "thewisker/cavasik",
@@ -13664,7 +13833,8 @@
               "type": "installer",
               "size": 1138384,
               "sha256": "a6a8eba84ad9ee52a655497335d11d13e2f5ae6e399846af592163f8b0b349e4",
-              "url": "https://github.com/TheWisker/Cavasik/releases/download/v3.2.0/cavasik_v3.2.0_amd64.flatpak"
+              "url": "https://github.com/TheWisker/Cavasik/releases/download/v3.2.0/cavasik_v3.2.0_amd64.flatpak",
+              "downloads": 136
             },
             {
               "systems": [
@@ -13681,12 +13851,15 @@
               "type": "installer",
               "size": 1331200,
               "sha256": "ed78adbea0b9a555f9079ed31fe5c2eb32d20db2887ae150a2e0d5cb80175841",
-              "url": "https://github.com/TheWisker/Cavasik/releases/download/v3.2.0/cavasik_v3.2.0_amd64.snap"
+              "url": "https://github.com/TheWisker/Cavasik/releases/download/v3.2.0/cavasik_v3.2.0_amd64.snap",
+              "downloads": 94
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 230
         }
-      }
+      },
+      "downloads": 230
     },
     "thewavewarden/odin2": {
       "slug": "thewavewarden/odin2",
@@ -13726,7 +13899,8 @@
               "type": "installer",
               "size": 61833878,
               "sha256": "b0c5e1f27f3e20725eff5ece545122a1bd63468e91e3675125e72d1523229ef6",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2-synth_2.4-1.deb"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2-synth_2.4-1.deb",
+              "downloads": 427
             },
             {
               "systems": [
@@ -13745,7 +13919,8 @@
               "type": "archive",
               "size": 66588004,
               "sha256": "462c4fffda99ff91a6c362d8cf41616b50807778ae7a96471753046a799aed63",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip",
+              "downloads": 1051
             },
             {
               "systems": [
@@ -13766,7 +13941,8 @@
               "type": "installer",
               "size": 132362369,
               "sha256": "9541a2551b85e6e50a4dcc74905d5edcf66c4f6c25ee91fa500b32738c67cd7f",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg",
+              "downloads": 726
             },
             {
               "systems": [
@@ -13785,12 +13961,15 @@
               "type": "installer",
               "size": 40936418,
               "sha256": "c8e42d8f67f7a49328de0727bb9e97c7681b02300f1b0ccc5c24d31d065e3ae2",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe",
+              "downloads": 1274
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3478
         }
-      }
+      },
+      "downloads": 3478
     },
     "thewavewarden/odin": {
       "slug": "thewavewarden/odin",
@@ -13830,7 +14009,8 @@
               "type": "installer",
               "size": 61833878,
               "sha256": "b0c5e1f27f3e20725eff5ece545122a1bd63468e91e3675125e72d1523229ef6",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2-synth_2.4-1.deb"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2-synth_2.4-1.deb",
+              "downloads": 427
             },
             {
               "systems": [
@@ -13849,7 +14029,8 @@
               "type": "archive",
               "size": 66588004,
               "sha256": "462c4fffda99ff91a6c362d8cf41616b50807778ae7a96471753046a799aed63",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip",
+              "downloads": 1051
             },
             {
               "systems": [
@@ -13868,7 +14049,8 @@
               "type": "installer",
               "size": 132362369,
               "sha256": "9541a2551b85e6e50a4dcc74905d5edcf66c4f6c25ee91fa500b32738c67cd7f",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg",
+              "downloads": 726
             },
             {
               "systems": [
@@ -13887,12 +14069,15 @@
               "type": "installer",
               "size": 40936418,
               "sha256": "c8e42d8f67f7a49328de0727bb9e97c7681b02300f1b0ccc5c24d31d065e3ae2",
-              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe"
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe",
+              "downloads": 1274
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3478
         }
-      }
+      },
+      "downloads": 3478
     },
     "themightyzq/unravel-vst": {
       "slug": "themightyzq/unravel-vst",
@@ -13929,7 +14114,8 @@
               "type": "archive",
               "size": 4561876,
               "sha256": "838524f642246faea8225fd17688391f4285f8709b41fec1f5082d13af406f46",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-Linux.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-Linux.zip",
+              "downloads": 54
             },
             {
               "systems": [
@@ -13947,7 +14133,8 @@
               "type": "archive",
               "size": 24778061,
               "sha256": "6ad83e6b2689dce3fddbb0306e21a121ab1d06133f70d556402efde884b66305",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-macOS.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-macOS.zip",
+              "downloads": 88
             },
             {
               "systems": [
@@ -13964,10 +14151,12 @@
               "type": "archive",
               "size": 5250849,
               "sha256": "f3b806cd0c7f007f520162f3ce4f6e25251fd627b2178bab963ccb189a9e7b80",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-Windows.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.6.0/Unravel-Windows.zip",
+              "downloads": 126
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 268
         },
         "1.1.0": {
           "name": "Unravel",
@@ -14000,7 +14189,8 @@
               "type": "archive",
               "size": 2177722,
               "sha256": "af9d3a9c4b33489b9c9b66166c609b8f93bbbeefc2c016941d6f54d627df1f8e",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-Linux.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-Linux.zip",
+              "downloads": 41
             },
             {
               "systems": [
@@ -14018,7 +14208,8 @@
               "type": "archive",
               "size": 3244442,
               "sha256": "26e8cc19d5d70d39e34931cf95a01e02b9b26d15b039bb8507a494adc90e0e6f",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-macOS.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-macOS.zip",
+              "downloads": 106
             },
             {
               "systems": [
@@ -14035,12 +14226,15 @@
               "type": "archive",
               "size": 2764843,
               "sha256": "f78d40d1e77ca087cdb59a3cc210343425f268c87c380c25e379f88f1b960518",
-              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-Windows.zip"
+              "url": "https://github.com/themightyzq/unravel-vst/releases/download/v1.1.0/Unravel-Windows.zip",
+              "downloads": 300
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 447
         }
-      }
+      },
+      "downloads": 715
     },
     "thement/midiverb-emulator": {
       "slug": "thement/midiverb-emulator",
@@ -14075,12 +14269,15 @@
               "type": "archive",
               "size": 2654795,
               "sha256": "bfdf9963b6e28c6c93bf3b8f1a71e9a62c6522e0ae02d0a9b8bec551c5f773c7",
-              "url": "https://github.com/thement/midiverb_emulator/releases/download/v0.4/Midiverb.Emulator-Win64-0.4.vst3.zip"
+              "url": "https://github.com/thement/midiverb_emulator/releases/download/v0.4/Midiverb.Emulator-Win64-0.4.vst3.zip",
+              "downloads": 1628
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1628
         }
-      }
+      },
+      "downloads": 1628
     },
     "thekaossphere/pulverize": {
       "slug": "thekaossphere/pulverize",
@@ -14119,12 +14316,15 @@
               "type": "archive",
               "size": 2174430,
               "sha256": "5b8d23fa57b1b7fa493bf194f84343624563f32027d4b475716e7d1e1ac61c47",
-              "url": "https://github.com/theKAOSSphere/integra/releases/download/v0.5/kaoss-pulverize.lv2-v0.5.tgz"
+              "url": "https://github.com/theKAOSSphere/integra/releases/download/v0.5/kaoss-pulverize.lv2-v0.5.tgz",
+              "downloads": 35
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 35
         }
-      }
+      },
+      "downloads": 35
     },
     "thekaossphere/integra": {
       "slug": "thekaossphere/integra",
@@ -14162,12 +14362,15 @@
               "type": "archive",
               "size": 3186444,
               "sha256": "facabfe70e57e0402b409dbe6554f8c8247ac56347f65c09e4dfd1f5d2fefa53",
-              "url": "https://github.com/theKAOSSphere/integra/releases/download/v0.5/kaoss-integra.lv2-v0.5.tgz"
+              "url": "https://github.com/theKAOSSphere/integra/releases/download/v0.5/kaoss-integra.lv2-v0.5.tgz",
+              "downloads": 30
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 30
         }
-      }
+      },
+      "downloads": 30
     },
     "the-synister/synister": {
       "slug": "the-synister/synister",
@@ -14206,7 +14409,8 @@
               "type": "archive",
               "size": 6048066,
               "sha256": "10ae7585d5b62e5c553635f48124251e7b61331fb69ea525dd41ee03da6d5009",
-              "url": "https://github.com/the-synister/the-source/releases/download/v1.0.3/synister-Mac-1.0.3.zip"
+              "url": "https://github.com/the-synister/the-source/releases/download/v1.0.3/synister-Mac-1.0.3.zip",
+              "downloads": 53550
             },
             {
               "systems": [
@@ -14225,12 +14429,15 @@
               "type": "installer",
               "size": 5482634,
               "sha256": "1298630e1343030dd884ad19e72f42301b51979bf721b240e26ff0de027bd789",
-              "url": "https://github.com/the-synister/the-source/releases/download/v1.0.3/synister-Win-1.0.3.exe"
+              "url": "https://github.com/the-synister/the-source/releases/download/v1.0.3/synister-Win-1.0.3.exe",
+              "downloads": 175189
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 228739
         }
-      }
+      },
+      "downloads": 228739
     },
     "tgalpha/activitytimer": {
       "slug": "tgalpha/activitytimer",
@@ -14267,12 +14474,15 @@
               "type": "archive",
               "size": 1491088,
               "sha256": "fe93ab903d1d2b7422d57dc18461ad17417f9163036eee7d05565aeda12f2187",
-              "url": "https://github.com/tgalpha/ActivityTimer/releases/download/v1.0.0/ActivityTimer_win_v1.0.0.zip"
+              "url": "https://github.com/tgalpha/ActivityTimer/releases/download/v1.0.0/ActivityTimer_win_v1.0.0.zip",
+              "downloads": 183
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 183
         }
-      }
+      },
+      "downloads": 183
     },
     "tetra-fox/haas-effect": {
       "slug": "tetra-fox/haas-effect",
@@ -14310,7 +14520,8 @@
               "type": "archive",
               "size": 2118880,
               "sha256": "8de795a3171c13e7826d3ca73c9127b30e8f00b8d54f714871acb11dd100235f",
-              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-linux-amd64.zip"
+              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-linux-amd64.zip",
+              "downloads": 45
             },
             {
               "systems": [
@@ -14329,7 +14540,8 @@
               "type": "archive",
               "size": 4099970,
               "sha256": "54c6db57757b0bd226185b554caf011e5593f4f414e84e1637c7f5990b3ff8d2",
-              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-macos-universal.zip"
+              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-macos-universal.zip",
+              "downloads": 42
             },
             {
               "systems": [
@@ -14347,12 +14559,15 @@
               "type": "archive",
               "size": 1802796,
               "sha256": "ab50aee35c6a354592d51133a5c6bcb2409325afd3e8755c3cac1027085720f9",
-              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-windows-amd64.zip"
+              "url": "https://github.com/tetra-fox/haas_effect/releases/download/v1.0.0/haas_effect-v1.0.0-windows-amd64.zip",
+              "downloads": 74
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 161
         }
-      }
+      },
+      "downloads": 161
     },
     "tesserato/pianoforte": {
       "slug": "tesserato/pianoforte",
@@ -14394,7 +14609,8 @@
               "type": "archive",
               "size": 29080064,
               "sha256": "52c7c115adf10521adbb26cd03055d065e54b79fe61810d8460984c4f129d43a",
-              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.exe"
+              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.exe",
+              "downloads": 1422
             },
             {
               "systems": [
@@ -14411,7 +14627,8 @@
               "type": "archive",
               "size": 29202432,
               "sha256": "33443b00415d2ce68903a688ae872ff95d1f3ff0b41dcca072e48e255a9b1b52",
-              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.vst3"
+              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.vst3",
+              "downloads": 2647
             },
             {
               "systems": [
@@ -14428,12 +14645,15 @@
               "type": "archive",
               "size": 16679947,
               "sha256": "aeb5e2f17c35165615389ec09d01ddec96f9d4ff6c3ef25bad8fa5ec016fe442",
-              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.zip"
+              "url": "https://github.com/tesserato/PianoForte/releases/download/v1.0.1/PianoForte.zip",
+              "downloads": 1585
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 5654
         }
-      }
+      },
+      "downloads": 5654
     },
     "tesselode/mika-micro": {
       "slug": "tesselode/mika-micro",
@@ -14471,7 +14691,8 @@
               "type": "archive",
               "size": 649728,
               "sha256": "8601f16a0e6f96eb2797ad1795e2d2c0da07d96ca89ff910f07f268d146673cf",
-              "url": "https://github.com/tesselode/mika-micro/releases/download/v2.0.1/MikaMicro32.dll"
+              "url": "https://github.com/tesselode/mika-micro/releases/download/v2.0.1/MikaMicro32.dll",
+              "downloads": 123
             },
             {
               "systems": [
@@ -14488,12 +14709,15 @@
               "type": "archive",
               "size": 711168,
               "sha256": "fe3ac30518e3d7d5014afecfae21091139569927805661564eb939f6197dcc78",
-              "url": "https://github.com/tesselode/mika-micro/releases/download/v2.0.1/MikaMicro64.dll"
+              "url": "https://github.com/tesselode/mika-micro/releases/download/v2.0.1/MikaMicro64.dll",
+              "downloads": 355
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 478
         }
-      }
+      },
+      "downloads": 478
     },
     "tesselode/flutterbird": {
       "slug": "tesselode/flutterbird",
@@ -14531,7 +14755,8 @@
               "type": "archive",
               "size": 748544,
               "sha256": "c54239e90102112a98b194d510169a7b7405da05fd51394c0f906d61c7358aeb",
-              "url": "https://github.com/tesselode/flutterbird/releases/download/v1.0.1/Flutterbird32.dll"
+              "url": "https://github.com/tesselode/flutterbird/releases/download/v1.0.1/Flutterbird32.dll",
+              "downloads": 67
             },
             {
               "systems": [
@@ -14548,12 +14773,15 @@
               "type": "archive",
               "size": 797184,
               "sha256": "10d3867e85e88d7638f6cd414b8ce3b446d98eb2582fd7883064406686ffbcbf",
-              "url": "https://github.com/tesselode/flutterbird/releases/download/v1.0.1/Flutterbird64.dll"
+              "url": "https://github.com/tesselode/flutterbird/releases/download/v1.0.1/Flutterbird64.dll",
+              "downloads": 297
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 364
         }
-      }
+      },
+      "downloads": 364
     },
     "tesselode/cocoa-delay": {
       "slug": "tesselode/cocoa-delay",
@@ -14591,7 +14819,8 @@
               "type": "archive",
               "size": 463872,
               "sha256": "ff39308b2546d2ac9d55a82acdeacf202d40ee85daabdb4c52cb81dafbab6bc8",
-              "url": "https://github.com/tesselode/cocoa-delay/releases/download/v1.0/CocoaDelay32.dll"
+              "url": "https://github.com/tesselode/cocoa-delay/releases/download/v1.0/CocoaDelay32.dll",
+              "downloads": 209
             },
             {
               "systems": [
@@ -14608,12 +14837,15 @@
               "type": "archive",
               "size": 516096,
               "sha256": "2847fdd79d7452e87ea5eda003d4c5aa48408ee622b5077466e3c11cedbab06a",
-              "url": "https://github.com/tesselode/cocoa-delay/releases/download/v1.0/CocoaDelay64.dll"
+              "url": "https://github.com/tesselode/cocoa-delay/releases/download/v1.0/CocoaDelay64.dll",
+              "downloads": 737
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 946
         }
-      }
+      },
+      "downloads": 946
     },
     "tehguitarist/obsidian-b7000": {
       "slug": "tehguitarist/obsidian-b7000",
@@ -14654,7 +14886,8 @@
               "type": "installer",
               "size": 18091626,
               "sha256": "611cc3aba9e0564a9768c9776da786778732fca74c3fd103036ea60f77f0ecef",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Linux-v1.0.4-Installer.deb"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Linux-v1.0.4-Installer.deb",
+              "downloads": 22
             },
             {
               "systems": [
@@ -14672,7 +14905,8 @@
               "type": "archive",
               "size": 19086903,
               "sha256": "47839d68e1f0c08284d194b7614d99ec18a313dd403cf310ea6481e2221f8e31",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Linux-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Linux-v1.0.4.zip",
+              "downloads": 33
             },
             {
               "systems": [
@@ -14690,7 +14924,8 @@
               "type": "installer",
               "size": 18098323,
               "sha256": "0b99bf1049f8c8896debcd21ec421dcc0da014a4919c696e0457167757436764",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-Intel-v1.0.4-Installer.pkg"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-Intel-v1.0.4-Installer.pkg",
+              "downloads": 21
             },
             {
               "systems": [
@@ -14708,7 +14943,8 @@
               "type": "archive",
               "size": 18084088,
               "sha256": "3564d580b2b0d8b27f542bd003cb2497bb17887ec82fc964a0f9cda4ccd87f13",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-Intel-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-Intel-v1.0.4.zip",
+              "downloads": 26
             },
             {
               "systems": [
@@ -14726,7 +14962,8 @@
               "type": "installer",
               "size": 17542298,
               "sha256": "d3d9a881c03edfa1469b6ba280ade13b1635724d80ae9ae3eed60798d6d9d786",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-v1.0.4-Installer.pkg"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-v1.0.4-Installer.pkg",
+              "downloads": 31
             },
             {
               "systems": [
@@ -14744,7 +14981,8 @@
               "type": "archive",
               "size": 17526688,
               "sha256": "ebdfab5a6c657c113fd3c8046e9d5e9903d26fc89b2ba244fe928308ea87801e",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-macOS-v1.0.4.zip",
+              "downloads": 27
             },
             {
               "systems": [
@@ -14761,7 +14999,8 @@
               "type": "installer",
               "size": 9551478,
               "sha256": "d025db2247ef1d80107febf0b890c20e57d57c2ad1c7c53c4aa6d6ed7f2750b6",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Windows-v1.0.4-Installer.exe"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Windows-v1.0.4-Installer.exe",
+              "downloads": 56
             },
             {
               "systems": [
@@ -14778,12 +15017,15 @@
               "type": "archive",
               "size": 10478291,
               "sha256": "32ac7cc433a1329126a6324a4e5b5b2bd1ca3f7c37d0f945701a6d0a7f4cc50c",
-              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Windows-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/Obsidian-B7000/releases/download/v1.0.4/Obsidian-B7000-Windows-v1.0.4.zip",
+              "downloads": 41
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 257
         }
-      }
+      },
+      "downloads": 257
     },
     "tehguitarist/noamp-low-rider-di": {
       "slug": "tehguitarist/noamp-low-rider-di",
@@ -14824,7 +15066,8 @@
               "type": "installer",
               "size": 38399048,
               "sha256": "1abc17631101ef07a9e43b3e74c0a554baea8f66121e81ac35b0d6d7b0ea8a25",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4-Installer.deb"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4-Installer.deb",
+              "downloads": 20
             },
             {
               "systems": [
@@ -14842,7 +15085,8 @@
               "type": "archive",
               "size": 39601798,
               "sha256": "de17c8a2309a6a94a31882ff4e2495c2aa603a3c37fa89470381a4c0c6ae4a83",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Linux-v1.0.4.zip",
+              "downloads": 68
             },
             {
               "systems": [
@@ -14860,7 +15104,8 @@
               "type": "installer",
               "size": 38723552,
               "sha256": "e6c9d5aeb19cf1c11fd35a63aa33633aa2cb04e959db008e767229fb7ae690c4",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4-Installer.pkg"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4-Installer.pkg",
+              "downloads": 22
             },
             {
               "systems": [
@@ -14878,7 +15123,8 @@
               "type": "archive",
               "size": 38708333,
               "sha256": "239063d7718fd09002f0b8937ef85f1b10ee501fe14dba67f1b53a48a8352dc3",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-Intel-v1.0.4.zip",
+              "downloads": 23
             },
             {
               "systems": [
@@ -14896,7 +15142,8 @@
               "type": "installer",
               "size": 38067617,
               "sha256": "07fdcc201fd7c00afa66a0184640102cd265e6b6ab14524c69419760a8cfc120",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4-Installer.pkg"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4-Installer.pkg",
+              "downloads": 45
             },
             {
               "systems": [
@@ -14914,7 +15161,8 @@
               "type": "archive",
               "size": 38054022,
               "sha256": "8b916aec07780da14b690d30faab5fd5477868beaba7db5b261dcb2d00fbce8b",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-macOS-v1.0.4.zip",
+              "downloads": 28
             },
             {
               "systems": [
@@ -14931,7 +15179,8 @@
               "type": "installer",
               "size": 19707401,
               "sha256": "8c0ed0c4690052f0dbb1cb87c82a88091573ceb2a5dd4888f5aee4630da4efcb",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4-Installer.exe"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4-Installer.exe",
+              "downloads": 67
             },
             {
               "systems": [
@@ -14948,12 +15197,15 @@
               "type": "archive",
               "size": 20742448,
               "sha256": "51ba378452f360e4e5f2b6dd6e794ba47146c7f8b7f6964bd9fa720854bf1546",
-              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip"
+              "url": "https://github.com/tehguitarist/NoAmp-Low-Rider-DI/releases/download/v1.0.4/NoAmpLowRiderDI-Windows-v1.0.4.zip",
+              "downloads": 61
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 334
         }
-      }
+      },
+      "downloads": 334
     },
     "synthesis/ftmsynth": {
       "slug": "synthesis/ftmsynth",
@@ -14991,7 +15243,8 @@
               "type": "archive",
               "size": 3425592,
               "sha256": "065c5b231856a26fb3513cb00eb76910163e082a87b7217fefb1e4726020c4f3",
-              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-standalone.zip"
+              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-standalone.zip",
+              "downloads": 7
             },
             {
               "systems": [
@@ -15008,7 +15261,8 @@
               "type": "archive",
               "size": 3167069,
               "sha256": "6494c5625f2fccc2c11adc1fbdb7559b36260c41ef0a2bb4084d57b8816920a3",
-              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-vst2.zip"
+              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-vst2.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -15025,12 +15279,15 @@
               "type": "archive",
               "size": 3312151,
               "sha256": "fbd1130164caed52243f54f8b1c1ca3580fe1fed6ad5e45c0e8a8e208a3e20a8",
-              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-vst3.zip"
+              "url": "https://github.com/Synthesis/FTMSynth/releases/download/v1.0.0/FTMSynth_win-x64-vst3.zip",
+              "downloads": 11
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 27
         }
-      }
+      },
+      "downloads": 27
     },
     "swesterfeld/spectmorph": {
       "slug": "swesterfeld/spectmorph",
@@ -15068,7 +15325,8 @@
               "type": "installer",
               "size": 75155030,
               "sha256": "e08551467a53b6cd83d66117656068516a5f66404a33ea21773e4633c8c38fa2",
-              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/setup-spectmorph-1.0.0-beta3.exe"
+              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/setup-spectmorph-1.0.0-beta3.exe",
+              "downloads": 299
             },
             {
               "systems": [
@@ -15087,7 +15345,8 @@
               "type": "installer",
               "size": 98632519,
               "sha256": "b2426cd6eec5a26665fc0dca3ef7602cec894b8bb7e99a1a84a6a20ff42d916b",
-              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/SpectMorph-1.0.0-beta3.pkg"
+              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/SpectMorph-1.0.0-beta3.pkg",
+              "downloads": 149
             },
             {
               "systems": [
@@ -15106,12 +15365,15 @@
               "type": "installer",
               "size": 61846592,
               "sha256": "39709ecbea8e8e3cc049cc0cc96c208429f8c40a5feb22996d9c4dd0443573ce",
-              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/spectmorph_1.0.0.beta3_amd64.deb"
+              "url": "https://github.com/swesterfeld/spectmorph/releases/download/1.0.0-beta3/spectmorph_1.0.0.beta3_amd64.deb",
+              "downloads": 111
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 559
         }
-      }
+      },
+      "downloads": 559
     },
     "swesterfeld/liquidsfz": {
       "slug": "swesterfeld/liquidsfz",
@@ -15149,12 +15411,15 @@
               "type": "archive",
               "size": 8487723,
               "sha256": "aace26ada2fa0506056a401412d5cc75c9930977bd8f38b3b7199c57fbfe82a0",
-              "url": "https://github.com/swesterfeld/liquidsfz/releases/download/0.4.2/liquidsfz-0.4.2-x86_64.tar.gz"
+              "url": "https://github.com/swesterfeld/liquidsfz/releases/download/0.4.2/liquidsfz-0.4.2-x86_64.tar.gz",
+              "downloads": 213
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 213
         }
-      }
+      },
+      "downloads": 213
     },
     "surge-synthesizer/tuning-workbench-synth": {
       "slug": "surge-synthesizer/tuning-workbench-synth",
@@ -15191,7 +15456,8 @@
               "type": "archive",
               "size": 9821612,
               "sha256": "1187feb5bfdccbffe6bf0dfa20323273cee1db0855826fe3a2b562deb2254364",
-              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-linux-x86_64-ddf9cef.tgz"
+              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-linux-x86_64-ddf9cef.tgz",
+              "downloads": 74
             },
             {
               "systems": [
@@ -15210,7 +15476,8 @@
               "type": "installer",
               "size": 15578559,
               "sha256": "93c1e4bbf1281a5734923c56af30f5c1d26f30e829fc9d4848e826e5af8250f1",
-              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-macos-ddf9cef.dmg"
+              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-macos-ddf9cef.dmg",
+              "downloads": 127
             },
             {
               "systems": [
@@ -15228,12 +15495,15 @@
               "type": "archive",
               "size": 2959162,
               "sha256": "d0d35a7a96df70fcb264f404a2ee9b1915b00c885d0ebbb116b42fda2e5336fa",
-              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-win-ddf9cef.zip"
+              "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-win-ddf9cef.zip",
+              "downloads": 333
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 534
         }
-      }
+      },
+      "downloads": 534
     },
     "surge-synthesizer/surge": {
       "slug": "surge-synthesizer/surge",
@@ -15274,7 +15544,8 @@
               "type": "archive",
               "size": 97294804,
               "sha256": "dd431b75f5fa197c4bffa6ca27ca46970f0a94c834119bb1db7decdeec4c28db",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz",
+              "downloads": 14942
             },
             {
               "systems": [
@@ -15294,7 +15565,8 @@
               "type": "installer",
               "size": 223339140,
               "sha256": "a6e55064487f624147d515b9ae5fc79a568b69746675b2083abde628ca7bb151",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb",
+              "downloads": 53434
             },
             {
               "systems": [
@@ -15314,7 +15586,8 @@
               "type": "installer",
               "size": 349080230,
               "sha256": "aa57df9b79735db392b147e5ca6a9db7e9e9e5ba2907717aa055c501f3f59659",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-x86_64-1.3.4.rpm"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-x86_64-1.3.4.rpm",
+              "downloads": 4839
             },
             {
               "systems": [
@@ -15335,7 +15608,8 @@
               "type": "installer",
               "size": 416715686,
               "sha256": "b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg",
+              "downloads": 193825
             },
             {
               "systems": [
@@ -15353,7 +15627,8 @@
               "type": "installer",
               "size": 180883859,
               "sha256": "6fe3fb20ef21672666dddb816ad73f2966e98b70edad9189183451a255c2b2d1",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win32-1.3.4-setup.exe"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win32-1.3.4-setup.exe",
+              "downloads": 23231
             },
             {
               "systems": [
@@ -15372,10 +15647,12 @@
               "type": "installer",
               "size": 183385478,
               "sha256": "6e221e05f29254508142b9e0ed76a85f22fa1b512501bebde571951e7eefecca",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-setup.exe"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-setup.exe",
+              "downloads": 622458
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 912729
         },
         "1.3.1": {
           "name": "Surge XT",
@@ -15412,7 +15689,8 @@
               "type": "installer",
               "size": 220693484,
               "sha256": "729d92b5a4288f4c22587b8e84244c26aef34e58312ab5b4f4d1f196699b802e",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-linux-x64-1.3.1.deb"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-linux-x64-1.3.1.deb",
+              "downloads": 3831
             },
             {
               "systems": [
@@ -15432,7 +15710,8 @@
               "type": "installer",
               "size": 346260010,
               "sha256": "135e9b8d3e71ab4dd502eee464b99f82c733be2ae23e8fca3724773dee3d54e8",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-x86_64-1.3.1.rpm"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-x86_64-1.3.1.rpm",
+              "downloads": 444
             },
             {
               "systems": [
@@ -15453,7 +15732,8 @@
               "type": "installer",
               "size": 411860016,
               "sha256": "e30b218700d4067edb3a0eadb4128784e41f91f663cff19e3fbb38460883cf59",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-macOS-1.3.1.dmg"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-macOS-1.3.1.dmg",
+              "downloads": 16683
             },
             {
               "systems": [
@@ -15471,7 +15751,8 @@
               "type": "installer",
               "size": 180270273,
               "sha256": "3d766adb0d04b86f7aca8c136bc4c7b0727d316ec10895f679f1c01b0c236a00",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win32-1.3.1-setup.exe"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win32-1.3.1-setup.exe",
+              "downloads": 1866
             },
             {
               "systems": [
@@ -15490,12 +15771,15 @@
               "type": "installer",
               "size": 182890274,
               "sha256": "2bac9c87c3e4293ecc4110087f5bb90a5218427921613409b84673f513f02bd3",
-              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win64-1.3.1-setup.exe"
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win64-1.3.1-setup.exe",
+              "downloads": 61977
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 84801
         }
-      }
+      },
+      "downloads": 997530
     },
     "surge-synthesizer/stochas": {
       "slug": "surge-synthesizer/stochas",
@@ -15533,7 +15817,8 @@
               "type": "archive",
               "size": 6216951,
               "sha256": "639f8aaf2cde25eb98c83b0f0614d5d041f46422eeb7839f99a7d3e43b3134ec",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip",
+              "downloads": 390
             },
             {
               "systems": [
@@ -15552,7 +15837,8 @@
               "type": "archive",
               "size": 13189426,
               "sha256": "02d32f7cf6b4a18e6cc42f61f1b4a6da6bb025b535ba7f65a86dbc6fb4e81a5a",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz",
+              "downloads": 183
             },
             {
               "systems": [
@@ -15573,7 +15859,8 @@
               "type": "installer",
               "size": 28035784,
               "sha256": "37500074686e802329a32ef04a5283b76048e20c315ab1aca17261d5b8e2dcd6",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-macOS-1.4.0.dmg"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-macOS-1.4.0.dmg",
+              "downloads": 261
             },
             {
               "systems": [
@@ -15591,10 +15878,12 @@
               "type": "installer",
               "size": 4163415,
               "sha256": "c30cc40d08b921c99d807db645f659657fdd7764fa6a20dd338649215e33572e",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas_windows_installer.exe"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas_windows_installer.exe",
+              "downloads": 295
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1129
         },
         "1.3.13": {
           "name": "Stochas",
@@ -15627,7 +15916,8 @@
               "type": "archive",
               "size": 4658139,
               "sha256": "3f858e3a57ded0ffe3ce9a23ed67fa8d0d91941fc1600332650073a3e0a214fd",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca-win.zip"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca-win.zip",
+              "downloads": 3441
             },
             {
               "systems": [
@@ -15645,7 +15935,8 @@
               "type": "archive",
               "size": 10917720,
               "sha256": "c552d9d63c7e09e5d781d1d5c71b7fe389f2940c8a18b888ef22beebe6e4807c",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca.linux-x86_64.tgz"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca.linux-x86_64.tgz",
+              "downloads": 1507
             },
             {
               "systems": [
@@ -15665,7 +15956,8 @@
               "type": "installer",
               "size": 22411045,
               "sha256": "36adaa836548d6b7e4424c25ab1b7b7322ab90a4cd1d75170ce5c24df437283a",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-macOS-1.3.13.dmg"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-macOS-1.3.13.dmg",
+              "downloads": 4135
             },
             {
               "systems": [
@@ -15683,12 +15975,15 @@
               "type": "installer",
               "size": 3423970,
               "sha256": "82f356390302e42ae0bd64a3d0aaa85356eb5c5188b23df191ab95f40722d77d",
-              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas_windows_installer.exe"
+              "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas_windows_installer.exe",
+              "downloads": 6711
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 15794
         }
-      }
+      },
+      "downloads": 16923
     },
     "surge-synthesizer/ob-xf": {
       "slug": "surge-synthesizer/ob-xf",
@@ -15727,7 +16022,8 @@
               "type": "installer",
               "size": 38526792,
               "sha256": "c61077525634be5c96693f81326ab6b29b5bbb4f8e8fd3a0482b9bb827898853",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.deb"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.deb",
+              "downloads": 1696
             },
             {
               "systems": [
@@ -15746,7 +16042,8 @@
               "type": "archive",
               "size": 21867343,
               "sha256": "72b60c83cf6426337031df744c34a047104a9d95f1feaf6cd048ecfa39f74c96",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip",
+              "downloads": 2709
             },
             {
               "systems": [
@@ -15766,7 +16063,8 @@
               "type": "installer",
               "size": 60657850,
               "sha256": "e6f52f453c476dfafbd3225b80c5c3ec341ec20be5748c6f70c01cef14e7e7a8",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-macOS-v1.0.3.dmg"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-macOS-v1.0.3.dmg",
+              "downloads": 5992
             },
             {
               "systems": [
@@ -15784,7 +16082,8 @@
               "type": "installer",
               "size": 29203689,
               "sha256": "33e57de3691b0b6c0ebef2716f117c941d2ba3e1328a75d1de6a84a13ee5ba19",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.exe"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.exe",
+              "downloads": 462
             },
             {
               "systems": [
@@ -15802,7 +16101,8 @@
               "type": "archive",
               "size": 8917154,
               "sha256": "9f107371cfa87d9fabc5c27a9665d01abdd89ab693a94d718264a23b915a3f57",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.zip"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.zip",
+              "downloads": 300
             },
             {
               "systems": [
@@ -15820,7 +16120,8 @@
               "type": "installer",
               "size": 29328972,
               "sha256": "e5b947883eeb6dd70b9e873db12c03213e905d80e6460351a6f9848bdf765f18",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.exe"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.exe",
+              "downloads": 176
             },
             {
               "systems": [
@@ -15838,7 +16139,8 @@
               "type": "archive",
               "size": 8528420,
               "sha256": "de209de562f5ee1eb3a12f1bf30bcf4093768fc1013739793a0379c2068e37c4",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.zip"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.zip",
+              "downloads": 154
             },
             {
               "systems": [
@@ -15856,7 +16158,8 @@
               "type": "installer",
               "size": 29354268,
               "sha256": "55418702355156b34ac1561fc00af5ca6ee744a3ac8a2187f4b7f11396afb624",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.exe"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.exe",
+              "downloads": 8305
             },
             {
               "systems": [
@@ -15874,12 +16177,15 @@
               "type": "archive",
               "size": 9222959,
               "sha256": "149fda0649daf8a3aa0851801f92515f0dbf6203acf33c0edc7d3c445e80b1e7",
-              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip"
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
+              "downloads": 1635
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 21429
         }
-      }
+      },
+      "downloads": 21429
     },
     "surge-synthesizer/monique-monosynth": {
       "slug": "surge-synthesizer/monique-monosynth",
@@ -15920,7 +16226,8 @@
               "type": "archive",
               "size": 11138914,
               "sha256": "a9a9a9b42e111bd41ee24157368ca2499cace806c505f7f8ccd9aeec03f251b7",
-              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Linux.zip"
+              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Linux.zip",
+              "downloads": 3509
             },
             {
               "systems": [
@@ -15940,7 +16247,8 @@
               "type": "installer",
               "size": 26204639,
               "sha256": "7a3097c486c002d6533b55bae6ffd3024e9ccbc266e79ef008d2763719925843",
-              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/moniquemonosynth-macOS-2024-08-07-df7d339.dmg"
+              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/moniquemonosynth-macOS-2024-08-07-df7d339.dmg",
+              "downloads": 2726
             },
             {
               "systems": [
@@ -15959,12 +16267,15 @@
               "type": "archive",
               "size": 11473649,
               "sha256": "483d957388e5655639a1a43092ce0f9677e512ee016186a3110909112d99b9f4",
-              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Windows-64bit.zip"
+              "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Windows-64bit.zip",
+              "downloads": 3536
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 9771
         }
-      }
+      },
+      "downloads": 9771
     },
     "surge-synthesizer/b-step": {
       "slug": "surge-synthesizer/b-step",
@@ -16003,7 +16314,8 @@
               "type": "installer",
               "size": 204141836,
               "sha256": "6ec066abc5a8c856d6b5b9e2880340d613dc96fb44ac1c4d01bcf7c458c0a35c",
-              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/b-step-macOS-2024-07-28-3f935f8.dmg"
+              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/b-step-macOS-2024-07-28-3f935f8.dmg",
+              "downloads": 491
             },
             {
               "systems": [
@@ -16021,7 +16333,8 @@
               "type": "archive",
               "size": 87350027,
               "sha256": "26515a405730984f8439714d41509f93edef5524a688da2a7f5a90467b731666",
-              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Linux.zip"
+              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Linux.zip",
+              "downloads": 540
             },
             {
               "systems": [
@@ -16039,7 +16352,8 @@
               "type": "installer",
               "size": 81573735,
               "sha256": "2c819aff8b9628985fc01cd93e13aede14d24d3293a35ec4e762a0fcb02b42dc",
-              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit-setup.exe"
+              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit-setup.exe",
+              "downloads": 775
             },
             {
               "systems": [
@@ -16057,12 +16371,15 @@
               "type": "archive",
               "size": 86619149,
               "sha256": "31548d47851768201a75981c6e2b05935d667e4e79fd85780bbb5f69e814a645",
-              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit.zip"
+              "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit.zip",
+              "downloads": 592
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 2398
         }
-      }
+      },
+      "downloads": 2398
     },
     "sugoiaudiotech/blindcard": {
       "slug": "sugoiaudiotech/blindcard",
@@ -16101,7 +16418,8 @@
               "type": "installer",
               "size": 150553075,
               "sha256": "cf8bff670df0aeeff0f9f4aa9448bf8f88a4188f99baa1ec35e3a7140f4e4ffc",
-              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-AppleSilicon.pkg"
+              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-AppleSilicon.pkg",
+              "downloads": 77
             },
             {
               "systems": [
@@ -16120,7 +16438,8 @@
               "type": "installer",
               "size": 151897525,
               "sha256": "ec3590124e6f4d6a46b5361c5891af8bb6b6f8d71885468986dc073e9162bbc9",
-              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-Intel.pkg"
+              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-Intel.pkg",
+              "downloads": 45
             },
             {
               "systems": [
@@ -16137,12 +16456,15 @@
               "type": "installer",
               "size": 82115690,
               "sha256": "7f6899ff58f216a7e5a4b947f5c7764a01b424b07b45abd0fe9927d0db25c446",
-              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-Windows-x64-Setup.exe"
+              "url": "https://github.com/SugoiAudioTech/BlindCard/releases/download/v1.0.4/BlindCard-1.0.4-Windows-x64-Setup.exe",
+              "downloads": 66
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 188
         }
-      }
+      },
+      "downloads": 188
     },
     "subhankardas15071992-cloud/protoplug": {
       "slug": "subhankardas15071992-cloud/protoplug",
@@ -16182,7 +16504,8 @@
               "type": "archive",
               "size": 29812475,
               "sha256": "7052af0abfb6ff4317bba6c20bba5548bcee3759e94e7e0f672fee5bbc73c9ab",
-              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-linux-x64.zip"
+              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-linux-x64.zip",
+              "downloads": 53
             },
             {
               "systems": [
@@ -16202,7 +16525,8 @@
               "type": "archive",
               "size": 51453088,
               "sha256": "c4a9e3428eb3fe67ede2e2e8618598fb30007c7df75eb729b91e689271217d33",
-              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-macos-universal.zip"
+              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-macos-universal.zip",
+              "downloads": 56
             },
             {
               "systems": [
@@ -16220,12 +16544,15 @@
               "type": "archive",
               "size": 15813814,
               "sha256": "1ee5f8615112cdbd5cbe90fe01f8497b7d9c373ddebb5cdf9d6c19d7dccdb682",
-              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-windows-x64.zip"
+              "url": "https://github.com/subhankardas15071992-cloud/protoplug/releases/download/v1.6.0/protoplug-1.6.0-windows-x64.zip",
+              "downloads": 156
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 265
         }
-      }
+      },
+      "downloads": 265
     },
     "studiorack/avl-percussions": {
       "slug": "studiorack/avl-percussions",
@@ -16273,12 +16600,15 @@
               "type": "archive",
               "size": 1729446,
               "sha256": "c4f15aa29d54e5f3b06e8db6bb6d4182317c1bbdfabd61ed3146492e908d429c",
-              "url": "https://github.com/studiorack/avl-percussions/releases/download/v1.1.0/avl-percussions.zip"
+              "url": "https://github.com/studiorack/avl-percussions/releases/download/v1.1.0/avl-percussions.zip",
+              "downloads": 92
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 92
         }
-      }
+      },
+      "downloads": 92
     },
     "studiorack/avl-drumkits": {
       "slug": "studiorack/avl-drumkits",
@@ -16325,12 +16655,15 @@
               "type": "archive",
               "size": 16025852,
               "sha256": "4a4ac29d1a373b8e4beb76995659198c6674907df9abd48ccd8736fb72d3e59a",
-              "url": "https://github.com/studiorack/avl-drumkits/releases/download/v1.1.0/avl-drumkits.zip"
+              "url": "https://github.com/studiorack/avl-drumkits/releases/download/v1.1.0/avl-drumkits.zip",
+              "downloads": 312
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 312
         }
-      }
+      },
+      "downloads": 312
     },
     "strangeloopsaudio/grainbow": {
       "slug": "strangeloopsaudio/grainbow",
@@ -16369,7 +16702,8 @@
               "type": "archive",
               "size": 71127040,
               "sha256": "50135b32df399d6584c76125d07f97e4e4e887690d06a1c744ab10ed59dea387",
-              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Linux-patch.tar.gz"
+              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Linux-patch.tar.gz",
+              "downloads": 347
             },
             {
               "systems": [
@@ -16388,7 +16722,8 @@
               "type": "archive",
               "size": 27337870,
               "sha256": "7812d1fab1f70506eff7ee4b55733fa6184b6ecc1da0b9c3a571119c27c0db83",
-              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Linux.zip"
+              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Linux.zip",
+              "downloads": 363
             },
             {
               "systems": [
@@ -16408,7 +16743,8 @@
               "type": "installer",
               "size": 27043000,
               "sha256": "5256157ad626ea12bad5cab0ded3ea31075428cd2dcf59ddea6e906420fc0109",
-              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-macOS.dmg"
+              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-macOS.dmg",
+              "downloads": 459
             },
             {
               "systems": [
@@ -16425,12 +16761,15 @@
               "type": "archive",
               "size": 7828344,
               "sha256": "f1bc8b5d0743cb45b9a28e7ba473fb0297c1e54118f73c9e8079d7b50db6a54d",
-              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Windows.zip"
+              "url": "https://github.com/StrangeLoopsAudio/gRainbow/releases/download/v1.0.3/gRainbow-1.0.3-Windows.zip",
+              "downloads": 838
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 2007
         }
-      }
+      },
+      "downloads": 2007
     },
     "stevefolta/sfzq": {
       "slug": "stevefolta/sfzq",
@@ -16466,12 +16805,15 @@
               "type": "archive",
               "size": 535718,
               "sha256": "51e907f77e122098e45e1248857be88b61e9b4cdf5e60c114a308350c292aa70",
-              "url": "https://github.com/stevefolta/sfzq/releases/download/v1.0.0/sfzq.2024.12.3.clap.tgz"
+              "url": "https://github.com/stevefolta/sfzq/releases/download/v1.0.0/sfzq.2024.12.3.clap.tgz",
+              "downloads": 436
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 436
         }
-      }
+      },
+      "downloads": 436
     },
     "sreyasaju/harmonize": {
       "slug": "sreyasaju/harmonize",
@@ -16508,12 +16850,15 @@
               "type": "archive",
               "size": 643202956,
               "sha256": "f871313fe778ea4ab822555bff9f426da755c615b5a8412c3f63a4956d689732",
-              "url": "https://github.com/sreyasaju/harmonize/releases/download/v0.1.1/harmonize-mac.zip"
+              "url": "https://github.com/sreyasaju/harmonize/releases/download/v0.1.1/harmonize-mac.zip",
+              "downloads": 13
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 13
         }
-      }
+      },
+      "downloads": 13
     },
     "src3453/3hsplug": {
       "slug": "src3453/3hsplug",
@@ -16555,7 +16900,8 @@
               "type": "archive",
               "size": 17611243,
               "sha256": "185a22d3662104a1d22ffba03f58ba830d20f7663748f2b9e7f6e7bb7e6c3d72",
-              "url": "https://github.com/src3453/3HSPlug/releases/download/v1.0/3HSPlug-v1.0-macos-universal.zip"
+              "url": "https://github.com/src3453/3HSPlug/releases/download/v1.0/3HSPlug-v1.0-macos-universal.zip",
+              "downloads": 20
             },
             {
               "systems": [
@@ -16573,12 +16919,15 @@
               "type": "archive",
               "size": 7512862,
               "sha256": "1c9117225ea71781d6a4e8b598495e85c77026a64eeaf353cf87fa3d72f9fb04",
-              "url": "https://github.com/src3453/3HSPlug/releases/download/v1.0/3HSPlug-v1.0-windows-x64.zip"
+              "url": "https://github.com/src3453/3HSPlug/releases/download/v1.0/3HSPlug-v1.0-windows-x64.zip",
+              "downloads": 20
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 40
         }
-      }
+      },
+      "downloads": 40
     },
     "spotlightkid/ykchorus": {
       "slug": "spotlightkid/ykchorus",
@@ -16618,7 +16967,8 @@
               "type": "archive",
               "size": 2383649,
               "sha256": "0efa271811630567866313b974e670608e62ccfc8cf10b9c83f689d23004c3aa",
-              "url": "https://github.com/SpotlightKid/ykchorus/releases/download/v0.2.4/ykchorus-0.2.4-bin-win32.zip"
+              "url": "https://github.com/SpotlightKid/ykchorus/releases/download/v0.2.4/ykchorus-0.2.4-bin-win32.zip",
+              "downloads": 69
             },
             {
               "systems": [
@@ -16639,12 +16989,15 @@
               "type": "archive",
               "size": 2166789,
               "sha256": "caecf42b652d3cf5b15a41ce68b1de404b88dd872e4ee25696540f571e938b7e",
-              "url": "https://github.com/SpotlightKid/ykchorus/releases/download/v0.2.4/ykchorus-0.2.4-bin-win64.zip"
+              "url": "https://github.com/SpotlightKid/ykchorus/releases/download/v0.2.4/ykchorus-0.2.4-bin-win64.zip",
+              "downloads": 259
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 328
         }
-      }
+      },
+      "downloads": 328
     },
     "spotlightkid/waxman": {
       "slug": "spotlightkid/waxman",
@@ -16687,7 +17040,8 @@
               "type": "archive",
               "size": 413758,
               "sha256": "eac5f839f9027357d8c49a34479b4c807585d906c80e57022915532812035e78",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-arm64-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-arm64-0.1.0.zip",
+              "downloads": 14
             },
             {
               "systems": [
@@ -16706,7 +17060,8 @@
               "type": "archive",
               "size": 340504,
               "sha256": "5ed0493a3c710cec32b3f46d01a45f8e6981e307429d46f45f748372dd309e58",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-armhf-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-armhf-0.1.0.zip",
+              "downloads": 11
             },
             {
               "systems": [
@@ -16725,7 +17080,8 @@
               "type": "archive",
               "size": 457821,
               "sha256": "45cbd6bee56223fe1fd63a3f39e2a0880025b45ff5aabb570bff7e695271decc",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-i686-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-i686-0.1.0.zip",
+              "downloads": 13
             },
             {
               "systems": [
@@ -16744,7 +17100,8 @@
               "type": "archive",
               "size": 432497,
               "sha256": "cdf1fe850f5d8d517cca94cf925517777cc2958dc36b437a3be5ab2c08496d5e",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-x86_64-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-linux-x86_64-0.1.0.zip",
+              "downloads": 29
             },
             {
               "systems": [
@@ -16763,7 +17120,8 @@
               "type": "archive",
               "size": 119057,
               "sha256": "457170688770e1fc7eda388d97a31ea0d9172e265d71d30e223182c853573a50",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-macos-intel-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-macos-intel-0.1.0.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -16783,7 +17141,8 @@
               "type": "archive",
               "size": 237076,
               "sha256": "2bf6d4ace5fb0c17d5d634cfc99d9ea368b58631cd4e45a2b394fa53cc43974c",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-macos-universal-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-macos-universal-0.1.0.zip",
+              "downloads": 13
             },
             {
               "systems": [
@@ -16802,7 +17161,8 @@
               "type": "archive",
               "size": 412463,
               "sha256": "ba32b240aa6ec316d43184aa9cd50a191d3cfb63b0db6c2f016532bdc4d78bd2",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-win32-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-win32-0.1.0.zip",
+              "downloads": 14
             },
             {
               "systems": [
@@ -16821,12 +17181,15 @@
               "type": "archive",
               "size": 577802,
               "sha256": "68571f3b60efc5e6c8ba4df6d80e4a696a9842ce87290b641f5b845de58f8d0d",
-              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-win64-0.1.0.zip"
+              "url": "https://github.com/SpotlightKid/waxman/releases/download/v0.1.0/waxman-win64-0.1.0.zip",
+              "downloads": 34
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 137
         }
-      }
+      },
+      "downloads": 137
     },
     "spotlightkid/stereocrossdelay": {
       "slug": "spotlightkid/stereocrossdelay",
@@ -16866,7 +17229,8 @@
               "type": "archive",
               "size": 542327,
               "sha256": "fe457b7751ffb681a79493368965a74262c73cd14eb5b53197e7ad48ca985ce8",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-arm64-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-arm64-0.2.0.zip",
+              "downloads": 15
             },
             {
               "systems": [
@@ -16886,7 +17250,8 @@
               "type": "archive",
               "size": 437456,
               "sha256": "335ebeda34b75a7df843180b958222239eea91b376be9e8d441c9364766957e2",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-armhf-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-armhf-0.2.0.zip",
+              "downloads": 12
             },
             {
               "systems": [
@@ -16906,7 +17271,8 @@
               "type": "archive",
               "size": 593478,
               "sha256": "60d0c59d5c43e3c9db2a7a3487d1d13a24431e54529dee55f62ddd31150bd609",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-i686-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-i686-0.2.0.zip",
+              "downloads": 15
             },
             {
               "systems": [
@@ -16926,7 +17292,8 @@
               "type": "archive",
               "size": 561701,
               "sha256": "d5734c4e7bd9d2d3e39229b6f8cfc6800b079eae303646834ec637bb0c806696",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-x86_64-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-linux-x86_64-0.2.0.zip",
+              "downloads": 43
             },
             {
               "systems": [
@@ -16946,7 +17313,8 @@
               "type": "archive",
               "size": 134850,
               "sha256": "cced284aea483a846f3cafb22bda5bbd23feb4c8e5fc7befed0777178efa4bc9",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-macos-intel-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-macos-intel-0.2.0.zip",
+              "downloads": 11
             },
             {
               "systems": [
@@ -16967,7 +17335,8 @@
               "type": "archive",
               "size": 268808,
               "sha256": "f4f8e43f10085ec85128a6cc55e4cd908ce11ee340788a82e7a6c0b4c2cd0c6e",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-macos-universal-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-macos-universal-0.2.0.zip",
+              "downloads": 20
             },
             {
               "systems": [
@@ -16987,7 +17356,8 @@
               "type": "archive",
               "size": 481941,
               "sha256": "e4326b289406d1f636456f71621572cdd3248e56637b8a4576dce7a7e53e593b",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-win32-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-win32-0.2.0.zip",
+              "downloads": 26
             },
             {
               "systems": [
@@ -17007,12 +17377,15 @@
               "type": "archive",
               "size": 669343,
               "sha256": "cbe7d8c6f1fea1364aed2990aaf20538c92ac710b4eb370586afde1cf197d154",
-              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-win64-0.2.0.zip"
+              "url": "https://github.com/SpotlightKid/stereocrossdelay/releases/download/v0.2.0/stereocrossdelay-win64-0.2.0.zip",
+              "downloads": 65
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 207
         }
-      }
+      },
+      "downloads": 207
     },
     "spotlightkid/dfzitarev1": {
       "slug": "spotlightkid/dfzitarev1",
@@ -17050,7 +17423,8 @@
               "type": "archive",
               "size": 421683,
               "sha256": "d26e76d75856e8ceb93ac5fc44f693d6fee970236d0e204985cb3f500e21ad0b",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-arm64-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-arm64-0.2.6.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -17069,7 +17443,8 @@
               "type": "archive",
               "size": 350050,
               "sha256": "c9b9271695243f6206970051d72aa318cb233fae2c8e27eb352fbdf88b9f9169",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-armhf-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-armhf-0.2.6.zip",
+              "downloads": 14
             },
             {
               "systems": [
@@ -17088,7 +17463,8 @@
               "type": "archive",
               "size": 467862,
               "sha256": "81ea2558d8ba7800271625fb97a6dfeea28dfcffcf44f10c71f6a647baf89f2b",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-i686-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-i686-0.2.6.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -17107,7 +17483,8 @@
               "type": "archive",
               "size": 442722,
               "sha256": "18c03833abae9ff389e01a69171c7caddbf36bcb528c182fb2617c343f143119",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-x86_64-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-linux-x86_64-0.2.6.zip",
+              "downloads": 68
             },
             {
               "systems": [
@@ -17126,7 +17503,8 @@
               "type": "archive",
               "size": 125725,
               "sha256": "e49dcfd8097f0f7db2b657b52b477054467464bf91ef663ad571b15e9a2e9c68",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-macos-intel-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-macos-intel-0.2.6.zip",
+              "downloads": 17
             },
             {
               "systems": [
@@ -17146,7 +17524,8 @@
               "type": "archive",
               "size": 251695,
               "sha256": "d62adefaa27a6361f077ae3e80efa24ef4ac9d4cda628f419a4ab5b6f7571b58",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-macos-universal-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-macos-universal-0.2.6.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -17165,7 +17544,8 @@
               "type": "archive",
               "size": 422846,
               "sha256": "6381e2dc634c071321678398220dd5f9ac35d15be1d9f912971ab882887aa961",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-win32-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-win32-0.2.6.zip",
+              "downloads": 38
             },
             {
               "systems": [
@@ -17184,12 +17564,15 @@
               "type": "archive",
               "size": 587614,
               "sha256": "02e31d6e14db89ec641f741c99cb55fea52579e5b45081ae4bb1d59ccead49c7",
-              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-win64-0.2.6.zip"
+              "url": "https://github.com/SpotlightKid/dfzitarev1/releases/download/v0.2.6/dfzitarev1-win64-0.2.6.zip",
+              "downloads": 94
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 296
         }
-      }
+      },
+      "downloads": 296
     },
     "spotlightkid/dfjpverb": {
       "slug": "spotlightkid/dfjpverb",
@@ -17227,7 +17610,8 @@
               "type": "archive",
               "size": 464822,
               "sha256": "8b0815dcb06cc498f264407c117226ff56ac6ba7e469f034bd3b918504e8374e",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-arm64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-arm64-0.2.2.zip",
+              "downloads": 22
             },
             {
               "systems": [
@@ -17246,7 +17630,8 @@
               "type": "archive",
               "size": 400910,
               "sha256": "ab157a0413bfebaa6e2df4a4594871499cafdc17b672bf740161d846cccb2f58",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-armhf-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-armhf-0.2.2.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -17265,7 +17650,8 @@
               "type": "archive",
               "size": 505186,
               "sha256": "6f0690f8ab15f4932c7777f1860de08a473db35c43851d4629e137cfa01b586b",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-i686-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-i686-0.2.2.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -17284,7 +17670,8 @@
               "type": "archive",
               "size": 482078,
               "sha256": "3d5e0b0e2ffbe028f0b1c4bb9e6b8d54d97c23ce0ff0eaee1b8625af394a687c",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-x86_64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-linux-x86_64-0.2.2.zip",
+              "downloads": 64
             },
             {
               "systems": [
@@ -17303,7 +17690,8 @@
               "type": "archive",
               "size": 149239,
               "sha256": "1e665de15ba141efe296c933f46a7cfa7b79a12276a0b53b0c38abbd30276324",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-macos-intel-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-macos-intel-0.2.2.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -17323,7 +17711,8 @@
               "type": "archive",
               "size": 304475,
               "sha256": "b69ace6c13fdac9305ec15ba032d4150bd24ee33fc85d01eacf82d5f0348efd9",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-macos-universal-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-macos-universal-0.2.2.zip",
+              "downloads": 34
             },
             {
               "systems": [
@@ -17342,7 +17731,8 @@
               "type": "archive",
               "size": 464343,
               "sha256": "2065054fd6580feca4631293da4a6fd821689a36d5f7e45faf95da5fcf2137e5",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-win32-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-win32-0.2.2.zip",
+              "downloads": 43
             },
             {
               "systems": [
@@ -17361,12 +17751,15 @@
               "type": "archive",
               "size": 631156,
               "sha256": "c48cb042f1c65647d9c90a7432ac351bf56fb0b80f5aeb96aa7af1691c96c335",
-              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-win64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/dfjpverb/releases/download/v0.2.2/dfjpverb-win64-0.2.2.zip",
+              "downloads": 100
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 315
         }
-      }
+      },
+      "downloads": 315
     },
     "spotlightkid/cchorus": {
       "slug": "spotlightkid/cchorus",
@@ -17405,7 +17798,8 @@
               "type": "archive",
               "size": 551891,
               "sha256": "ae22384f880906139d3b5a0d4c10eab34c39535959c353b10668bec3a1106dad",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-arm64-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-arm64-2.2.0.zip",
+              "downloads": 44
             },
             {
               "systems": [
@@ -17425,7 +17819,8 @@
               "type": "archive",
               "size": 444716,
               "sha256": "c5d8641c075b81ac8a042ba89f4b70b20a9b5e9a0672acb04f40233793fff33e",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-armhf-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-armhf-2.2.0.zip",
+              "downloads": 25
             },
             {
               "systems": [
@@ -17445,7 +17840,8 @@
               "type": "archive",
               "size": 605188,
               "sha256": "81b8fa71d14bc93f6fdff8bb9ceaaeac771956a81fe8a92c897671aefb2970d6",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-i686-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-i686-2.2.0.zip",
+              "downloads": 32
             },
             {
               "systems": [
@@ -17465,7 +17861,8 @@
               "type": "archive",
               "size": 572517,
               "sha256": "156ec43ec2fa5446c2b75a3a7b063358ede45188f2e24d23e226739a2fcc1894",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-x86_64-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-linux-x86_64-2.2.0.zip",
+              "downloads": 96
             },
             {
               "systems": [
@@ -17485,7 +17882,8 @@
               "type": "archive",
               "size": 140375,
               "sha256": "55f0579a25156c72da16ae8df6bda34b5f31846e36343272f2d8c6b1899d68f7",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-macos-intel-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-macos-intel-2.2.0.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -17506,7 +17904,8 @@
               "type": "archive",
               "size": 278395,
               "sha256": "bb5666b2d47e9f133ee71ad1877fcf6881bd2d22201aef6c55f27d1c3a0c397a",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-macos-universal-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-macos-universal-2.2.0.zip",
+              "downloads": 68
             },
             {
               "systems": [
@@ -17526,7 +17925,8 @@
               "type": "archive",
               "size": 490808,
               "sha256": "17d718875a00fde4c6bee4bf8cdc7433f46e24d54e067fa9d993877c1fdfb98a",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-win32-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-win32-2.2.0.zip",
+              "downloads": 80
             },
             {
               "systems": [
@@ -17546,12 +17946,15 @@
               "type": "archive",
               "size": 678526,
               "sha256": "499ca6e7a4750964d4f77bc51b097fba5feea4bd3b7e22ef00ed27fcb51ec5a9",
-              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-win64-2.2.0.zip"
+              "url": "https://github.com/SpotlightKid/cchorus/releases/download/v2.2.0/cchorus-win64-2.2.0.zip",
+              "downloads": 128
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 504
         }
-      }
+      },
+      "downloads": 504
     },
     "spotlightkid/adt": {
       "slug": "spotlightkid/adt",
@@ -17590,7 +17993,8 @@
               "type": "archive",
               "size": 409666,
               "sha256": "955fa96d83476ddd7f4cd591ec3f072e855cc68cb350b42b725788d1086b4c78",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-arm64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-arm64-0.2.2.zip",
+              "downloads": 29
             },
             {
               "systems": [
@@ -17609,7 +18013,8 @@
               "type": "archive",
               "size": 338253,
               "sha256": "7839d5f11445d8b3ba47339cb1680859db8cb974d3cd5ea94a2b040e13dd2225",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-armhf-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-armhf-0.2.2.zip",
+              "downloads": 14
             },
             {
               "systems": [
@@ -17628,7 +18033,8 @@
               "type": "archive",
               "size": 452729,
               "sha256": "1b875e2031c65b56ee93c2694ce734b5d0299b8e433f62e5e387f71d2a60b3ec",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-i686-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-i686-0.2.2.zip",
+              "downloads": 22
             },
             {
               "systems": [
@@ -17647,7 +18053,8 @@
               "type": "archive",
               "size": 427539,
               "sha256": "568daa094fc379d37bcfec9a828d92c4087815caec435523a30d7f4c97af7600",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-x86_64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-linux-x86_64-0.2.2.zip",
+              "downloads": 133
             },
             {
               "systems": [
@@ -17666,7 +18073,8 @@
               "type": "archive",
               "size": 115389,
               "sha256": "b99cfe27288bfabe493bf00043c72f455bb00c63875b6d81571dc65667526b7b",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-macos-intel-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-macos-intel-0.2.2.zip",
+              "downloads": 30
             },
             {
               "systems": [
@@ -17686,7 +18094,8 @@
               "type": "archive",
               "size": 234086,
               "sha256": "ebb801ac57a334125edc81b060c07941ad55dd0267aac27533f2e05c627f0742",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-macos-universal-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-macos-universal-0.2.2.zip",
+              "downloads": 77
             },
             {
               "systems": [
@@ -17705,7 +18114,8 @@
               "type": "archive",
               "size": 411324,
               "sha256": "78f397b56d003567143d78d8bbe4f8b4cfac6a1feb19fb82cd0dc4c12f95d84c",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-win32-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-win32-0.2.2.zip",
+              "downloads": 138
             },
             {
               "systems": [
@@ -17724,12 +18134,15 @@
               "type": "archive",
               "size": 575913,
               "sha256": "14fb607606d0b9aa33363f4f04ce11a0841a035f5157f15cfbd5f6425572687d",
-              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-win64-0.2.2.zip"
+              "url": "https://github.com/SpotlightKid/adt/releases/download/v0.2.2/adt-win64-0.2.2.zip",
+              "downloads": 249
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 692
         }
-      }
+      },
+      "downloads": 692
     },
     "speechrezz/vibratoplugin": {
       "slug": "speechrezz/vibratoplugin",
@@ -17765,12 +18178,15 @@
               "type": "archive",
               "size": 4367872,
               "sha256": "533f11ed1796072870810c0e145cb4c3b84384ff9670b4fce49a4ab2e4a8469c",
-              "url": "https://github.com/Speechrezz/VibratoPlugin/releases/download/v0.3/Vibrato.vst3"
+              "url": "https://github.com/Speechrezz/VibratoPlugin/releases/download/v0.3/Vibrato.vst3",
+              "downloads": 52
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 52
         }
-      }
+      },
+      "downloads": 52
     },
     "speechrezz/le-phonk": {
       "slug": "speechrezz/le-phonk",
@@ -17809,7 +18225,8 @@
               "type": "installer",
               "size": 12542150,
               "sha256": "c2aada8d759a7596f68b7e1bb786da78a98588ce4ccd8e5e7b5e9b18f6fa882a",
-              "url": "https://github.com/Speechrezz/Le-Phonk/releases/download/v1.0.2/LePhonk.Setup.MacOS.pkg"
+              "url": "https://github.com/Speechrezz/Le-Phonk/releases/download/v1.0.2/LePhonk.Setup.MacOS.pkg",
+              "downloads": 96
             },
             {
               "systems": [
@@ -17826,12 +18243,15 @@
               "type": "installer",
               "size": 4910008,
               "sha256": "4a18f3ed3314986928cbde291863b69cc750ccc02c0839c923dac8a1c6fc57c2",
-              "url": "https://github.com/Speechrezz/Le-Phonk/releases/download/v1.0.2/LePhonk.Setup.Windows.exe"
+              "url": "https://github.com/Speechrezz/Le-Phonk/releases/download/v1.0.2/LePhonk.Setup.Windows.exe",
+              "downloads": 470
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 566
         }
-      }
+      },
+      "downloads": 566
     },
     "spatian-dev/artix": {
       "slug": "spatian-dev/artix",
@@ -17871,12 +18291,15 @@
               "type": "archive",
               "size": 2397435,
               "sha256": "a143d6a97eb44302ca93e48962560d20eb9c70a967d44bf3c202a216fb990bd3",
-              "url": "https://github.com/spatian-dev/artix/releases/download/1.0.0/Artix.vst3_win_x64_v1.0.0.zip"
+              "url": "https://github.com/spatian-dev/artix/releases/download/1.0.0/Artix.vst3_win_x64_v1.0.0.zip",
+              "downloads": 256
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 256
         }
-      }
+      },
+      "downloads": 256
     },
     "spatial-media-lab/openspatialdelay": {
       "slug": "spatial-media-lab/openspatialdelay",
@@ -17915,7 +18338,8 @@
               "type": "archive",
               "size": 75352059,
               "sha256": "18326efd339c8b2c1dc9b437035d7c07d499d08104460bdb4a0e5046dbf2a704",
-              "url": "https://github.com/Spatial-Media-Lab/OpenSpatialDelay/releases/download/v0.9/OpenSpatialDelay-v0.9-macOS.zip"
+              "url": "https://github.com/Spatial-Media-Lab/OpenSpatialDelay/releases/download/v0.9/OpenSpatialDelay-v0.9-macOS.zip",
+              "downloads": 42
             },
             {
               "systems": [
@@ -17932,12 +18356,15 @@
               "type": "archive",
               "size": 3830541,
               "sha256": "f43f5f670fc29bb5fd60b0c0cdadb3065a8d83791d8f7c3faf01932782a1d7ab",
-              "url": "https://github.com/Spatial-Media-Lab/OpenSpatialDelay/releases/download/v0.9/OpenSpatialDelay-v0.9-Windows.zip"
+              "url": "https://github.com/Spatial-Media-Lab/OpenSpatialDelay/releases/download/v0.9/OpenSpatialDelay-v0.9-Windows.zip",
+              "downloads": 81
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 123
         }
-      }
+      },
+      "downloads": 123
     },
     "sout233/im-disperser": {
       "slug": "sout233/im-disperser",
@@ -17975,7 +18402,8 @@
               "type": "installer",
               "size": 43433472,
               "sha256": "dc4802dd81c8599530177d1bd0eaad6e40e444d2a0957a10e5bd03f0f13a5ba3",
-              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_installer_v0.2.0.exe"
+              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_installer_v0.2.0.exe",
+              "downloads": 683
             },
             {
               "systems": [
@@ -17992,7 +18420,8 @@
               "type": "archive",
               "size": 21578752,
               "sha256": "ac0df22e819c1c48eb5f157bba4a0ab480878ebe38938c382e28511913c2ef95",
-              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.clap"
+              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.clap",
+              "downloads": 103
             },
             {
               "systems": [
@@ -18009,12 +18438,15 @@
               "type": "archive",
               "size": 21578752,
               "sha256": "ac0df22e819c1c48eb5f157bba4a0ab480878ebe38938c382e28511913c2ef95",
-              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.vst3"
+              "url": "https://github.com/sout233/im_disperser/releases/download/v0.2.0/im_disperser_v0.2.0.vst3",
+              "downloads": 308
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 1094
         }
-      }
+      },
+      "downloads": 1094
     },
     "sout233/folder": {
       "slug": "sout233/folder",
@@ -18051,7 +18483,8 @@
               "type": "archive",
               "size": 5326848,
               "sha256": "653629b9c7d1179ebf651de268ccdab5c5e0d85211f62a3b5bfd77775cb4b9f3",
-              "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0.vst3"
+              "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0.vst3",
+              "downloads": 65
             },
             {
               "systems": [
@@ -18068,12 +18501,15 @@
               "type": "installer",
               "size": 3747717,
               "sha256": "992fdd82b8139a61e1e08cdd52f38acdab85fed7a08d386289a05c70555449e2",
-              "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0_Installer.exe"
+              "url": "https://github.com/sout233/Folder/releases/download/1.0.0.0/SA_Folder_x64_v1.0_Installer.exe",
+              "downloads": 122
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 187
         }
-      }
+      },
+      "downloads": 187
     },
     "sonosaurus/sonobus": {
       "slug": "sonosaurus/sonobus",
@@ -18117,7 +18553,8 @@
               "type": "installer",
               "size": 140693153,
               "sha256": "4ba6eff849973238f45e0a3538b90c9a2d64c0b001d62882d0d337f46e0ddaa9",
-              "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg"
+              "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg",
+              "downloads": 24990
             },
             {
               "systems": [
@@ -18137,12 +18574,15 @@
               "type": "installer",
               "size": 81195920,
               "sha256": "9790d2dee5aee327dc4dbd69e43567ece833d41645a35f8adb05b3c39243cfd8",
-              "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-win.exe"
+              "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-win.exe",
+              "downloads": 21825
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 46815
         }
-      }
+      },
+      "downloads": 46815
     },
     "solidfuel/utility": {
       "slug": "solidfuel/utility",
@@ -18180,7 +18620,8 @@
               "type": "archive",
               "size": 1564655,
               "sha256": "310ab776d1763904ea88242f2c9c7cddafb7873dee019c136b857c99a71fcdf7",
-              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-linux-vst3.zip"
+              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-linux-vst3.zip",
+              "downloads": 220
             },
             {
               "systems": [
@@ -18198,7 +18639,8 @@
               "type": "installer",
               "size": 2660829,
               "sha256": "373e3b8092656478507baea969d65da33c300158ca7f2c22586c369759bce053",
-              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-macos-universal.pkg"
+              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-macos-universal.pkg",
+              "downloads": 84
             },
             {
               "systems": [
@@ -18215,7 +18657,8 @@
               "type": "installer",
               "size": 2979199,
               "sha256": "2beac3894b32c46e9ab8d40b4c82b93a2153e3764759450e89e19a43aa49bd3d",
-              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-win64-install.exe"
+              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-win64-install.exe",
+              "downloads": 107
             },
             {
               "systems": [
@@ -18232,7 +18675,8 @@
               "type": "archive",
               "size": 1809984,
               "sha256": "76bbc18c31c1b1d26abd653fadc85895aa1c4f471c82905fb91634a8f7a45548",
-              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-win64-vst3.zip"
+              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidUtility-V1.0.0-win64-vst3.zip",
+              "downloads": 227
             },
             {
               "systems": [
@@ -18249,12 +18693,15 @@
               "type": "installer",
               "size": 1318486,
               "sha256": "668f87920370dec851359d07c43bb81b447e0fe057ad82df20a1cc4d5beff308",
-              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidutility_1.0.0_linux-amd64.deb"
+              "url": "https://github.com/SolidFuel/Utility/releases/download/v1.0.0/solidutility_1.0.0_linux-amd64.deb",
+              "downloads": 35
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 673
         }
-      }
+      },
+      "downloads": 673
     },
     "solidfuel/arp": {
       "slug": "solidfuel/arp",
@@ -18291,7 +18738,8 @@
               "type": "archive",
               "size": 1610952,
               "sha256": "80c96149a438c5154dc771b948facfa9265cd9b40db86aed88a88d86978791fd",
-              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidArp-V0.3.0-linux-vst3.zip"
+              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidArp-V0.3.0-linux-vst3.zip",
+              "downloads": 282
             },
             {
               "systems": [
@@ -18309,7 +18757,8 @@
               "type": "installer",
               "size": 2744927,
               "sha256": "e90551444ccf1e7c23db7ccd088164dc5fede7768d46b9dad090538d9489926c",
-              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidArp-V0.3.0-macos-universal.pkg"
+              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidArp-V0.3.0-macos-universal.pkg",
+              "downloads": 120
             },
             {
               "systems": [
@@ -18326,7 +18775,8 @@
               "type": "installer",
               "size": 3006125,
               "sha256": "f79f9ffcd144be6f5b39a94c7245e58d52657ed7beafff6d0e49dff006c0a59a",
-              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidarp-V0.3.0-win64-installer.exe"
+              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidarp-V0.3.0-win64-installer.exe",
+              "downloads": 275
             },
             {
               "systems": [
@@ -18343,12 +18793,15 @@
               "type": "installer",
               "size": 1356612,
               "sha256": "ba7faf79945c30e03521e7af80b784d93f471264a258e6675cc6c813736a3318",
-              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidarp_0.3.0_linux-amd64.deb"
+              "url": "https://github.com/SolidFuel/Arp/releases/download/v0.3.0/solidarp_0.3.0_linux-amd64.deb",
+              "downloads": 35
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 712
         }
-      }
+      },
+      "downloads": 712
     },
     "sojusrecords/ensoniq-sd-1-32-voice-vst-emulation": {
       "slug": "sojusrecords/ensoniq-sd-1-32-voice-vst-emulation",
@@ -18386,7 +18839,8 @@
               "type": "archive",
               "size": 27932080,
               "sha256": "5e245c76ab285eb72427f129336f80c271b51b2a1000058ee49fbac5478c92f2",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-AVX2.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-AVX2.7z",
+              "downloads": 243
             },
             {
               "systems": [
@@ -18403,7 +18857,8 @@
               "type": "archive",
               "size": 27612322,
               "sha256": "fb63d954f07d81b0e7d535fe1ae8b77f684f4472b88d19abb4cd30d9b9d8caad",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-Generic.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-Generic.7z",
+              "downloads": 203
             },
             {
               "systems": [
@@ -18421,7 +18876,8 @@
               "type": "archive",
               "size": 26598602,
               "sha256": "663af76cb9065b2e673f1d544feeba99c567c1fe026edf9a3240beebffcd6615",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macAU.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macAU.7z",
+              "downloads": 474
             },
             {
               "systems": [
@@ -18439,7 +18895,8 @@
               "type": "archive",
               "size": 26727698,
               "sha256": "55c952abf1d37ccaaf09040d0df2ee3ac51cd51baaad1f7732cbf560c6536157",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macVST3.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macVST3.7z",
+              "downloads": 464
             },
             {
               "systems": [
@@ -18456,7 +18913,8 @@
               "type": "archive",
               "size": 6849184,
               "sha256": "27493c58668b8e91a6d1f98f5c1b5ff29f92ecc96564204aae6692b01e9d48e6",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3-AVX1.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3-AVX1.7z",
+              "downloads": 705
             },
             {
               "systems": [
@@ -18473,12 +18931,15 @@
               "type": "archive",
               "size": 6628911,
               "sha256": "e12fe04c83ef00602fd05597fc6955655040893f64d8a78977ec02805214ae90",
-              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3.7z"
+              "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3.7z",
+              "downloads": 1246
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3335
         }
-      }
+      },
+      "downloads": 3335
     },
     "soerenbnoergaard/maetning": {
       "slug": "soerenbnoergaard/maetning",
@@ -18523,12 +18984,15 @@
               "type": "archive",
               "size": 495094,
               "sha256": "32704116aa32ac2a62e47f63863b8e1e744d8dc0704037f47991aaab3ce46b82",
-              "url": "https://github.com/soerenbnoergaard/maetning/releases/download/v0.0.3/maetning-v0.0.3.zip"
+              "url": "https://github.com/soerenbnoergaard/maetning/releases/download/v0.0.3/maetning-v0.0.3.zip",
+              "downloads": 173
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 173
         }
-      }
+      },
+      "downloads": 173
     },
     "soerenbnoergaard/gunshot": {
       "slug": "soerenbnoergaard/gunshot",
@@ -18574,12 +19038,15 @@
               "type": "archive",
               "size": 15204163,
               "sha256": "77a460172c2a46dfbac46e0f74b3700627db38cda81ba6db68bc31a67c0c94ff",
-              "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip"
+              "url": "https://github.com/soerenbnoergaard/gunshot/releases/download/v0.0.2/gunshot-v0.0.2.zip",
+              "downloads": 165
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 165
         }
-      }
+      },
+      "downloads": 165
     },
     "smiarx/aelapse": {
       "slug": "smiarx/aelapse",
@@ -18616,7 +19083,8 @@
               "type": "archive",
               "size": 3257006,
               "sha256": "9e6726d09c2d0cd49d8d4a9f45757dec2913e0ec4003ebd5aa4a0bef149cec77",
-              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Linux.zip"
+              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Linux.zip",
+              "downloads": 1149
             },
             {
               "systems": [
@@ -18635,7 +19103,8 @@
               "type": "installer",
               "size": 5898165,
               "sha256": "4e3b6f0b53c60f78e727cdcffc38bd8e8a446b049a0800f1420966def26352f0",
-              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg"
+              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-macOS.dmg",
+              "downloads": 613
             },
             {
               "systems": [
@@ -18652,12 +19121,15 @@
               "type": "installer",
               "size": 3347120,
               "sha256": "6815d5d0b4406c24e0b0614a0c749640cf21a724283c1b230d9341fc0a0ec945",
-              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Windows.exe"
+              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Windows.exe",
+              "downloads": 1747
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 3509
         }
-      }
+      },
+      "downloads": 3509
     },
     "skynse/qpitch": {
       "slug": "skynse/qpitch",
@@ -18695,7 +19167,8 @@
               "type": "archive",
               "size": 4648615,
               "sha256": "11d3daf4c548a1d861b4d1ac7435c98e6aaa4e009e42f5c0818ac2d95ad8981f",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-linux-clap.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-linux-clap.zip",
+              "downloads": 105
             },
             {
               "systems": [
@@ -18712,7 +19185,8 @@
               "type": "archive",
               "size": 4854453,
               "sha256": "b7d98be6391d79368497c011978f5a27773852dab6e37d84ec99ded06bb2261b",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-linux-vst3.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-linux-vst3.zip",
+              "downloads": 217
             },
             {
               "systems": [
@@ -18730,7 +19204,8 @@
               "type": "archive",
               "size": 7293263,
               "sha256": "a3e09acff6d1fb0dd6d286b536c0c563d097c057a1df7581b40d158c25b121cf",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-macos-universal-clap.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-macos-universal-clap.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -18748,7 +19223,8 @@
               "type": "archive",
               "size": 7629612,
               "sha256": "05a4bab682c7cd781760be03a9aaadd74bd20bc64634d1c891be15d0cdf37325",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-macos-universal-vst3.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-macos-universal-vst3.zip",
+              "downloads": 56
             },
             {
               "systems": [
@@ -18765,7 +19241,8 @@
               "type": "archive",
               "size": 1669213,
               "sha256": "5eaabaed5e1110f6e19944377506ddcda271599efb840f824bf2adbdbfb5bfc9",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-windows-clap.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-windows-clap.zip",
+              "downloads": 67
             },
             {
               "systems": [
@@ -18782,12 +19259,15 @@
               "type": "archive",
               "size": 1701543,
               "sha256": "969ed88126bcf64db5d2c36c3811884d43ac115504e3a6b72c4e7e2203d52b10",
-              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-windows-vst3.zip"
+              "url": "https://github.com/Skynse/qpitch/releases/download/v1.3.1/QPitch-v1.3.1-windows-vst3.zip",
+              "downloads": 239
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 700
         }
-      }
+      },
+      "downloads": 700
     },
     "sjoerdvankreel/firefly-synth-2": {
       "slug": "sjoerdvankreel/firefly-synth-2",
@@ -18824,7 +19304,8 @@
               "type": "archive",
               "size": 5246088,
               "sha256": "73d5a57003e774fa7d827803f59481a68ef067329ef86904bdf9776a75402882",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-linux-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-linux-clap-Release.zip",
+              "downloads": 78
             },
             {
               "systems": [
@@ -18841,7 +19322,8 @@
               "type": "archive",
               "size": 5280368,
               "sha256": "a012f014db906ff76682ab07f7df387bac86589c2369b4f06a7374f25a01aaa7",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-linux-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-linux-vst3-Release.zip",
+              "downloads": 101
             },
             {
               "systems": [
@@ -18859,7 +19341,8 @@
               "type": "archive",
               "size": 7756585,
               "sha256": "5b28aaffdeb0e067b4592863226322f82907f63ca4a8c3b9fac181941cfd37f0",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-mac-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-mac-clap-Release.zip",
+              "downloads": 28
             },
             {
               "systems": [
@@ -18877,7 +19360,8 @@
               "type": "archive",
               "size": 7785881,
               "sha256": "4bcd0b9494374b95cd4ea1197636bea591acea02b24149f0bea9a2921e1a7ae3",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-mac-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-mac-vst3-Release.zip",
+              "downloads": 44
             },
             {
               "systems": [
@@ -18894,7 +19378,8 @@
               "type": "archive",
               "size": 5303394,
               "sha256": "4f07107b8ac535369aca3f39ad0d9d30c65817171fdc0d899a348ffe467bf427",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-windows-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-windows-clap-Release.zip",
+              "downloads": 57
             },
             {
               "systems": [
@@ -18911,10 +19396,12 @@
               "type": "archive",
               "size": 5342414,
               "sha256": "4885943e284e423a4cec16d2d07701e4b00050add35e0db27a2678e1679cb788",
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-windows-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.3/FireflySynth2-windows-vst3-Release.zip",
+              "downloads": 152
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 460
         },
         "2.1.2": {
           "name": "Firefly Synth 2",
@@ -18947,7 +19434,8 @@
               "type": "archive",
               "sha256": "bea4b22da4e40e5f1c640cb06700f7fa0718b412230d3f30287d202af23409a4",
               "size": 5246324,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-linux-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-linux-clap-Release.zip",
+              "downloads": 50
             },
             {
               "systems": [
@@ -18964,7 +19452,8 @@
               "type": "archive",
               "sha256": "a9664a1a89431dfd9c3e6b3827006add5a59f9b719acbf9783f72ffcd3a4d3a9",
               "size": 5278065,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-linux-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-linux-vst3-Release.zip",
+              "downloads": 66
             },
             {
               "systems": [
@@ -18982,7 +19471,8 @@
               "type": "archive",
               "sha256": "f6a6078dcfaa9c39b41da831dcbde152a3b15587a28c858c242ea31e5be58296",
               "size": 7750069,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-mac-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-mac-clap-Release.zip",
+              "downloads": 22
             },
             {
               "systems": [
@@ -19000,7 +19490,8 @@
               "type": "archive",
               "sha256": "7caf221ba447511e0cb922c4af8303aa72e3f5f9610ce2456ac5112facdf113b",
               "size": 7782252,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-mac-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-mac-vst3-Release.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -19017,7 +19508,8 @@
               "type": "archive",
               "sha256": "d860d0fc226cbd2ce5ac9132063707e9362c2c1edd0af5a2d9e2520574f577cb",
               "size": 5303465,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-windows-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-windows-clap-Release.zip",
+              "downloads": 43
             },
             {
               "systems": [
@@ -19034,10 +19526,12 @@
               "type": "archive",
               "sha256": "10d03c50b83730654d9a6a628384eb2a1d8bf5de0a33f71a715f0af54055b9fc",
               "size": 5342217,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-windows-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.2/FireflySynth2-windows-vst3-Release.zip",
+              "downloads": 93
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 305
         },
         "2.1.0": {
           "name": "Firefly Synth 2",
@@ -19070,7 +19564,8 @@
               "type": "archive",
               "sha256": "f7213c22e67535e2886cc9286edc63bf76b7315828fa6f16b327d6f413a08e12",
               "size": 5267766,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-linux-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-linux-clap-Release.zip",
+              "downloads": 70
             },
             {
               "systems": [
@@ -19087,7 +19582,8 @@
               "type": "archive",
               "sha256": "b52019e0f6c4adc2c058323e14d9ccb393216f315f578e6504396a7bb33680d2",
               "size": 5308994,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-linux-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-linux-vst3-Release.zip",
+              "downloads": 76
             },
             {
               "systems": [
@@ -19105,7 +19601,8 @@
               "type": "archive",
               "sha256": "b4ce988c38855894625801b57af367883e922743fbd315889825498dc8b4a188",
               "size": 7749567,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-mac-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-mac-clap-Release.zip",
+              "downloads": 31
             },
             {
               "systems": [
@@ -19123,7 +19620,8 @@
               "type": "archive",
               "sha256": "3281f187d06ff7e2e8d297868d5fa3544e5b17ddc6c8f05f455a03afa14dd840",
               "size": 7776296,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-mac-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-mac-vst3-Release.zip",
+              "downloads": 51
             },
             {
               "systems": [
@@ -19140,7 +19638,8 @@
               "type": "archive",
               "sha256": "e08339409257cdedd9a974ac95a84e7dd6a263e455ef01eeaec49d8f01374550",
               "size": 5118931,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-windows-clap-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-windows-clap-Release.zip",
+              "downloads": 67
             },
             {
               "systems": [
@@ -19157,12 +19656,15 @@
               "type": "archive",
               "sha256": "1d540238252c921e5dd7f6950bbfd53d649f5ccc533e75436dc7428678105d1d",
               "size": 5158290,
-              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-windows-vst3-Release.zip"
+              "url": "https://github.com/sjoerdvankreel/firefly-synth-2/releases/download/v2.1.0/FireflySynth2-windows-vst3-Release.zip",
+              "downloads": 168
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 463
         }
-      }
+      },
+      "downloads": 1228
     },
     "sjaehn/bvibratr": {
       "slug": "sjaehn/bvibratr",
@@ -19198,12 +19700,15 @@
               "type": "archive",
               "size": 667661,
               "sha256": "b0096da1b5acf76b1bb5193545e320cda99b21a96c4f69b49af9baeaef61ac6d",
-              "url": "https://github.com/sjaehn/BVibratr/releases/download/v1.2.0/bvibratr-1.2.0-ubuntu24.04-amd64.tar.gz"
+              "url": "https://github.com/sjaehn/BVibratr/releases/download/v1.2.0/bvibratr-1.2.0-ubuntu24.04-amd64.tar.gz",
+              "downloads": 40
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 40
         }
-      }
+      },
+      "downloads": 40
     },
     "sjaehn/bsequencer": {
       "slug": "sjaehn/bsequencer",
@@ -19240,12 +19745,15 @@
               "type": "archive",
               "size": 661176,
               "sha256": "a8af68faf11b87c409333499f3db6858d5bfe98bc0952f3361eaf6874b6c17ce",
-              "url": "https://github.com/sjaehn/BSEQuencer/releases/download/1.8.10/BSEQuencer-1.8.10-linux-amd64.lv2.tar.xz"
+              "url": "https://github.com/sjaehn/BSEQuencer/releases/download/1.8.10/BSEQuencer-1.8.10-linux-amd64.lv2.tar.xz",
+              "downloads": 219
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 219
         }
-      }
+      },
+      "downloads": 219
     },
     "sjaehn/bschaffl": {
       "slug": "sjaehn/bschaffl",
@@ -19282,12 +19790,15 @@
               "type": "archive",
               "size": 347012,
               "sha256": "5c2ed0e06dd5fb6010f78d7bd90786005400fa786b4bb033fcb028e0a35823f1",
-              "url": "https://github.com/sjaehn/BSchaffl/releases/download/1.4.10/BSchaffl-1.4.10-linux-amd64.lv2.tar.xz"
+              "url": "https://github.com/sjaehn/BSchaffl/releases/download/1.4.10/BSchaffl-1.4.10-linux-amd64.lv2.tar.xz",
+              "downloads": 173
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 173
         }
-      }
+      },
+      "downloads": 173
     },
     "sjaehn/boops": {
       "slug": "sjaehn/boops",
@@ -19324,12 +19835,15 @@
               "type": "archive",
               "size": 1296568,
               "sha256": "0ac4179cc0f467af264d2ce356a591f368f1af7d73689bf81caff27f08298637",
-              "url": "https://github.com/sjaehn/BOops/releases/download/1.8.2/BOops-1.8.2-linux-amd64.lv2.tar.xz"
+              "url": "https://github.com/sjaehn/BOops/releases/download/1.8.2/BOops-1.8.2-linux-amd64.lv2.tar.xz",
+              "downloads": 400
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 400
         }
-      }
+      },
+      "downloads": 400
     },
     "sjaehn/bjumblr": {
       "slug": "sjaehn/bjumblr",
@@ -19366,12 +19880,15 @@
               "type": "archive",
               "size": 561820,
               "sha256": "41b5f50732dae3aa203d6d9a40d064c17b7beb28d8b76c742cba6c2e929b0f36",
-              "url": "https://github.com/sjaehn/BJumblr/releases/download/1.6.8/BJumblr-1.6.8-linux-amd64.lv2.tar.xz"
+              "url": "https://github.com/sjaehn/BJumblr/releases/download/1.6.8/BJumblr-1.6.8-linux-amd64.lv2.tar.xz",
+              "downloads": 124
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 124
         }
-      }
+      },
+      "downloads": 124
     },
     "sjaehn/bchoppr": {
       "slug": "sjaehn/bchoppr",
@@ -19408,12 +19925,15 @@
               "type": "archive",
               "size": 553519,
               "sha256": "1b7adaa2ff81445932d2c5fd5fad5f6f2aaa209452c8f996c915d9ce659390a7",
-              "url": "https://github.com/sjaehn/BChoppr/releases/download/1.12.6/BChoppr-1.12.6-linux-amd64.tar.gz"
+              "url": "https://github.com/sjaehn/BChoppr/releases/download/1.12.6/BChoppr-1.12.6-linux-amd64.tar.gz",
+              "downloads": 150
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 150
         }
-      }
+      },
+      "downloads": 150
     },
     "sjaehn/bangr": {
       "slug": "sjaehn/bangr",
@@ -19450,12 +19970,15 @@
               "type": "archive",
               "size": 282980,
               "sha256": "307a2859c78cf3d5a18773b196f8d3409f5a1179be0517c28925ea9bd2777480",
-              "url": "https://github.com/sjaehn/BAngr/releases/download/1.6.2/BAngr-1.6.2-linux-amd64.lv2.tar.xz"
+              "url": "https://github.com/sjaehn/BAngr/releases/download/1.6.2/BAngr-1.6.2-linux-amd64.lv2.tar.xz",
+              "downloads": 97
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 97
         }
-      }
+      },
+      "downloads": 97
     },
     "sirsipe/anville-sampler": {
       "slug": "sirsipe/anville-sampler",
@@ -19492,7 +20015,8 @@
               "type": "archive",
               "size": 6237378,
               "sha256": "e739905a3af6fbced3ff86c43b1f87702bae5bad1be09befb19b578b91522877",
-              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-lv2.zip"
+              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-lv2.zip",
+              "downloads": 91
             },
             {
               "systems": [
@@ -19509,7 +20033,8 @@
               "type": "archive",
               "size": 6204463,
               "sha256": "fc2426e5f4cabc033dc077502eb0f3ebab348d17567296db4483b851877155ce",
-              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-vst3.zip"
+              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Linux-x64-vst3.zip",
+              "downloads": 167
             },
             {
               "systems": [
@@ -19526,12 +20051,15 @@
               "type": "archive",
               "size": 6023324,
               "sha256": "ae3fa4dbd1beae31347e9bf428c96156ae8fea844d0bf7b185e48ed2318c1278",
-              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Windows-x64-vst3.zip"
+              "url": "https://github.com/sirsipe/SMS-Plugins/releases/download/SMS-AnvilleSampler-v1.1.0/SMS-AnvilleSampler-v1.1.0-Windows-x64-vst3.zip",
+              "downloads": 494
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 752
         }
-      }
+      },
+      "downloads": 752
     },
     "sinuslabs/reach": {
       "slug": "sinuslabs/reach",
@@ -19568,7 +20096,8 @@
               "type": "archive",
               "size": 17125725,
               "sha256": "a7c44e13fad75a01a4f0fc6f91592bcf21f40678b63ba4ccf60c6aa67aef4e9e",
-              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-Linux.zip"
+              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-Linux.zip",
+              "downloads": 1755
             },
             {
               "systems": [
@@ -19587,7 +20116,8 @@
               "type": "installer",
               "size": 37826384,
               "sha256": "81e349d21c35830bd0d15375971983b973928242d4ace2a9e0d30a24a555eb8f",
-              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-MacOS.pkg"
+              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-MacOS.pkg",
+              "downloads": 458
             },
             {
               "systems": [
@@ -19604,12 +20134,15 @@
               "type": "installer",
               "size": 10349826,
               "sha256": "83e2825241d4e1c0ab2c44c91c0a9be6a94941a81df0c2fbe05e83b2650470da",
-              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-Windows.exe"
+              "url": "https://github.com/Sinuslabs/Reach/releases/download/1.6.6/Reach-Windows.exe",
+              "downloads": 230256
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 232469
         }
-      }
+      },
+      "downloads": 232469
     },
     "simohnf/sjf-wrecklessdelay": {
       "slug": "simohnf/sjf-wrecklessdelay",
@@ -19648,12 +20181,15 @@
               "type": "installer",
               "size": 15287594,
               "sha256": "b5c9e61c1640e01a42375ba9e042014ca0806ff425ae43d7f9be7047f69dbb20",
-              "url": "https://github.com/simohnf/sjf_wrecklessDelay/releases/download/v0.0.1/sjf_wrecklessDelay.pkg"
+              "url": "https://github.com/simohnf/sjf_wrecklessDelay/releases/download/v0.0.1/sjf_wrecklessDelay.pkg",
+              "downloads": 11
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 11
         }
-      }
+      },
+      "downloads": 11
     },
     "simohnf/sjf-verb": {
       "slug": "simohnf/sjf-verb",
@@ -19692,12 +20228,15 @@
               "type": "installer",
               "size": 23307700,
               "sha256": "8b6179b5541bd03335f0d4a17114a276e3026976013d94ca6874a8cc74439e34",
-              "url": "https://github.com/simohnf/sjf_verb/releases/download/v0.0.1/sjf_verb.pkg"
+              "url": "https://github.com/simohnf/sjf_verb/releases/download/v0.0.1/sjf_verb.pkg",
+              "downloads": 10
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 10
         }
-      }
+      },
+      "downloads": 10
     },
     "simohnf/sjf-mangler": {
       "slug": "simohnf/sjf-mangler",
@@ -19736,12 +20275,15 @@
               "type": "installer",
               "size": 6108858,
               "sha256": "0125c7016af35f9be7fc32182b0a6ad52554ee4ddb2bc8e6fde02b6d3ffd2c6d",
-              "url": "https://github.com/simohnf/sjf_mangler/releases/download/v0.0.1/sjf_mangler2.pkg"
+              "url": "https://github.com/simohnf/sjf_mangler/releases/download/v0.0.1/sjf_mangler2.pkg",
+              "downloads": 16
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 16
         }
-      }
+      },
+      "downloads": 16
     },
     "simohnf/sjf-gransynth": {
       "slug": "simohnf/sjf-gransynth",
@@ -19780,12 +20322,15 @@
               "type": "installer",
               "size": 5962068,
               "sha256": "af055f788f1132217634197d2968aced6ea802c4ddf2fc1472c24f2f464f6f82",
-              "url": "https://github.com/simohnf/sjf_granSynth/releases/download/v0.0.1/sjf_granSynth.pkg"
+              "url": "https://github.com/simohnf/sjf_granSynth/releases/download/v0.0.1/sjf_granSynth.pkg",
+              "downloads": 12
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 12
         }
-      }
+      },
+      "downloads": 12
     },
     "shuichi346/deepfilternet3-vst3": {
       "slug": "shuichi346/deepfilternet3-vst3",
@@ -19825,12 +20370,15 @@
               "type": "archive",
               "size": 88209537,
               "sha256": "0589d9e42dd6532c45adfe6d519ec36229a80c1315f40aa847ea4b37958969a4",
-              "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip"
+              "url": "https://github.com/Shuichi346/DeepFilterNet3-VST3/releases/download/v0.7.0/DeepFilterNR-v0.7.0-macos-arm64.zip",
+              "downloads": 331
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 331
         }
-      }
+      },
+      "downloads": 331
     },
     "sgossner/vsco-2-ce": {
       "slug": "sgossner/vsco-2-ce",
@@ -19926,7 +20474,8 @@
               "type": "installer",
               "size": 11872790,
               "sha256": "62c76af58bfec05ca6ef199befca7c2508e15a5e63bca076198d94f085c14da7",
-              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-macos.pkg"
+              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-macos.pkg",
+              "downloads": 4243
             },
             {
               "systems": [
@@ -19944,7 +20493,8 @@
               "type": "installer",
               "size": 3453123,
               "sha256": "2589dfd93452bcd7ba296bad508c40e8b926ad6d2dd622d024e1c5dd01dd289b",
-              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win32.exe"
+              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win32.exe",
+              "downloads": 786
             },
             {
               "systems": [
@@ -19962,12 +20512,15 @@
               "type": "installer",
               "size": 3626650,
               "sha256": "56f57dfe443018e947b82b8e2bf4c9d824a9c961ff2b8eb6c5e929030b71b937",
-              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe"
+              "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe",
+              "downloads": 14061
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 19090
         }
-      }
+      },
+      "downloads": 19090
     },
     "sfztools/sfizz": {
       "slug": "sfztools/sfizz",
@@ -20007,7 +20560,8 @@
               "type": "installer",
               "size": 6605399,
               "sha256": "78f89627fd0685be3c8eacaed79311d8063e2981f8dad96f99a194704e1b383c",
-              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-macos.pkg"
+              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-macos.pkg",
+              "downloads": 773
             },
             {
               "systems": [
@@ -20025,7 +20579,8 @@
               "type": "installer",
               "size": 3376144,
               "sha256": "5b01db0dad61aa4478289a05ece054e00edbd1bea655b8f16e6332273369fdcd",
-              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-win32.exe"
+              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-win32.exe",
+              "downloads": 293
             },
             {
               "systems": [
@@ -20043,12 +20598,15 @@
               "type": "installer",
               "size": 3528441,
               "sha256": "c882d031a7e0e43c1befca68907d523a981db16dedafe6f3c8f10f3fe90aee54",
-              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-win64.exe"
+              "url": "https://github.com/sfztools/sfizz/releases/download/1.2.1/sfizz-1.2.1-win64.exe",
+              "downloads": 2954
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 4020
         }
-      }
+      },
+      "downloads": 4020
     },
     "sfzinstruments/war-tuba": {
       "slug": "sfzinstruments/war-tuba",
@@ -32003,14 +32561,14 @@
               "size": 10650858,
               "sha256": "38bb1edb812bdf7a22116cb71b0e3473662b12064b3d8c8e7a6a56507c9a867d",
               "url": "https://github.com/nikhilunni/demucs-rs/releases/download/v0.3.4/demucs-x86_64-unknown-linux-gnu.tar.gz",
-              "downloads": 3345
+              "downloads": 3346
             }
           ],
           "verified": true,
-          "downloads": 4072
+          "downloads": 4073
         }
       },
-      "downloads": 4072
+      "downloads": 4073
     },
     "navicisco/stonemistress": {
       "slug": "navicisco/stonemistress",
@@ -54676,7 +55234,8 @@
               "type": "archive",
               "size": 8739324,
               "sha256": "df207a3679ac503d7ca539e682cfd40c8d6a07b4c1de81430d71de8da5bce631",
-              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Linux.zip"
+              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Linux.zip",
+              "downloads": 46
             },
             {
               "systems": [
@@ -54695,7 +55254,8 @@
               "type": "archive",
               "size": 13511940,
               "sha256": "7fcbb4f8e3df125714c28e84ec6bace5ac05167c65f5307f45267425e963b67e",
-              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-macOS.zip"
+              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-macOS.zip",
+              "downloads": 18
             },
             {
               "systems": [
@@ -54713,12 +55273,15 @@
               "type": "archive",
               "size": 6070677,
               "sha256": "e67f9ef75dfa0926f6b093ac0c7c8ccfe09fde744cc05762bc51a52e46628caf",
-              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Windows.zip"
+              "url": "https://github.com/Fadedlimes/Simple606/releases/download/1.1.1/Simple606-Windows.zip",
+              "downloads": 28
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 92
         }
-      }
+      },
+      "downloads": 92
     },
     "ezforever/viruz2": {
       "slug": "ezforever/viruz2",
@@ -63230,8 +63793,7 @@
               "type": "archive",
               "size": 3155473,
               "sha256": "a83e50d469fbcb36ed6b9167aefe9f403f112e829e5e85729e6a4e6c14752e7f",
-              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Linux_vst.zip",
-              "downloads": 2702
+              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Linux_vst.zip"
             },
             {
               "systems": [
@@ -63248,8 +63810,7 @@
               "type": "archive",
               "size": 4501023,
               "sha256": "6fc88a55523aa7f87e620f414245aedde7dc6069292c7c18607eab7e8dcedf34",
-              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst.zip",
-              "downloads": 274
+              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst.zip"
             },
             {
               "systems": [
@@ -63266,15 +63827,12 @@
               "type": "archive",
               "size": 4562417,
               "sha256": "32559f00e8d423a0968b6aec33711cff32fbd7e32f6f8415c23519d33e19851f",
-              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst3.zip",
-              "downloads": 547
+              "url": "https://github.com/consint/Panacea/releases/download/v1.0.1/Panacea_v1.0.1_Win_vst3.zip"
             }
           ],
-          "verified": true,
-          "downloads": 3523
+          "verified": true
         }
-      },
-      "downloads": 3523
+      }
     },
     "colinraab/modern-distortion-synth": {
       "slug": "colinraab/modern-distortion-synth",
