@@ -1,0 +1,63 @@
+name: Tenacity
+author: Tenacity Team
+description: Easy-to-use, privacy-friendly, FLOSS, cross-platform multi-track audio editor for Windows, macOS, Linux and other operating systems. A fork of Audacity.
+license: gpl-2.0
+type: tool
+tags:
+  - Audio Editor
+  - Multitrack
+  - Recorder
+  - Audacity
+url: https://codeberg.org/tenacityteam/tenacity
+image: https://open-audio-stack.github.io/open-audio-stack-registry/apps/tenacityteam/tenacity/tenacity.jpg
+date: '2026-07-05T22:11:00.000Z'
+changes: Rebuilt to pick up libexpat security fixes.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    type: archive
+    size: 53041656
+    sha256: 53202c1f3f12ea3c264221a31c88890463533d8debd1677f96f904273db7844f
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-linux-1.3.5-x86_64.AppImage
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+    type: installer
+    size: 20982302
+    sha256: dca2c606b8ab2146c4aebc98a27d5791c587f677f6fbccd846515a694bde49a1
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-macos-1.3.5-Apple%20Silicon.dmg
+  - systems:
+      - type: mac
+    architectures:
+      - x64
+    type: installer
+    size: 21928952
+    sha256: 51825677212b8864c163a0011c5cc4d1f5010cca3c459ec8c9a4e7754f14b6cc
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-macos-1.3.5-Intel.dmg
+  - systems:
+      - type: win
+    architectures:
+      - arm64
+    type: installer
+    size: 13739944
+    sha256: a6895f71ea0606d2794e98ca8500156b53947ee0dc4bcf8ffa0a888847afe649
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-arm.exe
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    type: installer
+    size: 14159374
+    sha256: e8c5d9090ca2ffb64789e3df9991cf7e05989c63482d811b9b7d8e1277643c5d
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86_64.exe
+  - systems:
+      - type: win
+    architectures:
+      - x32
+    type: installer
+    size: 13155065
+    sha256: 2ea931cff38c23630144610746c1b4f9ff7b2311712ba2fa42af434926c2fa29
+    url: https://codeberg.org/tenacityteam/tenacity/releases/download/v1.3.5/tenacity-win-1.3.5-x86.exe
