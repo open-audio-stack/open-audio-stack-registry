@@ -1,4 +1,94 @@
 {
+  "andreademurtas/gjalla": {
+    "slug": "andreademurtas/gjalla",
+    "version": "1.0.0",
+    "versions": {
+      "1.0.0": {
+        "name": "Gjalla",
+        "author": "Andrea De Murtas",
+        "description": "Solid state guitar amp simulator with a distortion pedal and cabinet, made with black metal and other raw styles in mind.",
+        "license": "gpl-3.0",
+        "type": "effect",
+        "tags": [
+          "Guitar",
+          "Amp",
+          "Distortion",
+          "Black Metal"
+        ],
+        "url": "https://github.com/andreademurtas/gjalla",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/andreademurtas/gjalla/gjalla.jpg",
+        "date": "2026-08-10T13:52:58Z",
+        "changes": "Initial release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 9285336,
+            "sha256": "24166ec4184079f9bd83cb7d98c3d253e604ef6f30886b702f651b73b74c0121",
+            "url": "https://github.com/andreademurtas/gjalla/releases/download/v1.0.0/Gjalla-Linux.tar.gz",
+            "downloads": 204
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "app"
+            ],
+            "type": "archive",
+            "size": 19792564,
+            "sha256": "0d0175d15cf3b75c5d393c32a349dc4fa055a829e8003cc1c080fce578029a65",
+            "url": "https://github.com/andreademurtas/gjalla/releases/download/v1.0.0/Gjalla-macOS.tar.gz",
+            "downloads": 143
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 9377813,
+            "sha256": "1be6b1699c15f9310d42f75a12db99506bd82e2418499a79404124e9fc54f034",
+            "url": "https://github.com/andreademurtas/gjalla/releases/download/v1.0.0/Gjalla-Windows.zip",
+            "downloads": 342
+          }
+        ],
+        "verified": true,
+        "downloads": 689
+      }
+    },
+    "downloads": 689
+  },
   "andreademurtas/galdr": {
     "slug": "andreademurtas/galdr",
     "version": "1.1.0",
@@ -38,7 +128,7 @@
             "size": 8107214,
             "sha256": "d885a75bdd3905774ab657dd8b549e56c6a2ad8401869d078dd3c230fce1863e",
             "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-Linux.tar.gz",
-            "downloads": 500
+            "downloads": 501
           },
           {
             "systems": [
@@ -60,7 +150,7 @@
             "size": 17117463,
             "sha256": "2f39c8a8279801b1ab7dbf4bfe29b34be3f08dcf52a1c5f9b50611e229166a2a",
             "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-macOS.tar.gz",
-            "downloads": 1301
+            "downloads": 1308
           },
           {
             "systems": [
@@ -80,14 +170,14 @@
             "size": 9896534,
             "sha256": "7969bacb2db75ce19df79a96c9d3d6d8b9e0dd2bf579a320a4651b76fb1b5bb9",
             "url": "https://github.com/andreademurtas/galdr/releases/download/v1.1.0/Galdr-Windows.zip",
-            "downloads": 2601
+            "downloads": 2605
           }
         ],
         "verified": true,
-        "downloads": 4402
+        "downloads": 4414
       }
     },
-    "downloads": 4402
+    "downloads": 4414
   },
   "andreademurtas/gala": {
     "slug": "andreademurtas/gala",
@@ -131,7 +221,7 @@
             "size": 7615448,
             "sha256": "e40c46b25d565f3dbd5024e5b913c0f2bef9c8268d066c708621350267c597c4",
             "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-Linux.tar.gz",
-            "downloads": 239
+            "downloads": 240
           },
           {
             "systems": [
@@ -153,7 +243,7 @@
             "size": 16010483,
             "sha256": "0a89aebcf57f1db3001cc0542017b4f30aaaa393c8478d8da617d14a48a50bdb",
             "url": "https://github.com/andreademurtas/gala/releases/download/v1.1.0/Gala-macOS.tar.gz",
-            "downloads": 209
+            "downloads": 210
           },
           {
             "systems": [
@@ -177,9 +267,9 @@
           }
         ],
         "verified": true,
-        "downloads": 891
+        "downloads": 893
       }
     },
-    "downloads": 891
+    "downloads": 893
   }
 }

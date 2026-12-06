@@ -37,7 +37,7 @@
             "size": 80863650,
             "sha256": "0fefeab85d531e4f7d71a4e8fa2080abc358ce3f7e2ce7e61c6a1c8b5c76d968",
             "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.deb",
-            "downloads": 61
+            "downloads": 62
           },
           {
             "systems": [
@@ -58,7 +58,7 @@
             "size": 55382432,
             "sha256": "178d9e9f961746e429c32584de7f135bb59e6338a83066b3ae541e3ab0313889",
             "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.exe",
-            "downloads": 92
+            "downloads": 96
           },
           {
             "systems": [
@@ -81,11 +81,11 @@
             "size": 96232496,
             "sha256": "490cd4d3a47ed6a40ed08174a64826de0d4486c30996d3e830595b653aeab6ac",
             "url": "https://github.com/FigBug/Wavetable/releases/download/v1.0.37/Wavetable.pkg",
-            "downloads": 71
+            "downloads": 72
           }
         ],
         "verified": true,
-        "downloads": 224
+        "downloads": 230
       },
       "1.0.32": {
         "name": "Wavetable",
@@ -172,7 +172,7 @@
         "downloads": 193
       }
     },
-    "downloads": 417
+    "downloads": 423
   },
   "figbug/voc": {
     "slug": "figbug/voc",
@@ -314,7 +314,7 @@
             "size": 7917072,
             "sha256": "aec64373c3d320c03bddf75c3194eebd6c923f6e0e95b70855ef9c6e2e672829",
             "url": "https://github.com/FigBug/Voc/releases/download/v1.1.10/Voc.exe",
-            "downloads": 30
+            "downloads": 34
           },
           {
             "systems": [
@@ -340,10 +340,10 @@
           }
         ],
         "verified": true,
-        "downloads": 141
+        "downloads": 145
       }
     },
-    "downloads": 172
+    "downloads": 176
   },
   "figbug/sn76489": {
     "slug": "figbug/sn76489",
@@ -487,7 +487,7 @@
             "size": 7918360,
             "sha256": "ae717a3e385b53fb377ea397a53ed60eae68fc55b8ce0f0dca078ef5479dd739",
             "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.10/SN76489.exe",
-            "downloads": 41
+            "downloads": 46
           },
           {
             "systems": [
@@ -509,14 +509,14 @@
             "size": 45424887,
             "sha256": "c380b8e1fe40edf26807e631792b81cd90d2b46b533fe4a7ca25dc4430f994e8",
             "url": "https://github.com/FigBug/SN76489/releases/download/v1.1.10/SN76489.pkg",
-            "downloads": 292
+            "downloads": 296
           }
         ],
         "verified": true,
-        "downloads": 388
+        "downloads": 397
       }
     },
-    "downloads": 433
+    "downloads": 442
   },
   "figbug/sid": {
     "slug": "figbug/sid",
@@ -660,7 +660,7 @@
             "size": 7935600,
             "sha256": "4e1414b29141ad2bbb1c88de980358bc938e1680df8feaaa522e500195d9febc",
             "url": "https://github.com/FigBug/SID/releases/download/v1.1.10/SID.exe",
-            "downloads": 37
+            "downloads": 42
           },
           {
             "systems": [
@@ -686,10 +686,10 @@
           }
         ],
         "verified": true,
-        "downloads": 146
+        "downloads": 151
       }
     },
-    "downloads": 186
+    "downloads": 191
   },
   "figbug/rp2a03": {
     "slug": "figbug/rp2a03",
@@ -833,7 +833,7 @@
             "size": 7926432,
             "sha256": "5d776ea4fc0bfb868e6632f127b54a754130b16135869e391bb57d3a578f4d7e",
             "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.exe",
-            "downloads": 36
+            "downloads": 42
           },
           {
             "systems": [
@@ -859,10 +859,10 @@
           }
         ],
         "verified": true,
-        "downloads": 143
+        "downloads": 149
       }
     },
-    "downloads": 179
+    "downloads": 185
   },
   "figbug/papu": {
     "slug": "figbug/papu",
@@ -981,7 +981,8 @@
             "type": "installer",
             "size": 30250868,
             "sha256": "dd7fa60809c8a5bca8c2b83ac7879da14c56d3fb93ec002bc27f7ca49a48e2b2",
-            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.deb"
+            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.deb",
+            "downloads": 54
           },
           {
             "systems": [
@@ -1000,7 +1001,8 @@
             "type": "installer",
             "size": 7938208,
             "sha256": "25ae26c25667e83c20895fcd5279af3da4e56bf92cf233136248af354732df9e",
-            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.exe"
+            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.exe",
+            "downloads": 60
           },
           {
             "systems": [
@@ -1021,12 +1023,15 @@
             "type": "installer",
             "size": 45599405,
             "sha256": "56f30fa798fd5719ee36f15b063ba8f6b1d8caef269a6b766fcb09778a072609",
-            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.pkg"
+            "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.pkg",
+            "downloads": 67
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 181
       }
-    }
+    },
+    "downloads": 181
   },
   "figbug/mverb": {
     "slug": "figbug/mverb",
