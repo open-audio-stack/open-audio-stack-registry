@@ -1,0 +1,75 @@
+{
+  "hydrogen-music/hydrogen": {
+    "slug": "hydrogen-music/hydrogen",
+    "version": "1.2.7",
+    "versions": {
+      "1.2.7": {
+        "name": "Hydrogen",
+        "author": "Hydrogen Music",
+        "description": "Advanced drum machine and pattern sequencer for Linux, macOS and Windows.",
+        "license": "gpl-2.0",
+        "type": "tool",
+        "tags": [
+          "Drum Machine",
+          "Sequencer",
+          "MIDI",
+          "JACK"
+        ],
+        "url": "https://github.com/hydrogen-music/hydrogen",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/hydrogen-music/hydrogen/hydrogen.jpg",
+        "date": "2026-10-02T13:08:22Z",
+        "changes": "Hydrogen 1.2.7 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 47198165,
+            "sha256": "ae3b9d31b5e65ddf127c7aabb56a6f39cc85cb714729a74ce65acfe97623220c",
+            "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-win64.exe",
+            "downloads": 6277
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 85973496,
+            "sha256": "4fa9e8e2f506f8380fc0b511a36c4ae72cbe0dc8b0ecd0fc0f7518443750b1bf",
+            "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-x86_64.AppImage",
+            "downloads": 2073
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 82055009,
+            "sha256": "3c7427fadcb492da15786cb14f7b6b9728ebbc9fad7254eedffc0ffb85faf127",
+            "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7.dmg",
+            "downloads": 5242
+          }
+        ],
+        "verified": true,
+        "downloads": 13592
+      }
+    },
+    "downloads": 13592
+  }
+}
