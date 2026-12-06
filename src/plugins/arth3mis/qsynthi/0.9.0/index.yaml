@@ -1,0 +1,48 @@
+name: QSynthi
+author: Jannis Müller & Arthur Freye
+description: Synthesizer that generates sound from a simulation of Schrödinger's equation from quantum mechanics.
+license: gpl-3.0
+type: instrument
+tags:
+  - Synthesizer
+  - Quantum
+  - Experimental
+url: https://github.com/arth3mis/qsynthi
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/arth3mis/qsynthi/qsynthi.jpg
+date: '2025-06-29T21:40:15Z'
+changes: |-
+  - macOS plugins are now signed.
+  - Added tooltips and helper buttons.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 3323032
+    sha256: 04a18e05b3ced8f2a608a199d721ae440cdba9aba36a25b13424fd0ce25e05af
+    url: https://github.com/arth3mis/qsynthi/releases/download/v0.9/QSynthi_Linux_v0.9.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+    type: installer
+    size: 11141312
+    sha256: 656814f2f86148bd886a49c4d9b77fb1f498e61b5fdc4bad960466b70c62a7d0
+    url: https://github.com/arth3mis/qsynthi/releases/download/v0.9/QSynthi_macOS_v0.9.dmg
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 3099128
+    sha256: c4de59fc0d6155091d442204d15f6d58dbd07dfed43f4f914488e108ba85584d
+    url: https://github.com/arth3mis/qsynthi/releases/download/v0.9/QSynthi_Windows_v0.9.zip
