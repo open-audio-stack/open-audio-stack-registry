@@ -1,0 +1,140 @@
+{
+  "sojusrecords/ensoniq-sd-1-32-voice-vst-emulation": {
+    "slug": "sojusrecords/ensoniq-sd-1-32-voice-vst-emulation",
+    "version": "1.0.2",
+    "versions": {
+      "1.0.2": {
+        "name": "Ensoniq SD-1",
+        "author": "Sojus Records",
+        "description": "MAME-based emulation of the Ensoniq SD-1 32-voice synthesizer. Requires the SD-1 ROM files, which are not included.",
+        "license": "gpl-2.0",
+        "type": "instrument",
+        "tags": [
+          "Synthesizer",
+          "Emulation",
+          "Ensoniq SD-1",
+          "Wavetable"
+        ],
+        "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/sojusrecords/ensoniq-sd-1-32-voice-vst-emulation/ensoniq-sd-1-32-voice-vst-emulation.jpg",
+        "date": "2026-09-18T05:44:09Z",
+        "changes": "- Panel automation.\n- Sequencer follows DAW transport and BPM.\n- Simpler ROM installation.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 27932080,
+            "sha256": "5e245c76ab285eb72427f129336f80c271b51b2a1000058ee49fbac5478c92f2",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-AVX2.7z",
+            "downloads": 241
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 27612322,
+            "sha256": "fb63d954f07d81b0e7d535fe1ae8b77f684f4472b88d19abb4cd30d9b9d8caad",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-LINUX-Generic.7z",
+            "downloads": 201
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "component"
+            ],
+            "type": "archive",
+            "size": 26598602,
+            "sha256": "663af76cb9065b2e673f1d544feeba99c567c1fe026edf9a3240beebffcd6615",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macAU.7z",
+            "downloads": 472
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 26727698,
+            "sha256": "55c952abf1d37ccaaf09040d0df2ee3ac51cd51baaad1f7732cbf560c6536157",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-macVST3.7z",
+            "downloads": 461
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 6849184,
+            "sha256": "27493c58668b8e91a6d1f98f5c1b5ff29f92ecc96564204aae6692b01e9d48e6",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3-AVX1.7z",
+            "downloads": 702
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 6628911,
+            "sha256": "e12fe04c83ef00602fd05597fc6955655040893f64d8a78977ec02805214ae90",
+            "url": "https://github.com/sojusrecords/Ensoniq-SD-1-32-Voice-VST-emulation/releases/download/v1.0.2/EnsoniqSD1-v.1.0.2-winVST3.7z",
+            "downloads": 1236
+          }
+        ],
+        "verified": true,
+        "downloads": 3313
+      }
+    },
+    "downloads": 3313
+  }
+}
