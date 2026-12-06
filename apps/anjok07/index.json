@@ -1,0 +1,106 @@
+{
+  "anjok07/ultimatevocalremovergui": {
+    "slug": "anjok07/ultimatevocalremovergui",
+    "version": "5.6.0",
+    "versions": {
+      "5.6.0": {
+        "name": "Ultimate Vocal Remover",
+        "author": "Anjok07",
+        "description": "Vocal remover that separates vocals and instrumentals from songs using deep neural networks.",
+        "license": "mit",
+        "type": "tool",
+        "tags": [
+          "Vocal Remover",
+          "Stem Separation",
+          "Karaoke",
+          "Machine Learning"
+        ],
+        "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/anjok07/ultimatevocalremovergui/ultimatevocalremovergui.jpg",
+        "date": "2023-09-26T02:29:28Z",
+        "changes": "v5.6 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "type": "installer",
+            "size": 483753929,
+            "sha256": "3b3d925c0af0a3a72e44629db137240f4d22ac1e8b3156599c36164fffe55249",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg",
+            "downloads": 658210
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 588327256,
+            "sha256": "d822058155514387e769b053c1850541a87aff9052dcf945cf51bb1525e7e996",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_x86_64.dmg",
+            "downloads": 297913
+          },
+          {
+            "systems": [
+              {
+                "type": "mac",
+                "min": 10.12
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 588328130,
+            "sha256": "e749647281c2d3f164269f8ea068ce6c0202be453b07d77949266847072e400d",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_x86_64_10_12.dmg",
+            "downloads": 23314
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 1693745585,
+            "sha256": "3516daea39ccb9fead27e8ba5879375a08b20a428264a7c1be6db1be7765b0fe",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_v5.6.0_setup.exe",
+            "downloads": 3848798
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 1879508673,
+            "sha256": "6a1459b8e8280cc1c68b0f3857ba8e2991cbad73543c134f9a0905b7fe921778",
+            "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_v5.6.0_setup_directml_old.exe",
+            "downloads": 129477
+          }
+        ],
+        "verified": true,
+        "downloads": 4957712
+      }
+    },
+    "downloads": 4957712
+  }
+}
