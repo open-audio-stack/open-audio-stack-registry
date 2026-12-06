@@ -33,6 +33,16 @@ managerProjects.logEnable();
 registry.addManager(managerProjects);
 
 registry.scan('yaml', false);
+// Fail the build rather than silently publishing a catalogue with packages missing: a core
+// release that tightens the schema would otherwise make every non-conforming package disappear
+// from the live registry while the build still passes.
+const unsupported: string[] = [managerApps, managerPlugins, managerPresets, managerProjects].flatMap(m =>
+  m.getUnsupported(),
+);
+if (unsupported.length > 0) {
+  console.error(`Refusing to publish: ${unsupported.length} package(s) failed validation:\n${unsupported.join('\n')}`);
+  process.exit(1);
+}
 try {
   await enrichDownloads(registry);
 } catch (err: any) {
