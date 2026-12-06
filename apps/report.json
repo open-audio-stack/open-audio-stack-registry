@@ -33,6 +33,20 @@
       ]
     }
   },
+  "sonic-visualiser/sonic-visualiser": {
+    "5.2.1": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires manual installation steps, consider .deb and .rpm instead"
+        }
+      ]
+    }
+  },
   "shriramters/chordcat": {
     "0.4.0": {
       "recs": [

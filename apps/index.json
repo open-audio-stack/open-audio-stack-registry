@@ -274,6 +274,95 @@
     },
     "downloads": 1037
   },
+  "sonic-visualiser/sonic-visualiser": {
+    "slug": "sonic-visualiser/sonic-visualiser",
+    "version": "5.2.1",
+    "versions": {
+      "5.2.1": {
+        "name": "Sonic Visualiser",
+        "author": "Chris Cannam",
+        "description": "Visualisation, analysis and annotation of music audio recordings, with Vamp plugin support.",
+        "license": "gpl-2.0",
+        "type": "tool",
+        "tags": [
+          "Analyzer",
+          "Spectrogram",
+          "Annotation",
+          "Vamp"
+        ],
+        "url": "https://github.com/sonic-visualiser/sonic-visualiser",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/sonic-visualiser/sonic-visualiser/sonic-visualiser.jpg",
+        "date": "2025-03-21T17:00:32Z",
+        "changes": "Sonic Visualiser 5.2.1 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 22614016,
+            "sha256": "fb421363db474de2161ef5e73d5a5a1f548d2df0624d811ad0713e76bdae43b1",
+            "url": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.1/sonic-visualiser-5.2.1-win64.msi",
+            "downloads": 109652
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 4975082,
+            "sha256": "32d08e89a5fdb869a602bb942abfbbf8eaacc5bc7060f86dc08bb0dfcb395bdf",
+            "url": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.1/sonic-visualiser_5.2.1_amd64.deb",
+            "downloads": 39436
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64",
+              "arm64"
+            ],
+            "type": "installer",
+            "size": 41332999,
+            "sha256": "bb86819411875cc8128fc49c3899a3c419fba6ff8286ad145bdec02c4bd212f0",
+            "url": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.1/Sonic.Visualiser.5.2.1.dmg",
+            "downloads": 87643
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 44718008,
+            "sha256": "e31e7b970db7a9d6e5943c050c0a06c193d2c3fd4a82b6283aa08a9dc798599c",
+            "url": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.1/SonicVisualiser-5.2.1-x86_64.AppImage",
+            "downloads": 44978
+          }
+        ],
+        "verified": true,
+        "downloads": 281709
+      }
+    },
+    "downloads": 281709
+  },
   "shriramters/chordcat": {
     "slug": "shriramters/chordcat",
     "version": "0.4.0",
