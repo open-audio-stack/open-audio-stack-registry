@@ -1,0 +1,55 @@
+{
+  "name": "SubOctB",
+  "author": "Yimrakhee",
+  "description": "Analog-style bass sub-octave synthesizer plugin.",
+  "license": "gpl-3.0",
+  "type": "instrument",
+  "tags": [
+    "Instrument",
+    "Synth",
+    "Bass",
+    "Sub Octave"
+  ],
+  "url": "https://codeberg.org/yimrakhee/suboctb",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/yimrakhee/suboctb/suboctb.jpg",
+  "date": "2026-03-05T08:33:36.000Z",
+  "changes": "First release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "clap",
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 6326182,
+      "sha256": "111e040d24605b12d138e1b75626b8142ef8b03bdd92e82c29d5d41756bc01ca",
+      "url": "https://codeberg.org/yimrakhee/suboctb/releases/download/v0.2.0/suboctb_v0.2.0_Linux_x64.zip"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 6446412,
+      "sha256": "03cbb66bc9254369a5cec74fc32c0e828775852464736a9fbf071228805257f4",
+      "url": "https://codeberg.org/yimrakhee/suboctb/releases/download/v0.2.0/suboctb_v0.2.0_Windows.zip"
+    }
+  ],
+  "verified": false
+}
