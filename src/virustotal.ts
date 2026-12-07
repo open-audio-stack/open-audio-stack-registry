@@ -1,13 +1,7 @@
-import { createHash } from 'crypto';
-
 // VirusTotal helpers shared by `npm run dev:validate` and the CI VirusTotal report.
-// A release url can be submitted for scanning in three places:
-//   1. locally, when `npm run dev:validate` runs with VT_API_KEY set
-//   2. in CI, when the workflow has VT_API_KEY available (not on fork PRs)
-//   3. by anyone opening the search link, which redirects to the url report and starts a scan
-// When a file's sha256 is known, its file report (the antivirus results for the downloaded binary) is
-// used. The url report only says whether the link itself is a malicious website, so a flagged binary
-// can show 0 flags there. It is used only when VirusTotal has no file report yet.
+// Results and links only ever come from the file report, looked up by sha256: the antivirus results
+// for the binary itself. The url report only rates the link, so a flagged binary can show 0 flags there.
+// A release url is still submitted for files VirusTotal has no report for, which asks it to fetch them.
 // Public API is limited to 4 requests/min, so requests are paced and only made when needed.
 
 const API = 'https://www.virustotal.com/api/v3';
@@ -16,10 +10,11 @@ export type VtSubmitted = 'yes' | 'no' | 'unknown';
 
 export interface VtResult {
   url: string;
+  // The file report, empty when the sha256 is not known
   link: string;
-  // Whether the url has been submitted to VirusTotal, tracked separately from the scan result
+  // Whether the url was submitted to VirusTotal in this run, or the file already has a report
   submitted: VtSubmitted;
-  // 'N flags', 'pending', or empty when there is no result to show
+  // 'N flags', 'pending', 'not scanned', or empty when there is no result to show
   result: string;
   flags?: number;
   // Engines that flagged the file, e.g. 'APEX: Malicious'
@@ -33,31 +28,21 @@ export interface VtFile {
 
 export interface VtOptions {
   apiKey?: string;
-  // Submit urls VirusTotal has not seen yet (default true)
+  // Submit the urls of files VirusTotal has no report for (default true)
   submit?: boolean;
-  // Look up each url before submitting (default true). Without it every url is submitted directly,
-  // which needs half the requests but gives no scan result, only 'pending'.
+  // Look up each file report before submitting (default true). Without it every url is submitted
+  // directly, which needs half the requests but gives no scan result.
   lookup?: boolean;
   log?: (message: string) => void;
   wait?: (ms: number) => Promise<void>;
   fetchFn?: typeof fetch;
 }
 
-// Id of a url report: sha256 of the url string
-export function vtUrlId(url: string): string {
-  return createHash('sha256').update(url).digest('hex');
-}
-
-// Always-valid link: redirects to the url report and starts a scan if the url has not been scanned
-export function vtSearchLink(url: string): string {
-  return `https://www.virustotal.com/gui/search?query=${encodeURIComponent(url)}`;
-}
-
 export function vtFileLink(sha256: string): string {
   return `https://www.virustotal.com/gui/file/${sha256}`;
 }
 
-// A file VirusTotal has never analysed. Submitting its url does not scan the file: it has to be uploaded.
+// A file VirusTotal has never analysed. Submitting its url does not guarantee a scan: it may need uploading.
 export const NOT_SCANNED = 'not scanned';
 
 function flagsText(flags: number): string {
@@ -73,9 +58,9 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
   const fetchFn = options.fetchFn || fetch;
 
   const inputs: VtFile[] = files.map(f => (typeof f === 'string' ? { url: f } : f));
-  const results: VtResult[] = inputs.map(({ url }) => ({
+  const results: VtResult[] = inputs.map(({ url, sha256 }) => ({
     url,
-    link: vtSearchLink(url),
+    link: sha256 ? vtFileLink(sha256) : '',
     submitted: 'unknown',
     result: '',
   }));
@@ -102,7 +87,6 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
     });
     if (post.ok) {
       entry.submitted = 'yes';
-      entry.result = 'pending';
       log(`Submitted to VirusTotal: ${entry.url}`);
     } else if (post.status === 429) {
       entry.submitted = 'unknown';
@@ -113,65 +97,44 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
   };
 
   let quotaExhausted = false;
-  // The file report for a known sha256: true when it gave a result, false to fall back to the url report
-  const fileReport = async (entry: VtResult, sha256: string): Promise<boolean> => {
+  const readFileReport = async (entry: VtResult, sha256: string): Promise<void> => {
     const res = await request(`${API}/files/${sha256}`, { headers: { 'x-apikey': apiKey } });
     if (res.status === 429) {
       quotaExhausted = true;
       log('VirusTotal rate limit still reached after retry, skipping remaining files');
-      return true;
+      return;
+    }
+    if (res.status === 404) {
+      entry.result = NOT_SCANNED;
+      entry.submitted = 'no';
+      if (submit) quotaExhausted = await submitUrl(entry);
+      return;
     }
     if (!res.ok) {
-      if (res.status !== 404) log(`VirusTotal file lookup failed (${res.status}): ${entry.url}`);
-      return false;
+      log(`VirusTotal file lookup failed (${res.status}): ${entry.url}`);
+      return;
     }
     const attrs = ((await res.json()) as any).data?.attributes || {};
     const stats: Record<string, number> = attrs.last_analysis_stats || {};
     entry.submitted = 'yes';
-    entry.link = vtFileLink(sha256);
     if (!attrs.last_analysis_date || !Object.values(stats).reduce((a, b) => a + b, 0)) {
       entry.result = 'pending'; // uploaded, analysis still queued
-      return true;
+      return;
     }
     entry.flags = (stats.malicious || 0) + (stats.suspicious || 0);
     entry.result = flagsText(entry.flags);
     entry.detections = Object.entries((attrs.last_analysis_results || {}) as Record<string, any>)
       .filter(([, r]) => r.category === 'malicious' || r.category === 'suspicious')
       .map(([engine, r]) => `${engine}: ${r.result || r.category}`);
-    return true;
   };
 
   for (const [i, entry] of results.entries()) {
     if (quotaExhausted) break;
     try {
       const sha256 = inputs[i].sha256;
-      if (lookup && sha256 && (await fileReport(entry, sha256))) continue;
-      if (quotaExhausted) break;
       if (!lookup) {
         if (submit) quotaExhausted = await submitUrl(entry);
-        continue;
-      }
-      const res = await request(`${API}/urls/${vtUrlId(entry.url)}`, { headers: { 'x-apikey': apiKey } });
-      if (res.ok) {
-        const attrs = ((await res.json()) as any).data.attributes || {};
-        const stats: Record<string, number> = attrs.last_analysis_stats || {};
-        const scanned = Object.values(stats).reduce((a, b) => a + b, 0);
-        entry.submitted = 'yes';
-        // The url report only rates the link, so never present it as the file's result
-        if (sha256) entry.result = NOT_SCANNED;
-        else if (!attrs.last_analysis_date || !scanned) entry.result = 'pending';
-        else {
-          entry.flags = (stats.malicious || 0) + (stats.suspicious || 0);
-          entry.result = flagsText(entry.flags);
-        }
-      } else if (res.status === 404) {
-        entry.submitted = 'no';
-        if (submit) quotaExhausted = await submitUrl(entry);
-        if (sha256 && entry.result === 'pending') entry.result = NOT_SCANNED;
-      } else if (res.status === 429) {
-        quotaExhausted = true;
-        log('VirusTotal rate limit still reached after retry, skipping remaining files');
-      } else log(`VirusTotal lookup failed (${res.status}): ${entry.url}`);
+      } else if (sha256) await readFileReport(entry, sha256);
     } catch (e) {
       log(`VirusTotal request failed: ${entry.url} ${e instanceof Error ? e.message : String(e)}`);
     }
@@ -186,16 +149,21 @@ export interface VtReportEntry {
 // Markdown report posted as a PR comment by CI, one row per file.
 export function vtReport(entries: VtReportEntry[], results: VtResult[], hasKey: boolean): string {
   let totalFlags = 0;
-  let output =
-    'VirusTotal Report:\n\n| Package | File | Submitted | Result | Scan |\n| --- | --- | --- | --- | --- |\n';
+  let withoutResult = 0;
+  let output = 'VirusTotal Report:\n\n| Package | File | Result | Report |\n| --- | --- | --- | --- |\n';
   results.forEach((r, i) => {
     totalFlags += r.flags || 0;
+    if (r.flags === undefined) withoutResult++;
     const fileName = r.url.split('/').pop();
     const engines = r.detections && r.detections.length ? ` (${r.detections.join(', ')})` : '';
-    output += `| ${entries[i].pkg} | ${fileName} | ${r.submitted} | ${r.result}${engines} | [VirusTotal](${r.link}) |\n`;
+    const link = r.link ? `[VirusTotal](${r.link})` : '';
+    output += `| ${entries[i].pkg} | ${fileName} | ${r.result || 'no result'}${engines} | ${link} |\n`;
   });
-  if (hasKey) output += `\nTotal flags: ${totalFlags}\n`;
+  if (hasKey && withoutResult < results.length) output += `\nTotal flags: ${totalFlags}\n`;
+  if (withoutResult)
+    output += `\n**${withoutResult} of ${results.length} files have no result. This is not a clean scan.**\n`;
   output +=
-    '\nResults are the antivirus engines that flagged the file itself. `not scanned` means VirusTotal has never analysed this file, so it needs uploading. `pending` means a scan has not finished yet. Submitted is `unknown` when the status could not be read (for example on a fork PR) and `no` when the url has not been submitted. Opening a Scan link for a url starts a scan if it has not been scanned yet.\n';
+    '\nResults are the antivirus engines that flagged the file itself. `no result` means it was not looked up (rate limit, error or no API key, as on fork PRs). `not scanned` means VirusTotal has never analysed the file: re-run this check later, or upload it to VirusTotal. `pending` means a scan has not finished yet.\n';
+
   return output;
 }

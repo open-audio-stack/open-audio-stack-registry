@@ -127,20 +127,18 @@ if (!fileExists(imagePathLocal)) {
 }
 
 // Submit the release urls to VirusTotal when an API key is set. This never changes the exit code.
-// Without a key the urls are still submitted in CI if it has a key, or when anyone opens the scan link.
+// Without a key the urls are still submitted in CI, if it has a key.
 const apiKey = process.env.VT_API_KEY;
 if (!apiKey) {
   console.log('VT_API_KEY is not set, skipping VirusTotal submission.');
 } else {
-  const urls = Object.values(pkgJson.files).map(file => file.url);
+  const files = Object.values(pkgJson.files).map(file => ({ url: file.url, sha256: file.sha256 }));
   console.log(
-    `Submitting ${urls.length} urls to VirusTotal (paced to stay within the free API limit, results appear in the PR comment)...`,
+    `Submitting ${files.length} urls to VirusTotal (paced to stay within the free API limit, results appear in the PR comment)...`,
   );
-  const results = await vtScanUrls(urls, { apiKey, lookup: false, log: console.log });
+  const results = await vtScanUrls(files, { apiKey, lookup: false, log: console.log });
   for (const r of results) {
-    console.log(
-      `VirusTotal: ${r.url}\n  submitted: ${r.submitted}${r.result ? `, result: ${r.result}` : ''}\n  ${r.link}`,
-    );
+    console.log(`VirusTotal: ${r.url}\n  submitted: ${r.submitted}\n  ${r.link}`);
   }
 }
 
