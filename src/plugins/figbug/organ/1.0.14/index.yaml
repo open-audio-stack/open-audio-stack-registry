@@ -1,0 +1,53 @@
+name: Organ
+author: Roland Rabien
+description: Tonewheel organ plugin (VST3, AU, LV2) based on setBfree.
+license: gpl-3.0
+type: instrument
+tags:
+  - Instrument
+  - Organ
+  - Tonewheel
+  - Hammond
+url: https://github.com/FigBug/Organ
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/figbug/organ/organ.jpg
+date: '2026-08-21T18:43:22Z'
+changes: '- Fixed crash when processing with a mono channel configuration'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: installer
+    size: 31707844
+    sha256: 90ca7327e3d2e1857ac55691471af5a51bebd4255e8a9b041bb90322ecd5d42e
+    url: https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.deb
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+    type: installer
+    size: 8166112
+    sha256: 423b50d3173b14ae6775202297e67c062d8d27ebdfdfffaf28dca0cbc0856697
+    url: https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.exe
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+      - vst
+      - app
+    type: installer
+    size: 47552249
+    sha256: 35cb0fa7f00874d252d35252daad5762cc18a58b91f9ff23f9fa421127a7291b
+    url: https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.pkg
