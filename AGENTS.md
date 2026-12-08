@@ -406,7 +406,7 @@ npm run dev:validate -- src/<type>/org-name/package-name/1.0.0/index.yaml
 
 For a batch, run the validate script individually against each successfully generated YAML.
 
-**VirusTotal submission (optional):** if a `VT_API_KEY` environment variable is set (a free key from virustotal.com works), the validate script also submits each release url to VirusTotal and prints a Scan link per file. It makes one request per file, paced to the free limit of 4 requests/min (about 15 seconds per file), and never changes the exit code. It does not read scan results; those appear in the PR comment. Without a key it is skipped. A release url can be submitted in three places: locally by this script, in CI when the workflow has a key (not on fork PRs), and by anyone opening the Scan link in the PR comment, which starts a scan if the url has not been scanned yet.
+**VirusTotal submission (optional):** if a `VT_API_KEY` environment variable is set (a free key from virustotal.com works), the validate script also submits each release url to VirusTotal and prints its file report link. It makes one request per file, paced to the free limit of 4 requests/min (about 15 seconds per file), and never changes the exit code. It does not read scan results; those appear in the PR comment, which only ever uses the file report (by sha256), never the url report. CI also submits the urls of files with no report (not on fork PRs).
 
 The validate script downloads each release asset and recomputes the `sha256` and `size` values, then compares them against what is in the YAML. This is the authoritative check for file data — it catches cases where:
 
@@ -459,7 +459,7 @@ Scan results appear in the VirusTotal Report comment on each PR. The number of f
 
 - Judge each file separately. A clean Windows build says nothing about a flagged Linux build from the same release.
 - Count engine families, not rows: Avast and AVG share an engine, so their matching names are one opinion.
-- `not scanned` and `pending` are not clean results. Say how many files have no result.
+- `no result`, `not scanned` and `pending` are not clean results. Say how many files have no result.
 - Re-read the report before summarising it. Scans can finish after the PR checks do.
 - Never call a held detection a false positive without evidence. For `GetShell` on Linux JUCE plugins, importing `socket`, `connect`, `execv`, `system` and `/bin/sh` does not explain the detection either way: many JUCE plugins already in the registry import the same set.
 

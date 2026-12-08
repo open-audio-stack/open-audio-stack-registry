@@ -68,10 +68,9 @@ jobs:
             }
             if (!entries.length) return;
 
-            // Shared with `npm run dev:validate` (built by the Build step). When VT_API_KEY is available
-            // (not on fork PRs) urls VirusTotal has not seen are submitted, otherwise only the links are posted.
-            // Files are looked up by sha256 (the antivirus results for the binary itself), falling back to the url
-            // report when VirusTotal has no file report yet. Opening a url Scan link starts a scan if needed.
+            // Shared with `npm run dev:validate` (built by the Build step). Files are looked up by sha256 (the
+            // antivirus results for the binary itself), and the urls of files with no report are submitted.
+            // Without VT_API_KEY (fork PRs) only the file report links are posted.
             const { vtScanUrls, vtReport } = await import(path.join(process.cwd(), 'build/virustotal.js'));
             const results = await vtScanUrls(
               entries.map(e => ({ url: e.url, sha256: e.sha256 })),
