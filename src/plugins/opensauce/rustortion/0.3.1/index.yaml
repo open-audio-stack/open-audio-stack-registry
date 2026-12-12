@@ -1,0 +1,69 @@
+name: Rustortion
+author: Leigh
+description: 'Low latency guitar amp simulator. Supports Neural Amp Modeler (NAM) models and cabinet impulse responses.'
+license: mit
+type: effect
+tags:
+  - Guitar Amp
+  - Amplifier
+  - Guitar
+  - NAM
+  - Cabinet
+url: https://github.com/OpenSauce/rustortion
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/opensauce/rustortion/rustortion.jpg
+date: '2026-11-30T00:54:42Z'
+changes: 'NAM cab detection, model metadata, folder grouping and a NAM model browser tab.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 24896406
+    sha256: c3c3c9d28297628361e05aa53e0e5fb6bbdfc10b1d09b6a7255b8895b3dfc9d7
+    url: https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-linux-aarch64.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 25752198
+    sha256: da18658543b670fa004fe36780346374e682aaac5757aff4fd2a5d19114fed3d
+    url: https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-linux-x86_64.zip
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - elf
+    type: archive
+    size: 11145468
+    sha256: 06c72624648070f0deba33312a2a92a8884e04c2ee9eb02e2050ab32eb7733f0
+    url: https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/rustortion-standalone-aarch64-unknown-linux-gnu.tar.xz
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - elf
+    type: archive
+    size: 11866096
+    sha256: 378d8a423887614eda0d57a3ec1b2e28c4d927bb45e34c86404db033c8781419
+    url: https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/rustortion-standalone-x86_64-unknown-linux-gnu.tar.xz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 25097142
+    sha256: 913bb2d12fa7df2e9ab49213792ac1e93ba24e660aeea766ec3ea8cbf5e9650a
+    url: https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-windows-x86_64.zip
