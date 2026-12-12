@@ -1,0 +1,131 @@
+{
+  "name": "Lesynth Fourier",
+  "author": "JakubHlavnicka",
+  "description": "Fourier synthesizer built in Rust with nih-plug. Builds sounds from harmonics, with a modulation tab and an amplitude envelope.",
+  "license": "apache-2.0",
+  "type": "instrument",
+  "tags": [
+    "Synth",
+    "Fourier",
+    "Additive",
+    "Rust"
+  ],
+  "url": "https://github.com/hlavnjak/lesynth-fourier",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/hlavnjak/lesynth-fourier/lesynth-fourier.jpg",
+  "date": "2026-11-12T21:27:19Z",
+  "changes": "Modulation tab with a per-note amplitude envelope (attack, hold, decay, sustain, release with curves).",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "clap"
+      ],
+      "type": "archive",
+      "size": 3512425,
+      "sha256": "d9a02221cb1cb5265f87e85cf5de339e740c5b66be220d0d4d28fb08ca24c113",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-clap-linux.zip",
+      "downloads": 18
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "clap"
+      ],
+      "type": "archive",
+      "size": 9344803,
+      "sha256": "2dae3efad0f1e3ce589394835ee63e46147c1e9b264ae08b9257eef65e19584c",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-clap-macos.zip",
+      "downloads": 19
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "clap"
+      ],
+      "type": "archive",
+      "size": 5020870,
+      "sha256": "1d21e2be73af280deca63b675b433af4f46a62930b51a155280eeefb6168b6bc",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-clap-win.zip",
+      "downloads": 23
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 3513119,
+      "sha256": "974d1265cbc168c10e326d46fdd57c7c06fc02967ca09cfbdda311117650dcee",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-vst3-linux.zip",
+      "downloads": 20
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 9344792,
+      "sha256": "d26dda6785260bc4c23f37f8a74fa6ca848d034bb8bbcc3bf6f24ddbf2ea52d8",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-vst3-macos.zip",
+      "downloads": 20
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 5021546,
+      "sha256": "4fdabe6e05ae2520240f757cdad1deb5036f84402f91fb04500e7251d0d6a083",
+      "url": "https://github.com/hlavnjak/lesynth-fourier/releases/download/v1.5.0/lesynth_fourier-v1.5.0-vst3-win.zip",
+      "downloads": 34
+    }
+  ],
+  "verified": true,
+  "downloads": 134
+}
