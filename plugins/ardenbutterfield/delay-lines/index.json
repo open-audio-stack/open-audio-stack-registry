@@ -1,0 +1,84 @@
+{
+  "slug": "ardenbutterfield/delay-lines",
+  "version": "0.0.1",
+  "versions": {
+    "0.0.1": {
+      "name": "EchoLocation Delay Lines",
+      "author": "Arden Butterfield",
+      "description": "Delay plugin where delay lines are lines in a web that can be dragged and stretched like a spider web. Longer lines are lower in pitch.",
+      "license": "gpl-3.0",
+      "type": "effect",
+      "tags": [
+        "Effect",
+        "Delay",
+        "Resonator"
+      ],
+      "url": "https://github.com/ArdenButterfield/delay-lines",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ardenbutterfield/delay-lines/delay-lines.jpg",
+      "date": "2024-12-05T02:56:35Z",
+      "changes": "v0.0.1 release.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 21608031,
+          "sha256": "0735f288f54ee875e4698a75b57b32d722506d74af5cb60f2b168246cdc59b23",
+          "url": "https://github.com/ArdenButterfield/delay-lines/releases/download/v0.0.1/EchoLocation-0.0.1-Linux.zip",
+          "downloads": 78
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "installer",
+          "size": 18521795,
+          "sha256": "4485f034001a2b50f39b9566b8ac50237c4f9f9192436e04a631816030143158",
+          "url": "https://github.com/ArdenButterfield/delay-lines/releases/download/v0.0.1/EchoLocation-0.0.1-macOS.dmg",
+          "downloads": 381
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "installer",
+          "size": 9543146,
+          "sha256": "fdd5f4a0b5a0eb31131fc69d185f12b2dc588c276deed82810b5e2581bec179c",
+          "url": "https://github.com/ArdenButterfield/delay-lines/releases/download/v0.0.1/EchoLocation-0.0.1-Windows.exe",
+          "downloads": 651
+        }
+      ],
+      "verified": true,
+      "downloads": 1110
+    }
+  },
+  "downloads": 1110
+}
