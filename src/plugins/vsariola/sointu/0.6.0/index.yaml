@@ -1,0 +1,48 @@
+name: Sointu
+author: Veikko Sariola
+description: 'Software synthesizer and tracker for compact music, a fork of 4klang. Includes a VST2 instrument, a standalone tracker and a compiler for size-optimized intro music.'
+license: mit
+type: instrument
+tags:
+  - Synth
+  - Tracker
+  - Demoscene
+  - 4klang
+  - Modular
+url: https://github.com/vsariola/sointu
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/vsariola/sointu/sointu.jpg
+date: '2026-03-12T06:11:03Z'
+changes: 'Binary builds for sointu-play from GitHub Actions on all platforms; song corpus for size-optimization tests.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+      - elf
+    type: archive
+    size: 26836672
+    sha256: e4695c5ef953991f37e42a65b95fd0da496cf8155e3cb45208b070a013dbbbcb
+    url: https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Linux.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+    contains:
+      - vst
+    type: archive
+    size: 20711925
+    sha256: 0540ed1f1cb912b8192b6c2b750eff002c863d5bda8a5d538ae8ec6a0eb46054
+    url: https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-macOS.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - dll
+      - exe
+    type: archive
+    size: 26436153
+    sha256: b6ef552d27acbc3b5059fa40624f2706cd94c047947ff55076bd5a0c27d4e667
+    url: https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Windows.zip
