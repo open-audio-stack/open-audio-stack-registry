@@ -1,0 +1,131 @@
+{
+  "name": "Composer's Desktop Plug-in",
+  "author": "Oliver Larkin",
+  "description": "Node graph patcher for the Composer's Desktop Project (CDP) sound design toolkit, with FAUST integration. Chain CDP programs, render the result and play it from a polyphonic sampler.",
+  "license": "apache-2.0",
+  "type": "effect",
+  "tags": [
+    "Sound Design",
+    "Spectral",
+    "Faust",
+    "Sampler",
+    "Granular"
+  ],
+  "url": "https://github.com/cdp-wasm-suite/cdp-plugin",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/cdp-wasm-suite/cdp-plugin/cdp-plugin.jpg",
+  "date": "2026-11-28T20:57:02Z",
+  "changes": "Editor updated to cdp-web 0.6.0: full-screen envelope editor, spectral analysis options and filtered-noise generators. The plugin itself is unchanged.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "clap"
+      ],
+      "type": "installer",
+      "size": 37298978,
+      "sha256": "c04ba551c33476425f237c86ee33e0a13b9d91078a2e3f99d752d66ab77e626c",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-macOS.dmg"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "contains": [
+        "vst3",
+        "clap"
+      ],
+      "type": "installer",
+      "size": 7918527,
+      "sha256": "02c57c5b18ada5fd61a8b26225f2d008ed98bce5f4ec69b552b7047d49713cb8",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-setup-arm64.exe"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap"
+      ],
+      "type": "installer",
+      "size": 7949541,
+      "sha256": "255c86291047e668f8e2098c9b96e9308f1ead009c321c76b92eafd3067a5bbe",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-setup-x64.exe"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "contains": [
+        "vst3",
+        "clap"
+      ],
+      "type": "archive",
+      "size": 17519962,
+      "sha256": "576637b4077e00d3defcdcddd3333334c0a433fe4c863f85144f28b02ff284af",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-Windows-ARM64.zip"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "arm64ec"
+      ],
+      "contains": [
+        "vst3",
+        "clap"
+      ],
+      "type": "archive",
+      "size": 17583110,
+      "sha256": "4d8e12fdaf77696fd55bc3fc0b3d162af3c1610f1744f539d3350accd9f30aa0",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-Windows-ARM64EC.zip"
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "clap"
+      ],
+      "type": "archive",
+      "size": 17568632,
+      "sha256": "b9ac07028700ddf44654174ed2f7c6372f2cf1f562d0f447ea7c6654a57e7a71",
+      "url": "https://github.com/cdp-wasm-suite/cdp-plugin/releases/download/v0.3.0/cdp-plugin-Windows-x64.zip"
+    }
+  ],
+  "verified": true
+}

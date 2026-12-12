@@ -37,7 +37,8 @@
             "type": "archive",
             "size": 26836672,
             "sha256": "e4695c5ef953991f37e42a65b95fd0da496cf8155e3cb45208b070a013dbbbcb",
-            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Linux.zip"
+            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Linux.zip",
+            "downloads": 166
           },
           {
             "systems": [
@@ -54,7 +55,8 @@
             "type": "archive",
             "size": 20711925,
             "sha256": "0540ed1f1cb912b8192b6c2b750eff002c863d5bda8a5d538ae8ec6a0eb46054",
-            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-macOS.zip"
+            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-macOS.zip",
+            "downloads": 91
           },
           {
             "systems": [
@@ -72,11 +74,14 @@
             "type": "archive",
             "size": 26436153,
             "sha256": "b6ef552d27acbc3b5059fa40624f2706cd94c047947ff55076bd5a0c27d4e667",
-            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Windows.zip"
+            "url": "https://github.com/vsariola/sointu/releases/download/v0.6.0/sointu-Windows.zip",
+            "downloads": 319
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 576
       }
-    }
+    },
+    "downloads": 576
   }
 }

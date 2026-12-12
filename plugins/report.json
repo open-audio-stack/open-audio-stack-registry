@@ -6373,6 +6373,20 @@
       ]
     }
   },
+  "cdp-wasm-suite/cdp-plugin": {
+    "0.3.0": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Linux"
+        }
+      ]
+    }
+  },
   "cannerycoders/fluidsynth.clap": {
     "0.2.1": {
       "recs": [
