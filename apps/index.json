@@ -65,14 +65,14 @@
             "size": 2408590,
             "sha256": "c08e61ce3b96db41636f8ec7e76f4c7e2c13ebdac7fa1b5a1f52b4f32ec715ab",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Windows.zip",
-            "downloads": 300433
+            "downloads": 300442
           }
         ],
         "verified": true,
-        "downloads": 625679
+        "downloads": 625688
       }
     },
-    "downloads": 625679
+    "downloads": 625688
   },
   "tildearrow/furnace": {
     "slug": "tildearrow/furnace",
@@ -1396,6 +1396,48 @@
     },
     "downloads": 148691
   },
+  "openavproductions/openav-luppp": {
+    "slug": "openavproductions/openav-luppp",
+    "version": "1.2.1",
+    "versions": {
+      "1.2.1": {
+        "name": "Luppp",
+        "author": "OpenAV",
+        "description": "Live performance looping tool created by OpenAV Productions.",
+        "license": "gpl-3.0",
+        "type": "tool",
+        "tags": [
+          "Looper",
+          "Live Performance",
+          "Linux"
+        ],
+        "url": "https://github.com/openAVproductions/openAV-Luppp",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/openavproductions/openav-luppp/openav-luppp.jpg",
+        "date": "2019-04-15T20:16:24Z",
+        "changes": "Luppp release 1.2.1 AppImage build.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 6148040,
+            "sha256": "2871f8d81bcec3fa4d918eea1d3de1221ce6a74b3b6eebce185cb0d0de939dc8",
+            "url": "https://github.com/openAVproductions/openAV-Luppp/releases/download/release-1.2.1/Luppp-3d3ac0a-x86_64.AppImage",
+            "downloads": 765
+          }
+        ],
+        "verified": true,
+        "downloads": 765
+      }
+    },
+    "downloads": 765
+  },
   "nseaseb/sysex77": {
     "slug": "nseaseb/sysex77",
     "version": "1.4.0",
@@ -1607,7 +1649,7 @@
             "size": 134897664,
             "sha256": "1c0e0b3d25c5ca67aaffef0e6930a04c52e1e2c75c94170902bcff8b33c12dad",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
-            "downloads": 70624
+            "downloads": 70695
           },
           {
             "systems": [
@@ -1638,14 +1680,14 @@
             "size": 207020503,
             "sha256": "9d6f24d9cdf7293a1c6e9c5486e8f281ea18c91bf6794c48bc20ded255e63207",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124.dmg",
-            "downloads": 57087
+            "downloads": 57133
           }
         ],
         "verified": true,
-        "downloads": 136653
+        "downloads": 136770
       }
     },
-    "downloads": 136653
+    "downloads": 136770
   },
   "muse-sequencer/muse": {
     "slug": "muse-sequencer/muse",
@@ -2142,7 +2184,7 @@
             "size": 96362536,
             "sha256": "6cdc45a0699b8cd85295c49bcac03fcce6f3d8ffd7da23d646d0cb4258869b76",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-linux-x86_64.AppImage",
-            "downloads": 560715
+            "downloads": 560718
           },
           {
             "systems": [
@@ -2206,10 +2248,10 @@
           }
         ],
         "verified": true,
-        "downloads": 5859414
+        "downloads": 5859417
       }
     },
-    "downloads": 5859414
+    "downloads": 5859417
   },
   "lemonxah/zestbay": {
     "slug": "lemonxah/zestbay",
@@ -2827,7 +2869,7 @@
             "size": 47198165,
             "sha256": "ae3b9d31b5e65ddf127c7aabb56a6f39cc85cb714729a74ce65acfe97623220c",
             "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-win64.exe",
-            "downloads": 6823
+            "downloads": 6824
           },
           {
             "systems": [
@@ -2861,10 +2903,10 @@
           }
         ],
         "verified": true,
-        "downloads": 14901
+        "downloads": 14902
       }
     },
-    "downloads": 14901
+    "downloads": 14902
   },
   "hisschemoller/music-pattern-generator": {
     "slug": "hisschemoller/music-pattern-generator",
@@ -5010,7 +5052,7 @@
             "size": 32584950,
             "sha256": "a35cfaa75c0585d8e94f5f63872b8375837b1d2550516293bc2f9f49dc85acbc",
             "url": "https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-WinPortableExe.zip",
-            "downloads": 3196
+            "downloads": 3197
           },
           {
             "systems": [
@@ -5029,10 +5071,10 @@
           }
         ],
         "verified": true,
-        "downloads": 12599
+        "downloads": 12600
       }
     },
-    "downloads": 12599
+    "downloads": 12600
   },
   "bambootracker/bambootracker": {
     "slug": "bambootracker/bambootracker",
@@ -5189,7 +5231,7 @@
             "size": 50030766,
             "sha256": "fd462da6204cbf9758b44c7ce1c29d5fe5cab4f31ba308d33c125f1b170401c3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg",
-            "downloads": 341507
+            "downloads": 341552
           },
           {
             "systems": [
@@ -5205,7 +5247,7 @@
             "size": 91997209,
             "sha256": "73f1090b7dde6ff181c994af50dd927ea118cf9525b129133a2ae82e79a506a3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg",
-            "downloads": 417581
+            "downloads": 417609
           },
           {
             "systems": [
@@ -5280,15 +5322,15 @@
             "size": 49823744,
             "sha256": "ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
-            "downloads": 1046916
+            "downloads": 1047034
           }
         ],
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
         "verified": true,
-        "downloads": 2048768
+        "downloads": 2048959
       }
     },
-    "downloads": 2048768
+    "downloads": 2048959
   },
   "anjok07/ultimatevocalremovergui": {
     "slug": "anjok07/ultimatevocalremovergui",
@@ -5324,7 +5366,7 @@
             "size": 483753929,
             "sha256": "3b3d925c0af0a3a72e44629db137240f4d22ac1e8b3156599c36164fffe55249",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg",
-            "downloads": 663646
+            "downloads": 663664
           },
           {
             "systems": [
@@ -5389,10 +5431,10 @@
           }
         ],
         "verified": true,
-        "downloads": 4997149
+        "downloads": 4997167
       }
     },
-    "downloads": 4997149
+    "downloads": 4997167
   },
   "alemidev/scope-tui": {
     "slug": "alemidev/scope-tui",
