@@ -49,7 +49,7 @@
             "size": 9202795,
             "sha256": "3c4c533bda0c5059eea3ddaea752d757ee2025041f0f47e6bcb0e87f6082b29f",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip",
-            "downloads": 203090
+            "downloads": 203098
           },
           {
             "systems": [
@@ -69,10 +69,10 @@
           }
         ],
         "verified": true,
-        "downloads": 625688
+        "downloads": 625696
       }
     },
-    "downloads": 625688
+    "downloads": 625696
   },
   "tildearrow/furnace": {
     "slug": "tildearrow/furnace",
@@ -833,6 +833,110 @@
     },
     "downloads": 265
   },
+  "schismtracker/schismtracker": {
+    "slug": "schismtracker/schismtracker",
+    "version": "2026.11.2",
+    "versions": {
+      "2026.11.2": {
+        "name": "Schism Tracker",
+        "author": "Schism Tracker",
+        "description": "Oldschool sample-based music tracker that reimplements Impulse Tracker.",
+        "license": "gpl-2.0",
+        "type": "tool",
+        "tags": [
+          "Tracker",
+          "Impulse Tracker",
+          "Chiptune",
+          "Sampler"
+        ],
+        "url": "https://github.com/schismtracker/schismtracker",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/schismtracker/schismtracker/schismtracker.jpg",
+        "date": "2026-11-02T19:01:56Z",
+        "changes": "Schism Tracker 2026-11-02 release (version folder 2026.11.2).",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 836202,
+            "sha256": "e70e285f7e28bd9680e5b48d2a500ec71dcc0e50fb1321caba5dd0c3b02a7412",
+            "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-linux.zip",
+            "downloads": 315
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "type": "archive",
+            "size": 4766550,
+            "sha256": "48e793b7efb351e4ef7e83b2462327ba5d6bb59813395a64be95c1f2a01f8480",
+            "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-macos.zip",
+            "downloads": 351
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "type": "archive",
+            "size": 1672863,
+            "sha256": "e3d863151550b6415d833822d5430028765d4abfbaaedc04dfccc644084534c2",
+            "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-aarch64.zip",
+            "downloads": 180
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x32"
+            ],
+            "type": "archive",
+            "size": 1733425,
+            "sha256": "c1cebaa5caf4b89da74e4552ccb3002d0e2168b482eef5e3af39802362c54fd4",
+            "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-i386.zip",
+            "downloads": 252
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 1804580,
+            "sha256": "9ed481c2cc144b4cbf429d10bb9010d56910b31cb719b620c195382b99142661",
+            "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-x86_64.zip",
+            "downloads": 922
+          }
+        ],
+        "verified": true,
+        "downloads": 2020
+      }
+    },
+    "downloads": 2020
+  },
   "saivert/pwvucontrol": {
     "slug": "saivert/pwvucontrol",
     "version": "0.5.3",
@@ -1123,14 +1227,14 @@
             "size": 36417296,
             "sha256": "70775e251eee44c0f2451a1e833326cf8bcbbe304d3e7cd12851e6fce72ef7da",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl",
-            "downloads": 185530
+            "downloads": 185542
           }
         ],
         "verified": true,
-        "downloads": 329047
+        "downloads": 329059
       }
     },
-    "downloads": 329047
+    "downloads": 329059
   },
   "pkunk/pwrate": {
     "slug": "pkunk/pwrate",
@@ -1372,7 +1476,7 @@
             "size": 171891718,
             "sha256": "bac4f7dd5857b8bc722e85909f539d9230d2d1d1bb749a6ac776008cc44cc616",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.exe",
-            "downloads": 72640
+            "downloads": 72650
           },
           {
             "systems": [
@@ -1387,14 +1491,14 @@
             "size": 168465334,
             "sha256": "475c577f8f42061abc8eef0d6648d772bef87fecd1e81cbf4e82e8a651669c56",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.zip",
-            "downloads": 48405
+            "downloads": 48409
           }
         ],
         "verified": true,
-        "downloads": 148691
+        "downloads": 148705
       }
     },
-    "downloads": 148691
+    "downloads": 148705
   },
   "openavproductions/openav-luppp": {
     "slug": "openavproductions/openav-luppp",
@@ -5201,7 +5305,7 @@
             "size": 70670856,
             "sha256": "88b1e16dd40a5b7d36bec5789b03f66bda34a7b964e19f338951bf6034d9db9c",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage",
-            "downloads": 6498
+            "downloads": 6499
           },
           {
             "systems": [
@@ -5216,7 +5320,7 @@
             "size": 73726456,
             "sha256": "a5f8787aa13cdb500a60fc013403b986776876b960cca962bc6e7fff066172f3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage",
-            "downloads": 62300
+            "downloads": 62304
           },
           {
             "systems": [
@@ -5262,7 +5366,7 @@
             "size": 54394541,
             "sha256": "4bf24e9f68e4af31dc47a6b1d02a44a74b537bdb88298d3bc14be55fb1fe6e58",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg",
-            "downloads": 71747
+            "downloads": 71757
           },
           {
             "systems": [
@@ -5277,7 +5381,7 @@
             "size": 32843241,
             "sha256": "2408c78a2784216af610afd3cd7ce70c6acc107ab08d2e7a5ab744ff4a4d40ae",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.7z",
-            "downloads": 10928
+            "downloads": 10930
           },
           {
             "systems": [
@@ -5292,7 +5396,7 @@
             "size": 38240256,
             "sha256": "78a11f84f3f28be7dee932f99a2da2f6a8ecb60ac1ee8fe2ff3c85f0f6a5a9d8",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
-            "downloads": 33864
+            "downloads": 33870
           },
           {
             "systems": [
@@ -5307,7 +5411,7 @@
             "size": 44336109,
             "sha256": "6f375602254672b4f0db959e8b1e6fd46a97462aeab85b7ff21e1e9d9a54c5b3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.7z",
-            "downloads": 57427
+            "downloads": 57435
           },
           {
             "systems": [
@@ -5327,10 +5431,10 @@
         ],
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
         "verified": true,
-        "downloads": 2048959
+        "downloads": 2048990
       }
     },
-    "downloads": 2048959
+    "downloads": 2048990
   },
   "anjok07/ultimatevocalremovergui": {
     "slug": "anjok07/ultimatevocalremovergui",
@@ -5412,7 +5516,7 @@
             "size": 1693745585,
             "sha256": "3516daea39ccb9fead27e8ba5879375a08b20a428264a7c1be6db1be7765b0fe",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_v5.6.0_setup.exe",
-            "downloads": 3880959
+            "downloads": 3880971
           },
           {
             "systems": [
@@ -5431,10 +5535,10 @@
           }
         ],
         "verified": true,
-        "downloads": 4997167
+        "downloads": 4997179
       }
     },
-    "downloads": 4997167
+    "downloads": 4997179
   },
   "alemidev/scope-tui": {
     "slug": "alemidev/scope-tui",

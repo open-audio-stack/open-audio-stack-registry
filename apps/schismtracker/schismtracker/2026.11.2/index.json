@@ -1,0 +1,97 @@
+{
+  "name": "Schism Tracker",
+  "author": "Schism Tracker",
+  "description": "Oldschool sample-based music tracker that reimplements Impulse Tracker.",
+  "license": "gpl-2.0",
+  "type": "tool",
+  "tags": [
+    "Tracker",
+    "Impulse Tracker",
+    "Chiptune",
+    "Sampler"
+  ],
+  "url": "https://github.com/schismtracker/schismtracker",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/schismtracker/schismtracker/schismtracker.jpg",
+  "date": "2026-11-02T19:01:56Z",
+  "changes": "Schism Tracker 2026-11-02 release (version folder 2026.11.2).",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 836202,
+      "sha256": "e70e285f7e28bd9680e5b48d2a500ec71dcc0e50fb1321caba5dd0c3b02a7412",
+      "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-linux.zip",
+      "downloads": 315
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "type": "archive",
+      "size": 4766550,
+      "sha256": "48e793b7efb351e4ef7e83b2462327ba5d6bb59813395a64be95c1f2a01f8480",
+      "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-macos.zip",
+      "downloads": 351
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "type": "archive",
+      "size": 1672863,
+      "sha256": "e3d863151550b6415d833822d5430028765d4abfbaaedc04dfccc644084534c2",
+      "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-aarch64.zip",
+      "downloads": 180
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x32"
+      ],
+      "type": "archive",
+      "size": 1733425,
+      "sha256": "c1cebaa5caf4b89da74e4552ccb3002d0e2168b482eef5e3af39802362c54fd4",
+      "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-i386.zip",
+      "downloads": 252
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 1804580,
+      "sha256": "9ed481c2cc144b4cbf429d10bb9010d56910b31cb719b620c195382b99142661",
+      "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-x86_64.zip",
+      "downloads": 922
+    }
+  ],
+  "verified": true,
+  "downloads": 2020
+}
