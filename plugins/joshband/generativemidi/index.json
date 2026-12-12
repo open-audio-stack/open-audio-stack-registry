@@ -1,0 +1,48 @@
+{
+  "slug": "joshband/generativemidi",
+  "version": "1.0.0",
+  "versions": {
+    "1.0.0": {
+      "name": "Generative MIDI",
+      "author": "Joshua Band",
+      "description": "Generative MIDI processor with Euclidean rhythms, polyrhythms and algorithmic sequencing. macOS AU and VST3.",
+      "license": "mit",
+      "type": "generator",
+      "tags": [
+        "MIDI",
+        "Generative Music",
+        "Euclidean",
+        "Sequencer"
+      ],
+      "url": "https://github.com/joshband/GenerativeMIDI",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/joshband/generativemidi/generativemidi.jpg",
+      "date": "2025-12-09T22:35:04Z",
+      "changes": "First stable release with 10 generative engines.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "installer",
+          "size": 5766590,
+          "sha256": "70bd65532643b9e8205a3c7bfc308f3568a35baf56a923fe228e8def5749b2b2",
+          "url": "https://github.com/joshband/GenerativeMIDI/releases/download/v1.0.0/GenerativeMIDI-v1.0.0-macOS.dmg",
+          "downloads": 119
+        }
+      ],
+      "verified": true,
+      "downloads": 119
+    }
+  },
+  "downloads": 119
+}
