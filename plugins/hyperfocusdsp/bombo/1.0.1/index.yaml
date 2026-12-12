@@ -1,0 +1,56 @@
+name: Bombo
+author: Hyperfocus DSP
+description: Kick drum designer with two voices and a reorderable FX rack (drive, tempo-synced delay, plate reverb, filter, sidechain ducker). A KVR Developer Challenge 2026 entry.
+license: gpl-3.0
+type: instrument
+tags:
+  - Kick
+  - Drum Machine
+  - Synthesizer
+  - '808'
+  - Sub Bass
+  - Reverb
+  - Delay
+url: https://github.com/hyperfocusdsp/bombo
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/hyperfocusdsp/bombo/bombo.jpg
+date: '2026-05-27T15:55:41Z'
+changes: 'Two-voice kick engine with a reorderable FX rack: drive, tempo-synced delay, plate reverb, state-variable filter and sidechain ducker. VST3, AU, CLAP and standalone.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - elf
+    type: archive
+    size: 28024400
+    sha256: dd0b8939d4100be9c0a9c5f15895d3438780a6534ea04898dcdad96c7a1e094e
+    url: https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-linux-x86_64.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+      - app
+    type: archive
+    size: 72421163
+    sha256: f37606f751eaf59f880913cb90db8fff45befca6f9aea88bf806724ea6f65dff
+    url: https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-macos-universal.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - exe
+    type: archive
+    size: 23856272
+    sha256: dbc2640f626ab7a8200c2335811b674c4b5171eaee006c58fb68d6daa30fdac5
+    url: https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-windows-x86_64.zip

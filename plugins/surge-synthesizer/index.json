@@ -34,8 +34,7 @@
             "type": "archive",
             "size": 9821612,
             "sha256": "1187feb5bfdccbffe6bf0dfa20323273cee1db0855826fe3a2b562deb2254364",
-            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-linux-x86_64-ddf9cef.tgz",
-            "downloads": 76
+            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-linux-x86_64-ddf9cef.tgz"
           },
           {
             "systems": [
@@ -54,8 +53,7 @@
             "type": "installer",
             "size": 15578559,
             "sha256": "93c1e4bbf1281a5734923c56af30f5c1d26f30e829fc9d4848e826e5af8250f1",
-            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-macos-ddf9cef.dmg",
-            "downloads": 128
+            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-macos-ddf9cef.dmg"
           },
           {
             "systems": [
@@ -73,15 +71,12 @@
             "type": "archive",
             "size": 2959162,
             "sha256": "d0d35a7a96df70fcb264f404a2ee9b1915b00c885d0ebbb116b42fda2e5336fa",
-            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-win-ddf9cef.zip",
-            "downloads": 340
+            "url": "https://github.com/surge-synthesizer/tuning-workbench-synth/releases/download/Nightly/tuning-workbench-synth-win-ddf9cef.zip"
           }
         ],
-        "verified": true,
-        "downloads": 544
+        "verified": true
       }
-    },
-    "downloads": 544
+    }
   },
   "surge-synthesizer/surge": {
     "slug": "surge-synthesizer/surge",
@@ -122,8 +117,7 @@
             "type": "archive",
             "size": 97294804,
             "sha256": "dd431b75f5fa197c4bffa6ca27ca46970f0a94c834119bb1db7decdeec4c28db",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz",
-            "downloads": 15422
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz"
           },
           {
             "systems": [
@@ -143,8 +137,7 @@
             "type": "installer",
             "size": 223339140,
             "sha256": "a6e55064487f624147d515b9ae5fc79a568b69746675b2083abde628ca7bb151",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb",
-            "downloads": 54837
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb"
           },
           {
             "systems": [
@@ -164,8 +157,7 @@
             "type": "installer",
             "size": 349080230,
             "sha256": "aa57df9b79735db392b147e5ca6a9db7e9e9e5ba2907717aa055c501f3f59659",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-x86_64-1.3.4.rpm",
-            "downloads": 4873
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-x86_64-1.3.4.rpm"
           },
           {
             "systems": [
@@ -186,8 +178,7 @@
             "type": "installer",
             "size": 416715686,
             "sha256": "b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg",
-            "downloads": 196301
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-macOS-1.3.4.dmg"
           },
           {
             "systems": [
@@ -205,8 +196,7 @@
             "type": "installer",
             "size": 180883859,
             "sha256": "6fe3fb20ef21672666dddb816ad73f2966e98b70edad9189183451a255c2b2d1",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win32-1.3.4-setup.exe",
-            "downloads": 23568
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win32-1.3.4-setup.exe"
           },
           {
             "systems": [
@@ -225,12 +215,10 @@
             "type": "installer",
             "size": 183385478,
             "sha256": "6e221e05f29254508142b9e0ed76a85f22fa1b512501bebde571951e7eefecca",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-setup.exe",
-            "downloads": 629746
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-setup.exe"
           }
         ],
-        "verified": true,
-        "downloads": 924747
+        "verified": true
       },
       "1.3.1": {
         "name": "Surge XT",
@@ -267,8 +255,7 @@
             "type": "installer",
             "size": 220693484,
             "sha256": "729d92b5a4288f4c22587b8e84244c26aef34e58312ab5b4f4d1f196699b802e",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-linux-x64-1.3.1.deb",
-            "downloads": 3856
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-linux-x64-1.3.1.deb"
           },
           {
             "systems": [
@@ -288,8 +275,7 @@
             "type": "installer",
             "size": 346260010,
             "sha256": "135e9b8d3e71ab4dd502eee464b99f82c733be2ae23e8fca3724773dee3d54e8",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-x86_64-1.3.1.rpm",
-            "downloads": 444
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-x86_64-1.3.1.rpm"
           },
           {
             "systems": [
@@ -310,8 +296,7 @@
             "type": "installer",
             "size": 411860016,
             "sha256": "e30b218700d4067edb3a0eadb4128784e41f91f663cff19e3fbb38460883cf59",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-macOS-1.3.1.dmg",
-            "downloads": 16687
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-macOS-1.3.1.dmg"
           },
           {
             "systems": [
@@ -329,8 +314,7 @@
             "type": "installer",
             "size": 180270273,
             "sha256": "3d766adb0d04b86f7aca8c136bc4c7b0727d316ec10895f679f1c01b0c236a00",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win32-1.3.1-setup.exe",
-            "downloads": 1866
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win32-1.3.1-setup.exe"
           },
           {
             "systems": [
@@ -349,15 +333,12 @@
             "type": "installer",
             "size": 182890274,
             "sha256": "2bac9c87c3e4293ecc4110087f5bb90a5218427921613409b84673f513f02bd3",
-            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win64-1.3.1-setup.exe",
-            "downloads": 61997
+            "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.1/surge-xt-win64-1.3.1-setup.exe"
           }
         ],
-        "verified": true,
-        "downloads": 84850
+        "verified": true
       }
-    },
-    "downloads": 1009597
+    }
   },
   "surge-synthesizer/stochas": {
     "slug": "surge-synthesizer/stochas",
@@ -395,8 +376,7 @@
             "type": "archive",
             "size": 6216951,
             "sha256": "639f8aaf2cde25eb98c83b0f0614d5d041f46422eeb7839f99a7d3e43b3134ec",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip",
-            "downloads": 526
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c-win.zip"
           },
           {
             "systems": [
@@ -415,8 +395,7 @@
             "type": "archive",
             "size": 13189426,
             "sha256": "02d32f7cf6b4a18e6cc42f61f1b4a6da6bb025b535ba7f65a86dbc6fb4e81a5a",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz",
-            "downloads": 257
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-1.4.0.bd4e22c.linux-x86_64.tgz"
           },
           {
             "systems": [
@@ -437,8 +416,7 @@
             "type": "installer",
             "size": 28035784,
             "sha256": "37500074686e802329a32ef04a5283b76048e20c315ab1aca17261d5b8e2dcd6",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-macOS-1.4.0.dmg",
-            "downloads": 335
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas-macOS-1.4.0.dmg"
           },
           {
             "systems": [
@@ -456,12 +434,10 @@
             "type": "installer",
             "size": 4163415,
             "sha256": "c30cc40d08b921c99d807db645f659657fdd7764fa6a20dd338649215e33572e",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas_windows_installer.exe",
-            "downloads": 414
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.4.0/stochas_windows_installer.exe"
           }
         ],
-        "verified": true,
-        "downloads": 1532
+        "verified": true
       },
       "1.3.13": {
         "name": "Stochas",
@@ -494,8 +470,7 @@
             "type": "archive",
             "size": 4658139,
             "sha256": "3f858e3a57ded0ffe3ce9a23ed67fa8d0d91941fc1600332650073a3e0a214fd",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca-win.zip",
-            "downloads": 3443
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca-win.zip"
           },
           {
             "systems": [
@@ -513,8 +488,7 @@
             "type": "archive",
             "size": 10917720,
             "sha256": "c552d9d63c7e09e5d781d1d5c71b7fe389f2940c8a18b888ef22beebe6e4807c",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca.linux-x86_64.tgz",
-            "downloads": 1516
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-1.3.13.360d5ca.linux-x86_64.tgz"
           },
           {
             "systems": [
@@ -534,8 +508,7 @@
             "type": "installer",
             "size": 22411045,
             "sha256": "36adaa836548d6b7e4424c25ab1b7b7322ab90a4cd1d75170ce5c24df437283a",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-macOS-1.3.13.dmg",
-            "downloads": 4137
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas-macOS-1.3.13.dmg"
           },
           {
             "systems": [
@@ -553,15 +526,12 @@
             "type": "installer",
             "size": 3423970,
             "sha256": "82f356390302e42ae0bd64a3d0aaa85356eb5c5188b23df191ab95f40722d77d",
-            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas_windows_installer.exe",
-            "downloads": 6711
+            "url": "https://github.com/surge-synthesizer/stochas/releases/download/v1.3.13/stochas_windows_installer.exe"
           }
         ],
-        "verified": true,
-        "downloads": 15807
+        "verified": true
       }
-    },
-    "downloads": 17339
+    }
   },
   "surge-synthesizer/ob-xf": {
     "slug": "surge-synthesizer/ob-xf",
@@ -600,8 +570,7 @@
             "type": "installer",
             "size": 38526792,
             "sha256": "c61077525634be5c96693f81326ab6b29b5bbb4f8e8fd3a0482b9bb827898853",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.deb",
-            "downloads": 1757
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.deb"
           },
           {
             "systems": [
@@ -620,8 +589,7 @@
             "type": "archive",
             "size": 21867343,
             "sha256": "72b60c83cf6426337031df744c34a047104a9d95f1feaf6cd048ecfa39f74c96",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip",
-            "downloads": 2818
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip"
           },
           {
             "systems": [
@@ -641,8 +609,7 @@
             "type": "installer",
             "size": 60657850,
             "sha256": "e6f52f453c476dfafbd3225b80c5c3ec341ec20be5748c6f70c01cef14e7e7a8",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-macOS-v1.0.3.dmg",
-            "downloads": 6204
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-macOS-v1.0.3.dmg"
           },
           {
             "systems": [
@@ -660,8 +627,7 @@
             "type": "installer",
             "size": 29203689,
             "sha256": "33e57de3691b0b6c0ebef2716f117c941d2ba3e1328a75d1de6a84a13ee5ba19",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.exe",
-            "downloads": 481
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.exe"
           },
           {
             "systems": [
@@ -679,8 +645,7 @@
             "type": "archive",
             "size": 8917154,
             "sha256": "9f107371cfa87d9fabc5c27a9665d01abdd89ab693a94d718264a23b915a3f57",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.zip",
-            "downloads": 313
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64-v1.0.3.zip"
           },
           {
             "systems": [
@@ -698,8 +663,7 @@
             "type": "installer",
             "size": 29328972,
             "sha256": "e5b947883eeb6dd70b9e873db12c03213e905d80e6460351a6f9848bdf765f18",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.exe",
-            "downloads": 181
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.exe"
           },
           {
             "systems": [
@@ -717,8 +681,7 @@
             "type": "archive",
             "size": 8528420,
             "sha256": "de209de562f5ee1eb3a12f1bf30bcf4093768fc1013739793a0379c2068e37c4",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.zip",
-            "downloads": 161
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-arm64ec-v1.0.3.zip"
           },
           {
             "systems": [
@@ -736,8 +699,7 @@
             "type": "installer",
             "size": 29354268,
             "sha256": "55418702355156b34ac1561fc00af5ca6ee744a3ac8a2187f4b7f11396afb624",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.exe",
-            "downloads": 8572
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.exe"
           },
           {
             "systems": [
@@ -755,15 +717,12 @@
             "type": "archive",
             "size": 9222959,
             "sha256": "149fda0649daf8a3aa0851801f92515f0dbf6203acf33c0edc7d3c445e80b1e7",
-            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
-            "downloads": 1769
+            "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip"
           }
         ],
-        "verified": true,
-        "downloads": 22256
+        "verified": true
       }
-    },
-    "downloads": 22256
+    }
   },
   "surge-synthesizer/monique-monosynth": {
     "slug": "surge-synthesizer/monique-monosynth",
@@ -804,8 +763,7 @@
             "type": "archive",
             "size": 11138914,
             "sha256": "a9a9a9b42e111bd41ee24157368ca2499cace806c505f7f8ccd9aeec03f251b7",
-            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Linux.zip",
-            "downloads": 3576
+            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Linux.zip"
           },
           {
             "systems": [
@@ -825,8 +783,7 @@
             "type": "installer",
             "size": 26204639,
             "sha256": "7a3097c486c002d6533b55bae6ffd3024e9ccbc266e79ef008d2763719925843",
-            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/moniquemonosynth-macOS-2024-08-07-df7d339.dmg",
-            "downloads": 2787
+            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/moniquemonosynth-macOS-2024-08-07-df7d339.dmg"
           },
           {
             "systems": [
@@ -845,15 +802,12 @@
             "type": "archive",
             "size": 11473649,
             "sha256": "483d957388e5655639a1a43092ce0f9677e512ee016186a3110909112d99b9f4",
-            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Windows-64bit.zip",
-            "downloads": 3613
+            "url": "https://github.com/surge-synthesizer/monique-monosynth/releases/download/Nightly/MoniqueMonosynth-2024-08-07-df7d339-Windows-64bit.zip"
           }
         ],
-        "verified": true,
-        "downloads": 9976
+        "verified": true
       }
-    },
-    "downloads": 9976
+    }
   },
   "surge-synthesizer/b-step": {
     "slug": "surge-synthesizer/b-step",
@@ -892,8 +846,7 @@
             "type": "installer",
             "size": 204141836,
             "sha256": "6ec066abc5a8c856d6b5b9e2880340d613dc96fb44ac1c4d01bcf7c458c0a35c",
-            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/b-step-macOS-2024-07-28-3f935f8.dmg",
-            "downloads": 499
+            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/b-step-macOS-2024-07-28-3f935f8.dmg"
           },
           {
             "systems": [
@@ -911,8 +864,7 @@
             "type": "archive",
             "size": 87350027,
             "sha256": "26515a405730984f8439714d41509f93edef5524a688da2a7f5a90467b731666",
-            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Linux.zip",
-            "downloads": 553
+            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Linux.zip"
           },
           {
             "systems": [
@@ -930,8 +882,7 @@
             "type": "installer",
             "size": 81573735,
             "sha256": "2c819aff8b9628985fc01cd93e13aede14d24d3293a35ec4e762a0fcb02b42dc",
-            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit-setup.exe",
-            "downloads": 784
+            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit-setup.exe"
           },
           {
             "systems": [
@@ -949,14 +900,11 @@
             "type": "archive",
             "size": 86619149,
             "sha256": "31548d47851768201a75981c6e2b05935d667e4e79fd85780bbb5f69e814a645",
-            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit.zip",
-            "downloads": 597
+            "url": "https://github.com/surge-synthesizer/b-step/releases/download/Nightly/BStep-2024-07-28-3f935f8-Windows-64bit.zip"
           }
         ],
-        "verified": true,
-        "downloads": 2433
+        "verified": true
       }
-    },
-    "downloads": 2433
+    }
   }
 }
