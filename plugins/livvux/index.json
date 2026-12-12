@@ -1,0 +1,105 @@
+{
+  "livvux/dubli": {
+    "slug": "livvux/dubli",
+    "version": "0.1.0-alpha.5",
+    "versions": {
+      "0.1.0-alpha.5": {
+        "name": "Dubli",
+        "author": "Livvux",
+        "description": "Free real-time voice-to-MIDI utility for sketching melodies from monophonic mic input. Experimental alpha with unsigned installers; Windows runtime testing is still pending.",
+        "license": "agpl-3.0",
+        "type": "tool",
+        "tags": [
+          "Voice",
+          "Pitch Detection",
+          "MIDI"
+        ],
+        "url": "https://dubli.app/",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/livvux/dubli/dubli.jpg",
+        "date": "2026-12-06T16:49:16Z",
+        "changes": "This experimental alpha adds a direct macOS MIDI port, optional bend anchoring and a browser demo. See the release notes for installation and pitch-tracking limitations.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "installer",
+            "size": 13041136,
+            "sha256": "3abadf8fc97e813703c0e4c6f43614bfd44536b80be2b3190ec4d39c080c257c",
+            "url": "https://github.com/Livvux/dubli/releases/download/v0.1.0-alpha.5/Dubli-0.1.0-alpha.5-macos-arm64.pkg",
+            "downloads": 24
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 13054341,
+            "sha256": "7d587923b06918819d23f751d2e36818b642cdf5ac1b64d39027d0d5fc71952a",
+            "url": "https://github.com/Livvux/dubli/releases/download/v0.1.0-alpha.5/Dubli-0.1.0-alpha.5-macos-arm64.zip",
+            "downloads": 12
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "installer",
+            "size": 7881701,
+            "sha256": "969556bb25184ccfdd9b73eeb13888b0a0ffcf68d259f84107036ce2eb7cc646",
+            "url": "https://github.com/Livvux/dubli/releases/download/v0.1.0-alpha.5/Dubli-0.1.0-alpha.5-windows-x64-setup.exe",
+            "downloads": 43
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3"
+            ],
+            "type": "archive",
+            "size": 8838809,
+            "sha256": "21414c654620aa388a6f9b3b723067fd6cc62c2536355258b5a0fe06dba0d124",
+            "url": "https://github.com/Livvux/dubli/releases/download/v0.1.0-alpha.5/Dubli-0.1.0-alpha.5-windows-x64.zip",
+            "downloads": 20
+          }
+        ],
+        "verified": true,
+        "downloads": 99
+      }
+    },
+    "downloads": 99
+  }
+}
