@@ -1,0 +1,65 @@
+{
+  "slug": "kometbomb/klystrack",
+  "version": "1.7.6",
+  "versions": {
+    "1.7.6": {
+      "name": "klystrack",
+      "author": "Tero Lindeman",
+      "description": "Chiptune tracker with a built-in synthesizer, inspired by classic Amiga trackers and the C64 SID. Compose music with an instrument editor and effect commands.",
+      "license": "mit",
+      "type": "instrument",
+      "tags": [
+        "Chiptune",
+        "Tracker",
+        "Synthesizer",
+        "Sequencer",
+        "Fakebit"
+      ],
+      "url": "https://github.com/kometbomb/klystrack",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/kometbomb/klystrack/klystrack.jpg",
+      "date": "2019-07-06T11:23:25Z",
+      "changes": "Added transpose by octave shortcut and example song; fixed 8-bit wave loading and reverb settings.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "exe"
+          ],
+          "type": "archive",
+          "size": 1135283,
+          "sha256": "74961a3a15b537a681a1db14c9a3429f0ffdd44978518cff6e0dc8c100f3a7ce",
+          "url": "https://github.com/kometbomb/klystrack/releases/download/1.7.6/klystrack-1.7.6-win32.zip",
+          "downloads": 2444
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x32"
+          ],
+          "contains": [
+            "exe"
+          ],
+          "type": "installer",
+          "size": 1165470,
+          "sha256": "a0a391ed00d770ad351d22525a8bdcb17926397598d7c346edfc2a2d6cd1b731",
+          "url": "https://github.com/kometbomb/klystrack/releases/download/1.7.6/klystrack-1.7.6.exe",
+          "downloads": 4796
+        }
+      ],
+      "verified": true,
+      "downloads": 7240
+    }
+  },
+  "downloads": 7240
+}

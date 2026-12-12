@@ -485,6 +485,28 @@
       ]
     }
   },
+  "kometbomb/klystrack": {
+    "1.7.6": {
+      "recs": [
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        },
+        {
+          "field": "architectures",
+          "rec": "should support x64"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Linux"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Mac"
+        }
+      ]
+    }
+  },
   "karmagame33/audioabcomparator": {
     "1.0.1": {
       "recs": [
