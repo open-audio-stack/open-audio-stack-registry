@@ -1,0 +1,113 @@
+{
+  "slug": "odoare/mechanodd",
+  "version": "0.4.1",
+  "versions": {
+    "0.4.1": {
+      "name": "MechanOdd",
+      "author": "Olivier Doaré",
+      "description": "Polyphonic physical-modelling synthesizer. Excites simulated strings, plates, membranes and beams, with a feedback matrix, effects chains and a modulation engine.",
+      "license": "agpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "Synth",
+        "Physical Modeling",
+        "Membrane",
+        "Plate",
+        "String",
+        "Feedback",
+        "Modulation"
+      ],
+      "url": "https://github.com/odoare/Mechanodd",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/odoare/mechanodd/mechanodd.jpg",
+      "date": "2026-12-11T10:39:15Z",
+      "changes": "Linux build made on Ubuntu 24.04 again, so it loads on glibc 2.39 or later (Ubuntu 24.04, Debian 13+).",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "clap",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 33894414,
+          "sha256": "67a97f8cf6db4fd21a6551ee8610ebd37e72ae3e6767f054aae9bd1defa9690e",
+          "url": "https://github.com/odoare/Mechanodd/releases/download/v0.4.1/MechanOdd-Linux-x86_64.zip",
+          "downloads": 19
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "clap",
+            "app"
+          ],
+          "type": "archive",
+          "size": 82180821,
+          "sha256": "00f3d54b5253e3e7772e3deea2fb37b35bd72636a51383992a159b6dbbbafee2",
+          "url": "https://github.com/odoare/Mechanodd/releases/download/v0.4.1/MechanOdd-macOS-universal.zip",
+          "downloads": 17
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "clap"
+          ],
+          "type": "installer",
+          "size": 61418426,
+          "sha256": "56e7bbafcc7ab372ea904fd8f22470f054dbfeb0096bd4a8cc1b323eb5ea6dab",
+          "url": "https://github.com/odoare/Mechanodd/releases/download/v0.4.1/MechanOdd-macOS.pkg",
+          "downloads": 14
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "clap"
+          ],
+          "type": "archive",
+          "size": 28554864,
+          "sha256": "af5bb15b48c8b629862891f49a372e3f7d4012c81172da032bb5b60e5144f41a",
+          "url": "https://github.com/odoare/Mechanodd/releases/download/v0.4.1/MechanOdd-Windows-x86_64.zip",
+          "downloads": 21
+        }
+      ],
+      "verified": true,
+      "downloads": 71
+    }
+  },
+  "downloads": 71
+}
