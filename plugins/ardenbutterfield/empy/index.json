@@ -1,0 +1,84 @@
+{
+  "slug": "ardenbutterfield/empy",
+  "version": "1.0.0",
+  "versions": {
+    "1.0.0": {
+      "name": "Empy",
+      "author": "Arden Butterfield",
+      "description": "Sculpt the sound of MP3s, spotty phone calls and bitcrushers. Lets you control every step of an MP3-inspired distortion algorithm.",
+      "license": "gpl-3.0",
+      "type": "effect",
+      "tags": [
+        "Effect",
+        "Distortion",
+        "Lo-Fi",
+        "MP3"
+      ],
+      "url": "https://github.com/ArdenButterfield/Empy",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ardenbutterfield/empy/empy.jpg",
+      "date": "2023-05-21T04:56:53Z",
+      "changes": "v1.0.0 release.",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "archive",
+          "size": 11477685,
+          "sha256": "f61dcef131ea669d2f5b14f0f6b039028e94cad67fc2014d4ae546e27f04130a",
+          "url": "https://github.com/ArdenButterfield/Empy/releases/download/v1.0.0/Empy-1.0.0-Linux.zip",
+          "downloads": 141
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component"
+          ],
+          "type": "installer",
+          "size": 5953842,
+          "sha256": "5be8d2d45032b9c0ddedcfebae12b5734142019022660bc8cf52e868bc9fd733",
+          "url": "https://github.com/ArdenButterfield/Empy/releases/download/v1.0.0/Empy-1.0.0-macOS.dmg",
+          "downloads": 468
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3"
+          ],
+          "type": "installer",
+          "size": 2612591,
+          "sha256": "200018cebc23c25465a9ec2227d7a794b6ea69b010e7a7ab8c3e65aaacffef98",
+          "url": "https://github.com/ArdenButterfield/Empy/releases/download/v1.0.0/Empy-1.0.0-Windows.exe",
+          "downloads": 1250
+        }
+      ],
+      "verified": true,
+      "downloads": 1859
+    }
+  },
+  "downloads": 1859
+}

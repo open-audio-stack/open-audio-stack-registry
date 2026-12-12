@@ -1,0 +1,77 @@
+{
+  "name": "Fish",
+  "author": "Arden Butterfield",
+  "description": "One-knob plugin built from the guts of an MP3 encoder that makes your song sound worse, with distinct low-quality character.",
+  "license": "gpl-3.0",
+  "type": "effect",
+  "tags": [
+    "Effect",
+    "Distortion",
+    "Lo-Fi",
+    "MP3"
+  ],
+  "url": "https://github.com/ArdenButterfield/Fish",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ardenbutterfield/fish/fish.jpg",
+  "date": "2023-05-21T03:55:09Z",
+  "changes": "v1.0.0 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 15604772,
+      "sha256": "89fb1db5fd8422895440228e736380c566c3797db3e28c229b6da189eb57347f",
+      "url": "https://github.com/ArdenButterfield/Fish/releases/download/v1.0.0/Fish-1.0.0-Linux.zip",
+      "downloads": 44
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component"
+      ],
+      "type": "installer",
+      "size": 25570018,
+      "sha256": "6b22833bb7e44ee29df499e4d9ad425837a59d63c4b99a91d148eea2fd9b0d7e",
+      "url": "https://github.com/ArdenButterfield/Fish/releases/download/v1.0.0/Fish-1.0.0-macOS.dmg",
+      "downloads": 122
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "installer",
+      "size": 7443807,
+      "sha256": "f533d9bf1b2b0cdd588856de027e20ccdda21f442c5b9852637adf0ea71e280c",
+      "url": "https://github.com/ArdenButterfield/Fish/releases/download/v1.0.0/Fish-1.0.0-Windows.exe",
+      "downloads": 312
+    }
+  ],
+  "verified": true,
+  "downloads": 478
+}
