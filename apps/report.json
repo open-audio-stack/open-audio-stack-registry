@@ -345,6 +345,28 @@
       ]
     }
   },
+  "muse-sequencer/muse": {
+    "4.3.1": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires manual installation steps, consider .deb and .rpm instead"
+        },
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Mac"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Windows"
+        }
+      ]
+    }
+  },
   "monocasual/giada": {
     "1.6.0": {
       "recs": [

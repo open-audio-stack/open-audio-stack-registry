@@ -1651,6 +1651,49 @@
       },
       "downloads": 136653
     },
+    "muse-sequencer/muse": {
+      "slug": "muse-sequencer/muse",
+      "version": "4.3.1",
+      "versions": {
+        "4.3.1": {
+          "name": "MusE",
+          "author": "MusE",
+          "description": "Digital audio workstation with support for both audio and MIDI.",
+          "license": "gpl-2.0",
+          "type": "tool",
+          "tags": [
+            "DAW",
+            "MIDI",
+            "Sequencer",
+            "Linux"
+          ],
+          "url": "https://github.com/muse-sequencer/muse",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/muse-sequencer/muse/muse.jpg",
+          "date": "2026-12-04T11:48:53Z",
+          "changes": "MusE 4.3.1 release.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "type": "archive",
+              "size": 62298616,
+              "sha256": "73a562bdc26f75b2c4375ee3fa6d6a116c465e02f671877f2771e3ae9d1757b7",
+              "url": "https://github.com/muse-sequencer/muse/releases/download/4.3.1/MusE-4.3.1-x86_64.AppImage",
+              "downloads": 60
+            }
+          ],
+          "verified": true,
+          "downloads": 60
+        }
+      },
+      "downloads": 60
+    },
     "monocasual/giada": {
       "slug": "monocasual/giada",
       "version": "1.6.0",
@@ -17976,7 +18019,7 @@
               "size": 223339140,
               "sha256": "a6e55064487f624147d515b9ae5fc79a568b69746675b2083abde628ca7bb151",
               "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-x64-1.3.4.deb",
-              "downloads": 54808
+              "downloads": 54810
             },
             {
               "systems": [
@@ -18062,7 +18105,7 @@
             }
           ],
           "verified": true,
-          "downloads": 924530
+          "downloads": 924532
         },
         "1.3.1": {
           "name": "Surge XT",
@@ -18189,7 +18232,7 @@
           "downloads": 84849
         }
       },
-      "downloads": 1009379
+      "downloads": 1009381
     },
     "surge-synthesizer/stochas": {
       "slug": "surge-synthesizer/stochas",
@@ -56059,7 +56102,8 @@
               "type": "archive",
               "size": 12043465,
               "sha256": "66011abf0c7527f32a512b7a668dca5ab16a21db684e6bf1afd0ed23fbacbf26",
-              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip"
+              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip",
+              "downloads": 3198
             },
             {
               "systems": [
@@ -56077,7 +56121,8 @@
               "type": "archive",
               "size": 12043465,
               "sha256": "66011abf0c7527f32a512b7a668dca5ab16a21db684e6bf1afd0ed23fbacbf26",
-              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip"
+              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip",
+              "downloads": 3198
             },
             {
               "systems": [
@@ -56094,12 +56139,15 @@
               "type": "archive",
               "size": 12043465,
               "sha256": "66011abf0c7527f32a512b7a668dca5ab16a21db684e6bf1afd0ed23fbacbf26",
-              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip"
+              "url": "https://github.com/FilTer87/VST-AnalogChannel/releases/download/v0.6.0/AnalogChannel_Release_v0.6.0.zip",
+              "downloads": 3198
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 9594
         }
-      }
+      },
+      "downloads": 9594
     },
     "filipeborato/borato-224": {
       "slug": "filipeborato/borato-224",
@@ -59308,15 +59356,12 @@
               "type": "archive",
               "size": 424884,
               "sha256": "01d196a1b611062b3219ea3a994b54c70b379bbf6e5b15e2197c863907434dd6",
-              "url": "https://github.com/Dougal-s/Aether/releases/download/v1.2.1/Aether-v1.2.1-Linux.tar.xz",
-              "downloads": 2858
+              "url": "https://github.com/Dougal-s/Aether/releases/download/v1.2.1/Aether-v1.2.1-Linux.tar.xz"
             }
           ],
-          "verified": true,
-          "downloads": 2858
+          "verified": true
         }
-      },
-      "downloads": 2858
+      }
     },
     "dlc86/nam-oversampler": {
       "slug": "dlc86/nam-oversampler",
@@ -64645,7 +64690,8 @@
               "type": "archive",
               "size": 1076406,
               "sha256": "062ec9452c049d29c815aa4f0bc3a6343e153658e23a73f94abc38240055af47",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-macos.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-macos.zip",
+              "downloads": 21
             },
             {
               "systems": [
@@ -64662,7 +64708,8 @@
               "type": "archive",
               "size": 947237,
               "sha256": "5c9b6ef783ca0ff55db214fe49fa88d7e89ad2362f78489c3b5b8f691af8fb2c",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduo-new.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduo-new.zip",
+              "downloads": 9
             },
             {
               "systems": [
@@ -64679,7 +64726,8 @@
               "type": "archive",
               "size": 936440,
               "sha256": "422491c97fbb44e9e581bb9389eeef6ceb2785574ada73a9b564703b5c26e8f0",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduox-new.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-modduox-new.zip",
+              "downloads": 10
             },
             {
               "systems": [
@@ -64696,7 +64744,8 @@
               "type": "archive",
               "size": 935984,
               "sha256": "1b0898f2a62a32d61962a407aca509abd5f669faeee1e83897b61668ddbff504",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-moddwarf-new.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-moddwarf-new.zip",
+              "downloads": 16
             },
             {
               "systems": [
@@ -64713,7 +64762,8 @@
               "type": "archive",
               "size": 931256,
               "sha256": "84306d9992416a67e0150febeb388f85b4bfc9d541d3270c54e2e74d3db64552",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-ubuntu.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-ubuntu.zip",
+              "downloads": 43
             },
             {
               "systems": [
@@ -64730,12 +64780,15 @@
               "type": "archive",
               "size": 814583,
               "sha256": "a3bfcef48f6c5790b238c297590f4acedf79199436b4c802a924553333613028",
-              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-windows.zip"
+              "url": "https://github.com/davemollen/dm-GrainDelay/releases/download/v0.0.6/dm-GrainDelay-windows.zip",
+              "downloads": 73
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 172
         }
-      }
+      },
+      "downloads": 172
     },
     "davemollen/dm-fuzz": {
       "slug": "davemollen/dm-fuzz",
@@ -67934,8 +67987,7 @@
               "type": "installer",
               "size": 22194032,
               "sha256": "c1803ae57b717bab04ef2072c10284bcb7d44fbe352d42645075b0c6875c9aeb",
-              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb",
-              "downloads": 8380
+              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Linux-x64-1.3.0.deb"
             },
             {
               "systems": [
@@ -67955,8 +68007,7 @@
               "type": "installer",
               "size": 89127908,
               "sha256": "997a0508b00a583d8563eb0e330c7e318fe43e7f4f3b06ba3d389221aeb7254a",
-              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg",
-              "downloads": 9167
+              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Mac-1.3.0.dmg"
             },
             {
               "systems": [
@@ -67974,15 +68025,12 @@
               "type": "installer",
               "size": 26404896,
               "sha256": "a53fb65cedf90f7673e21ac2d12f5b0778f003ae7f2e34e6c4301854a738c36c",
-              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe",
-              "downloads": 19790
+              "url": "https://github.com/Chowdhury-DSP/BYOD/releases/download/v1.3.0/BYOD-Win-64bit-1.3.0.exe"
             }
           ],
-          "verified": true,
-          "downloads": 37337
+          "verified": true
         }
-      },
-      "downloads": 37337
+      }
     },
     "chmod666music/dyrekreds": {
       "slug": "chmod666music/dyrekreds",
@@ -70471,14 +70519,14 @@
               "size": 71011202,
               "sha256": "796655e0ed70999782015fb5d94d167c691eec706d676b89b01bf02722d2741a",
               "url": "https://github.com/BespokeSynth/BespokeSynth/releases/download/v1.3.0/BespokeSynth-Windows-1_3_0.msi",
-              "downloads": 24297
+              "downloads": 24298
             }
           ],
           "verified": true,
-          "downloads": 35168
+          "downloads": 35169
         }
       },
-      "downloads": 35168
+      "downloads": 35169
     },
     "benjamindehli/sidstation-asid": {
       "slug": "benjamindehli/sidstation-asid",
@@ -72450,7 +72498,7 @@
               "size": 11275100,
               "sha256": "5dc4e072af90ec54aa0197790b40856e7db1659ff924ed107c7536b442d3584b",
               "url": "https://github.com/asb2m10/dexed/releases/download/v1.0.1/Dexed-1.0.1-win.exe",
-              "downloads": 111403
+              "downloads": 111404
             },
             {
               "systems": [
@@ -72474,7 +72522,7 @@
             }
           ],
           "verified": true,
-          "downloads": 220017
+          "downloads": 220018
         },
         "0.9.8": {
           "name": "Dexed",
@@ -72559,7 +72607,7 @@
           "downloads": 199208
         }
       },
-      "downloads": 419225
+      "downloads": 419226
     },
     "arunas-cesonis/live-sampler": {
       "slug": "arunas-cesonis/live-sampler",

@@ -1,0 +1,36 @@
+{
+  "name": "MusE",
+  "author": "MusE",
+  "description": "Digital audio workstation with support for both audio and MIDI.",
+  "license": "gpl-2.0",
+  "type": "tool",
+  "tags": [
+    "DAW",
+    "MIDI",
+    "Sequencer",
+    "Linux"
+  ],
+  "url": "https://github.com/muse-sequencer/muse",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/muse-sequencer/muse/muse.jpg",
+  "date": "2026-12-04T11:48:53Z",
+  "changes": "MusE 4.3.1 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 62298616,
+      "sha256": "73a562bdc26f75b2c4375ee3fa6d6a116c465e02f671877f2771e3ae9d1757b7",
+      "url": "https://github.com/muse-sequencer/muse/releases/download/4.3.1/MusE-4.3.1-x86_64.AppImage",
+      "downloads": 60
+    }
+  ],
+  "verified": true,
+  "downloads": 60
+}
