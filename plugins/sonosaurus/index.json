@@ -41,7 +41,8 @@
             "type": "installer",
             "size": 140693153,
             "sha256": "4ba6eff849973238f45e0a3538b90c9a2d64c0b001d62882d0d337f46e0ddaa9",
-            "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg"
+            "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-mac.dmg",
+            "downloads": 25590
           },
           {
             "systems": [
@@ -61,11 +62,14 @@
             "type": "installer",
             "size": 81195920,
             "sha256": "9790d2dee5aee327dc4dbd69e43567ece833d41645a35f8adb05b3c39243cfd8",
-            "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-win.exe"
+            "url": "https://github.com/sonosaurus/sonobus/releases/download/1.7.2/sonobus-1.7.2-win.exe",
+            "downloads": 22171
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 47761
       }
-    }
+    },
+    "downloads": 47761
   }
 }

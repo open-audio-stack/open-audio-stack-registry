@@ -1,0 +1,96 @@
+{
+  "name": "LMMS",
+  "author": "LMMS",
+  "description": "Cross-platform music production software for making beats, melodies and songs with built-in synths, samplers and effects.",
+  "license": "gpl-2.0",
+  "type": "tool",
+  "tags": [
+    "DAW",
+    "Synth",
+    "Sequencer",
+    "Music Production"
+  ],
+  "url": "https://github.com/LMMS/lmms",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/lmms/lmms/lmms.jpg",
+  "date": "2020-07-04T12:35:12Z",
+  "changes": "LMMS 1.2.2 release.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "archive",
+      "size": 96362536,
+      "sha256": "6cdc45a0699b8cd85295c49bcac03fcce6f3d8ffd7da23d646d0cb4258869b76",
+      "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-linux-x86_64.AppImage",
+      "downloads": 560711
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 39008833,
+      "sha256": "e5aa82086dc67817a763f3e54aa0786cdca590f26981584c07f9ff2ff1fb0503",
+      "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg",
+      "downloads": 233518
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 45684020,
+      "sha256": "bcf9d6693cf4000df4a4c705afb8bbaa30a3caf4e146939c983cc31eecb66eb0",
+      "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.14.dmg",
+      "downloads": 306350
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x32"
+      ],
+      "type": "installer",
+      "size": 33349896,
+      "sha256": "cc701df9fc1b9e9e756d020edc4fcb90de5c28ed1e8229aa561ad4a065cd001b",
+      "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win32.exe",
+      "downloads": 1100764
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "type": "installer",
+      "size": 36829951,
+      "sha256": "5f20af1d782468507417d0785826b1f064fadba88ed1691e2def269922ace56b",
+      "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
+      "downloads": 3658042
+    }
+  ],
+  "verified": true,
+  "downloads": 5859385
+}
