@@ -1,0 +1,76 @@
+name: LoadBox
+author: Hermann
+description: Lightweight stereo Impulse Response and NAM profile loader plugin.
+license: bsd-3-clause
+type: effect
+tags:
+  - Effect
+  - Impulse Response
+  - NAM
+  - Guitar
+  - Cabinet
+url: https://github.com/brummer10/LoadBox
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/brummer10/loadbox/loadbox.jpg
+date: '2026-08-10T13:56:01Z'
+changes: Latest release.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - clap
+    type: archive
+    size: 2479236
+    sha256: f94174582bd5ebe22f0869751f1eefe95947a64c412e35c4bfc9e1d0db04795c
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-clap-linux-x86_64.tar.xz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - clap
+    type: archive
+    size: 3133118
+    sha256: 8ff7563404a0ba9d3923793c27d6b1b5ffff23f315ef741bd089c0979fdd4113
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-clap-win64.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+    type: archive
+    size: 2478032
+    sha256: f6fa3bf73f69021644565a8637b776dfb0ea2f55a958a795ac9c3bf297fa9f4f
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-vst2-linux-x86_64.tar.xz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - dll
+    type: archive
+    size: 3135636
+    sha256: a52d8fafe805576549c8a800f0dd568ff9b3366732a45423b180b56a21638b08
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-vst2-win64.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 2481740
+    sha256: b3315b5d4a2d4916083e0ac32e30831d7fea93dc841bc99a19ce07caf24f1b7a
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-vst3-linux-x86_64.tar.xz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 3136101
+    sha256: 8ec9c98137f30bc9a6a5608caaef3ca570e078b8408f573a7f76d94e65c3265a
+    url: https://github.com/brummer10/LoadBox/releases/download/v0.1.0/LoadBox-v0.1.0-vst3-win64.zip
