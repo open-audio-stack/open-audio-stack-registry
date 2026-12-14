@@ -1,0 +1,42 @@
+{
+  "name": "NoteForge",
+  "author": "big_handfoot",
+  "description": "Real-time auto-tune and a Melodyne-style vocal editor in one plugin. Fix pitch, timing, vibrato and formant on individual notes, or correct live while recording.",
+  "license": "agpl-3.0",
+  "type": "effect",
+  "tags": [
+    "Autotune",
+    "Pitch Correction",
+    "Vocal",
+    "Melodyne",
+    "Formant",
+    "Free"
+  ],
+  "url": "https://github.com/bighandfoot/NoteForge",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/bighandfoot/noteforge/noteforge.jpg",
+  "date": "2026-12-04T17:36:08Z",
+  "changes": "Free auto-tune and pitch correction VST3 for Windows 10/11 (64-bit).",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "win",
+          "min": 10
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 6492951,
+      "sha256": "62e18be14aeba50d3923237aad1043d704e8907debb9a95f21b051659ac4f05b",
+      "url": "https://github.com/bighandfoot/NoteForge/releases/download/v1.1/NoteForge-Windows.zip",
+      "downloads": 60
+    }
+  ],
+  "verified": true,
+  "downloads": 60
+}
