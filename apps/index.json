@@ -33,7 +33,7 @@
             "size": 5911681,
             "sha256": "c01c49d8063965c4c2dea8324468336768f5c9139e0b1caebde14c2400b55352",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Linux.zip",
-            "downloads": 126221
+            "downloads": 126233
           },
           {
             "systems": [
@@ -49,7 +49,7 @@
             "size": 9202795,
             "sha256": "3c4c533bda0c5059eea3ddaea752d757ee2025041f0f47e6bcb0e87f6082b29f",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip",
-            "downloads": 207350
+            "downloads": 207356
           },
           {
             "systems": [
@@ -65,14 +65,14 @@
             "size": 2408590,
             "sha256": "c08e61ce3b96db41636f8ec7e76f4c7e2c13ebdac7fa1b5a1f52b4f32ec715ab",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Windows.zip",
-            "downloads": 307309
+            "downloads": 307324
           }
         ],
         "verified": true,
-        "downloads": 640880
+        "downloads": 640913
       }
     },
-    "downloads": 640880
+    "downloads": 640913
   },
   "tildearrow/furnace": {
     "slug": "tildearrow/furnace",
@@ -364,8 +364,126 @@
   },
   "stemdeckapp/stemdeck": {
     "slug": "stemdeckapp/stemdeck",
-    "version": "0.14.0",
+    "version": "0.22.3",
     "versions": {
+      "0.22.3": {
+        "name": "StemDeck",
+        "author": "StemDeck",
+        "description": "Free, local stem separation for musicians and producers. Splits audio into up to six stems (vocals, drums, bass, guitar, piano, other) using Demucs, with a DAW-style multitrack mixer for playback, muting, soloing, looping, and exporting.",
+        "license": "apache-2.0",
+        "type": "tool",
+        "tags": [
+          "Stem Separation",
+          "Demucs",
+          "Mixer",
+          "Waveform Editor",
+          "Local"
+        ],
+        "url": "https://github.com/stemdeckapp/stemdeck",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/stemdeckapp/stemdeck/stemdeck.jpg",
+        "date": "2026-12-12T13:04:33Z",
+        "changes": "Fixes the Choose folder button for the MuScriptor weights folder in the desktop app.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 419972848,
+            "sha256": "a53cb8421516889da0c730e041423c1a00c436e2d1ed204825bfd0740927f7db",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.NVIDIA.tar.gz",
+            "open": "StemDeck",
+            "downloads": 58
+          },
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 419865588,
+            "sha256": "dd40882d0f60bb9fb294e1aa9609935cb655b0693a8f8446545a5bd967ab2975",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.tar.gz",
+            "open": "StemDeck",
+            "downloads": 66
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64"
+            ],
+            "type": "installer",
+            "size": 9287150,
+            "sha256": "f1c46c648069308bd744c34a193e8ddf5480ccef1895488e05cd74f40c955a2b",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-arm64.dmg",
+            "open": "StemDeck.app",
+            "downloads": 134
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "installer",
+            "size": 9835170,
+            "sha256": "d8eb2e2a92bbb105d02fc9b438688b9db1469551a95610f91ba738c1ed51b463",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-x64.dmg",
+            "open": "StemDeck.app",
+            "downloads": 66
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 310199098,
+            "sha256": "c9a814636c83c5702f4c399c953cba5002f02bf529dc9500055801f8a8f79cae",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.NVIDIA.zip",
+            "open": "StemDeck.exe",
+            "downloads": 513
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "type": "archive",
+            "size": 310201170,
+            "sha256": "f749a675d441ce65c3456d166a26115396550bebd0f6ec8a0ebf4e4c09bcc4f3",
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.zip",
+            "open": "StemDeck.exe",
+            "downloads": 359
+          }
+        ],
+        "verified": true,
+        "downloads": 1196
+      },
       "0.14.0": {
         "name": "StemDeck",
         "author": "StemDeck",
@@ -485,7 +603,7 @@
         "downloads": 956
       }
     },
-    "downloads": 956
+    "downloads": 2152
   },
   "steinberg/validator": {
     "slug": "steinberg/validator",
@@ -928,14 +1046,14 @@
             "size": 1804580,
             "sha256": "9ed481c2cc144b4cbf429d10bb9010d56910b31cb719b620c195382b99142661",
             "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-x86_64.zip",
-            "downloads": 968
+            "downloads": 971
           }
         ],
         "verified": true,
-        "downloads": 2113
+        "downloads": 2116
       }
     },
-    "downloads": 2113
+    "downloads": 2116
   },
   "saivert/pwvucontrol": {
     "slug": "saivert/pwvucontrol",
@@ -1147,7 +1265,7 @@
             "size": 27877081,
             "sha256": "4601e7f4e4c03e59a4c5b5000216ef3add3e808799cfccd95e14e83ea4611081",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-aarch64-apple-darwin",
-            "downloads": 47071
+            "downloads": 47072
           },
           {
             "systems": [
@@ -1211,7 +1329,7 @@
             "size": 26912256,
             "sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-pc-windows-msvc.exe",
-            "downloads": 80596
+            "downloads": 80602
           },
           {
             "systems": [
@@ -1227,14 +1345,14 @@
             "size": 36417296,
             "sha256": "70775e251eee44c0f2451a1e833326cf8bcbbe304d3e7cd12851e6fce72ef7da",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl",
-            "downloads": 190789
+            "downloads": 190792
           }
         ],
         "verified": true,
-        "downloads": 338714
+        "downloads": 338724
       }
     },
-    "downloads": 338714
+    "downloads": 338724
   },
   "pkunk/pwrate": {
     "slug": "pkunk/pwrate",
@@ -1371,7 +1489,7 @@
             "size": 106080776,
             "sha256": "f011ee8bed170999bd39f8bcac06a24247451bc49da27c9a31a0f57164d2d005",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-arm64.AppImage",
-            "downloads": 1129
+            "downloads": 1130
           },
           {
             "systems": [
@@ -1386,7 +1504,7 @@
             "size": 117138436,
             "sha256": "dcafa48b309760a6ec4f1d43b1fd3ac1d06493a77265ea9b4d27d390f43581cf",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-arm64.tar.gz",
-            "downloads": 1154
+            "downloads": 1155
           },
           {
             "systems": [
@@ -1416,7 +1534,7 @@
             "size": 328383214,
             "sha256": "c119a33e822b49c64d39b0e17a992df17f216ab42fb14c15b0bb2b1d9005a849",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-x64.tar.gz",
-            "downloads": 8460
+            "downloads": 8465
           },
           {
             "systems": [
@@ -1431,7 +1549,7 @@
             "size": 128926511,
             "sha256": "38017f593a4438d2e003b04d86a3b06d32de71039b6a3405189bc5de395a7307",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-osx-arm64.dmg",
-            "downloads": 11187
+            "downloads": 11189
           },
           {
             "systems": [
@@ -1446,7 +1564,7 @@
             "size": 166095680,
             "sha256": "56121eb8e183e17f5c9654c9019305ea09972f52eca5cb69986bdf104864b027",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-arm64.exe",
-            "downloads": 2489
+            "downloads": 2490
           },
           {
             "systems": [
@@ -1461,7 +1579,7 @@
             "size": 162513672,
             "sha256": "19874acaf54dfcfb06d8e49d8a9e81188cfd8ddf3cb160ff1b24afec8eeedb55",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-arm64.zip",
-            "downloads": 1529
+            "downloads": 1530
           },
           {
             "systems": [
@@ -1476,7 +1594,7 @@
             "size": 171891718,
             "sha256": "bac4f7dd5857b8bc722e85909f539d9230d2d1d1bb749a6ac776008cc44cc616",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.exe",
-            "downloads": 75545
+            "downloads": 75561
           },
           {
             "systems": [
@@ -1491,14 +1609,14 @@
             "size": 168465334,
             "sha256": "475c577f8f42061abc8eef0d6648d772bef87fecd1e81cbf4e82e8a651669c56",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.zip",
-            "downloads": 49940
+            "downloads": 49951
           }
         ],
         "verified": true,
-        "downloads": 154620
+        "downloads": 154658
       }
     },
-    "downloads": 154620
+    "downloads": 154658
   },
   "openavproductions/openav-luppp": {
     "slug": "openavproductions/openav-luppp",
@@ -1738,7 +1856,7 @@
             "size": 192752120,
             "sha256": "afd44bd4917225b6ec6e7030ed2e9085250ac5f33e5ff617d7f9cdab7b4d5979",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.AppImage",
-            "downloads": 10045
+            "downloads": 10052
           },
           {
             "systems": [
@@ -1753,7 +1871,7 @@
             "size": 134897664,
             "sha256": "1c0e0b3d25c5ca67aaffef0e6930a04c52e1e2c75c94170902bcff8b33c12dad",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
-            "downloads": 93320
+            "downloads": 93434
           },
           {
             "systems": [
@@ -1784,14 +1902,14 @@
             "size": 207020503,
             "sha256": "9d6f24d9cdf7293a1c6e9c5486e8f281ea18c91bf6794c48bc20ded255e63207",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124.dmg",
-            "downloads": 72562
+            "downloads": 72646
           }
         ],
         "verified": true,
-        "downloads": 177545
+        "downloads": 177750
       }
     },
-    "downloads": 177545
+    "downloads": 177750
   },
   "muse-sequencer/muse": {
     "slug": "muse-sequencer/muse",
@@ -2288,7 +2406,7 @@
             "size": 96362536,
             "sha256": "6cdc45a0699b8cd85295c49bcac03fcce6f3d8ffd7da23d646d0cb4258869b76",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-linux-x86_64.AppImage",
-            "downloads": 561748
+            "downloads": 561749
           },
           {
             "systems": [
@@ -2303,7 +2421,7 @@
             "size": 39008833,
             "sha256": "e5aa82086dc67817a763f3e54aa0786cdca590f26981584c07f9ff2ff1fb0503",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg",
-            "downloads": 233826
+            "downloads": 233827
           },
           {
             "systems": [
@@ -2318,7 +2436,7 @@
             "size": 45684020,
             "sha256": "bcf9d6693cf4000df4a4c705afb8bbaa30a3caf4e146939c983cc31eecb66eb0",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.14.dmg",
-            "downloads": 306764
+            "downloads": 306766
           },
           {
             "systems": [
@@ -2333,7 +2451,7 @@
             "size": 33349896,
             "sha256": "cc701df9fc1b9e9e756d020edc4fcb90de5c28ed1e8229aa561ad4a065cd001b",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win32.exe",
-            "downloads": 1101837
+            "downloads": 1101838
           },
           {
             "systems": [
@@ -2348,14 +2466,14 @@
             "size": 36829951,
             "sha256": "5f20af1d782468507417d0785826b1f064fadba88ed1691e2def269922ace56b",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
-            "downloads": 3664190
+            "downloads": 3664202
           }
         ],
         "verified": true,
-        "downloads": 5868365
+        "downloads": 5868382
       }
     },
-    "downloads": 5868365
+    "downloads": 5868382
   },
   "lemonxah/zestbay": {
     "slug": "lemonxah/zestbay",
@@ -2995,14 +3113,14 @@
             "size": 34677134,
             "sha256": "21fcd21ebb45066ec8761548334e89eefbfcca3a1bf753660cad9c238be888f9",
             "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_windows.zip",
-            "downloads": 9518
+            "downloads": 9519
           }
         ],
         "verified": true,
-        "downloads": 17796
+        "downloads": 17797
       }
     },
-    "downloads": 17796
+    "downloads": 17797
   },
   "hydrogen-music/hydrogen": {
     "slug": "hydrogen-music/hydrogen",
@@ -3260,7 +3378,7 @@
             "size": 3010119,
             "sha256": "04388dfbf0999732c51a972fa7c3dc7fa17437333124af7918022445c459851a",
             "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pipewire-amd64.tar.gz",
-            "downloads": 984
+            "downloads": 986
           },
           {
             "systems": [
@@ -3354,10 +3472,10 @@
           }
         ],
         "verified": true,
-        "downloads": 26127
+        "downloads": 26129
       }
     },
-    "downloads": 26127
+    "downloads": 26129
   },
   "helio-fm/helio-sequencer": {
     "slug": "helio-fm/helio-sequencer",
@@ -3595,7 +3713,7 @@
             "size": 38842927,
             "sha256": "24e269c7cf98cfcc6952a8983e32f049d0e4a135d5ed189b6d6cfe127395ad55",
             "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7.dmg",
-            "downloads": 67
+            "downloads": 68
           },
           {
             "systems": [
@@ -3613,7 +3731,7 @@
             "size": 356048,
             "sha256": "9ea55edfe6e7ba6ec065c325b8b1abed4266f0b7e2283716c7e1a1ccaa9462f6",
             "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_amd64.deb",
-            "downloads": 41
+            "downloads": 42
           },
           {
             "systems": [
@@ -3631,14 +3749,14 @@
             "size": 71780868,
             "sha256": "04984b15ad88925812ae77bdff203098fcec6cea3c5c0eddfb57790c972c977d",
             "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_win64.exe",
-            "downloads": 279
+            "downloads": 281
           }
         ],
         "verified": true,
-        "downloads": 387
+        "downloads": 391
       }
     },
-    "downloads": 387
+    "downloads": 391
   },
   "gbevin/sendmidi": {
     "slug": "gbevin/sendmidi",
@@ -4178,7 +4296,7 @@
             "size": 140345634,
             "sha256": "1811b32438d907b122a216aaec97afd675e3af2cdb0ca4f9b91c5882c7b2b721",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-osx-arm64.dmg",
-            "downloads": 11193
+            "downloads": 11195
           },
           {
             "systems": [
@@ -4194,7 +4312,7 @@
             "size": 136542181,
             "sha256": "0146729ab3db849e1bb931e95e6a9754d9a1ccf0566d45fcfc3db14661e45efa",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-osx-x64.dmg",
-            "downloads": 1325
+            "downloads": 1326
           },
           {
             "systems": [
@@ -4214,7 +4332,7 @@
           }
         ],
         "verified": true,
-        "downloads": 14488
+        "downloads": 14491
       },
       "1.33.1": {
         "name": "OwlPlug",
@@ -4316,7 +4434,7 @@
         "downloads": 2549
       }
     },
-    "downloads": 17037
+    "downloads": 17040
   },
   "dimtpap/coppwr": {
     "slug": "dimtpap/coppwr",
@@ -5517,7 +5635,7 @@
             "size": 70670856,
             "sha256": "88b1e16dd40a5b7d36bec5789b03f66bda34a7b964e19f338951bf6034d9db9c",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage",
-            "downloads": 6815
+            "downloads": 6816
           },
           {
             "systems": [
@@ -5532,7 +5650,7 @@
             "size": 73726456,
             "sha256": "a5f8787aa13cdb500a60fc013403b986776876b960cca962bc6e7fff066172f3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage",
-            "downloads": 65239
+            "downloads": 65243
           },
           {
             "systems": [
@@ -5547,7 +5665,7 @@
             "size": 50030766,
             "sha256": "fd462da6204cbf9758b44c7ce1c29d5fe5cab4f31ba308d33c125f1b170401c3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg",
-            "downloads": 358139
+            "downloads": 358237
           },
           {
             "systems": [
@@ -5563,7 +5681,7 @@
             "size": 91997209,
             "sha256": "73f1090b7dde6ff181c994af50dd927ea118cf9525b129133a2ae82e79a506a3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg",
-            "downloads": 428161
+            "downloads": 428212
           },
           {
             "systems": [
@@ -5578,7 +5696,7 @@
             "size": 54394541,
             "sha256": "4bf24e9f68e4af31dc47a6b1d02a44a74b537bdb88298d3bc14be55fb1fe6e58",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg",
-            "downloads": 75076
+            "downloads": 75093
           },
           {
             "systems": [
@@ -5593,7 +5711,7 @@
             "size": 32843241,
             "sha256": "2408c78a2784216af610afd3cd7ce70c6acc107ab08d2e7a5ab744ff4a4d40ae",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.7z",
-            "downloads": 11483
+            "downloads": 11484
           },
           {
             "systems": [
@@ -5608,7 +5726,7 @@
             "size": 38240256,
             "sha256": "78a11f84f3f28be7dee932f99a2da2f6a8ecb60ac1ee8fe2ff3c85f0f6a5a9d8",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
-            "downloads": 35475
+            "downloads": 35480
           },
           {
             "systems": [
@@ -5623,7 +5741,7 @@
             "size": 44336109,
             "sha256": "6f375602254672b4f0db959e8b1e6fd46a97462aeab85b7ff21e1e9d9a54c5b3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.7z",
-            "downloads": 60706
+            "downloads": 60716
           },
           {
             "systems": [
@@ -5638,15 +5756,15 @@
             "size": 49823744,
             "sha256": "ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
-            "downloads": 1090341
+            "downloads": 1090562
           }
         ],
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
         "verified": true,
-        "downloads": 2131435
+        "downloads": 2131843
       }
     },
-    "downloads": 2131435
+    "downloads": 2131843
   },
   "anjok07/ultimatevocalremovergui": {
     "slug": "anjok07/ultimatevocalremovergui",
@@ -5682,7 +5800,7 @@
             "size": 483753929,
             "sha256": "3b3d925c0af0a3a72e44629db137240f4d22ac1e8b3156599c36164fffe55249",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg",
-            "downloads": 665002
+            "downloads": 665004
           },
           {
             "systems": [
@@ -5728,7 +5846,7 @@
             "size": 1693745585,
             "sha256": "3516daea39ccb9fead27e8ba5879375a08b20a428264a7c1be6db1be7765b0fe",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_v5.6.0_setup.exe",
-            "downloads": 3883157
+            "downloads": 3883160
           },
           {
             "systems": [
@@ -5747,10 +5865,10 @@
           }
         ],
         "verified": true,
-        "downloads": 5001154
+        "downloads": 5001159
       }
     },
-    "downloads": 5001154
+    "downloads": 5001159
   },
   "alemidev/scope-tui": {
     "slug": "alemidev/scope-tui",

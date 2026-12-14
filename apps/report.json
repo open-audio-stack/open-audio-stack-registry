@@ -74,6 +74,18 @@
     }
   },
   "stemdeckapp/stemdeck": {
+    "0.22.3": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        }
+      ]
+    },
     "0.14.0": {
       "recs": [
         {
