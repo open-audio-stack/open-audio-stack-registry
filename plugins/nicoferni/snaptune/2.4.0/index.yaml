@@ -1,0 +1,88 @@
+name: SnapTune
+author: Nicolas Fernandez
+description: Real-time pitch correction (autotune) for vocals. Runs from a hard-tune snap to natural correction, with a formant-preserving Studio mode and a 2.7 ms Live mode for tracking.
+license: agpl-3.0
+type: effect
+tags:
+  - Autotune
+  - Pitch Correction
+  - Vocal
+  - Formant
+  - Free
+url: https://github.com/NicoFerni/snaptune
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/nicoferni/snaptune/snaptune.jpg
+date: '2026-11-18T13:02:50Z'
+changes: Adds key detection, cleaner hard tune and a Linux arm64 build.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 12559154
+    sha256: 1b7c04283e5e8228fd31098695397ff71ef8dbfd4b7f0776fc79b216bac805ca
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Linux-arm64.tar.gz
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 12646938
+    sha256: 609e0b525538b93d8a79bbaf9a469516a6a8e53edeb4324fd7ac2c00520fee5c
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Linux.tar.gz
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - app
+    type: installer
+    size: 17783801
+    sha256: d10ff86d4638e08c4d373c4256c43414b097691c4e92eecd16f729840ad18682
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.pkg
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - app
+    type: archive
+    size: 17792052
+    sha256: 5970fd1b050ac88c1edc9f74780ab3631e3fb5bd7d53f07a8f0dbe3b5973c84f
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-macOS.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - exe
+    type: installer
+    size: 8521042
+    sha256: 6cc38c31e85ca3acd98b42274f8768d213e2ff7619537f90a84460de7aa37ee7
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Windows-Setup.exe
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - exe
+    type: archive
+    size: 8823780
+    sha256: 57cb962fa66476f64dabd03016b7617d6ae35707c081f3c8091661bbf59e3791
+    url: https://github.com/NicoFerni/snaptune/releases/download/v2.4.0/SnapTune-2.4.0-Windows.zip
