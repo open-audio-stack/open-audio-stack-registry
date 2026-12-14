@@ -1,0 +1,67 @@
+name: Stereo Route
+author: Robin Gareus
+description: Stereo routing plugin for swapping, mixing and routing the left and right channels.
+license: gpl-2.0
+type: effect
+tags:
+  - Effect
+  - Stereo
+  - Routing
+  - Utility
+url: https://github.com/x42/stereoroute.lv2
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/x42/stereoroute.lv2/stereoroute.lv2.jpg
+date: '2015-07-12T20:31:34Z'
+changes: Initial relase
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x32
+    contains:
+      - lv2
+    type: archive
+    size: 3222
+    sha256: 198f51afca15460218892bc0a9bee854b444a853b7cc6faf0c2505532e3744f0
+    url: https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-linux-i386.tar.gz
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - lv2
+    type: archive
+    size: 3382
+    sha256: 3162b7603c066b30a8061629b7695d62160bd6f599a587f366d36e32b7a65937
+    url: https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-linux-x86_64.tar.gz
+  - systems:
+      - type: mac
+    architectures:
+      - x64
+    contains:
+      - lv2
+      - app
+    type: installer
+    size: 121016
+    sha256: 36e0c6d18eb2af433175e0b512e1b7f8b49e6639b16264ed3d99f93ec4824a0d
+    url: https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-OSX.dmg
+  - systems:
+      - type: win
+    architectures:
+      - x32
+    contains:
+      - lv2
+    type: installer
+    size: 108041
+    sha256: 2ede60094ca73b7cb19282e0aa019d7b448f6500bd337a001c4c1600057a2279
+    url: https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-w32-Setup.exe
+  - systems:
+      - type: win
+    architectures:
+      - x32
+      - x64
+    contains:
+      - lv2
+    type: installer
+    size: 109017
+    sha256: 6abd6f1d075d8de57531c1c201ba69c5c0ca875c0915a6fcfd28994af9f85182
+    url: https://github.com/x42/stereoroute.lv2/releases/download/v0.1.0/x42-stereoroute-v0.1.0-w64-Setup.exe
