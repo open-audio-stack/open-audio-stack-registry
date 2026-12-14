@@ -1,0 +1,40 @@
+name: Nrum Seq
+author: nKira / feN
+description: Algorithmic percussion MIDI sequencer (CLAP/VST3) with 40 generative modes across rhythm, stochastic, chaos/physics, fractal, cellular, geometric, number theory and music theory.
+license: gpl-3.0
+type: generator
+tags:
+  - Sequencer
+  - MIDI
+  - Drums
+  - Generative Music
+  - Algorithmic Composition
+  - Cellular Automata
+  - Fractal
+url: https://github.com/ccne4mocc/nrum-seq
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ccne4mocc/nrum-seq/nrum-seq.jpg
+date: '2026-11-30T00:28:00Z'
+changes: 'Auto regeneration stays off while the base interval is 0; settings written atomically.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 9520056
+    sha256: 6b0682a9abf91ab1def91df8d8ad78e779da6e6689befeafa94db2672281eeb0
+    url: https://github.com/ccne4mocc/nrum-seq/releases/download/v1.0.7/nrum-seq-v1.0.7-linux-x86_64.tar.gz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 9520874
+    sha256: 2e382511f7acf95bd7cbd9a502768727a1de4bc2d5c9d33199ce2c00aa821858
+    url: https://github.com/ccne4mocc/nrum-seq/releases/download/v1.0.7/nrum-seq-v1.0.7-windows-x86_64.zip
