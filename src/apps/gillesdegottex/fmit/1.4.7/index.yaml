@@ -1,0 +1,45 @@
+name: FMIT
+author: Gilles Degottex
+description: 'Free Music Instrument Tuner. Shows the pitch of a played note in real time, with tuning error, spectrum and scope views for tuning instruments and checking intonation.'
+license: gpl-2.0
+type: tool
+tags:
+  - Tuner
+  - Instrument Tuner
+  - Pitch Detection
+  - Analyzer
+url: https://github.com/gillesdegottex/fmit
+image: https://open-audio-stack.github.io/open-audio-stack-registry/apps/gillesdegottex/fmit/fmit.jpg
+date: '2026-11-19T17:23:04Z'
+changes: 'Modernized Linux packaging metadata: AppStream metadata is installed in the new standard location.'
+files:
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+    contains:
+      - app
+    type: installer
+    size: 38842927
+    sha256: 24e269c7cf98cfcc6952a8983e32f049d0e4a135d5ed189b6d6cfe127395ad55
+    url: https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7.dmg
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - elf
+    type: installer
+    size: 356048
+    sha256: 9ea55edfe6e7ba6ec065c325b8b1abed4266f0b7e2283716c7e1a1ccaa9462f6
+    url: https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_amd64.deb
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - exe
+    type: installer
+    size: 71780868
+    sha256: 04984b15ad88925812ae77bdff203098fcec6cea3c5c0eddfb57790c972c977d
+    url: https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_win64.exe
