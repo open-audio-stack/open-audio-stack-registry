@@ -8,7 +8,7 @@
         "author": "Tracktion",
         "description": "Cross-platform plugin validation tool for VST, VST3, AU and AAX formats",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "validator",
         "tags": [
           "CLI",
           "Plugin",
@@ -33,7 +33,7 @@
             "size": 5911681,
             "sha256": "c01c49d8063965c4c2dea8324468336768f5c9139e0b1caebde14c2400b55352",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Linux.zip",
-            "downloads": 126233
+            "downloads": 126289
           },
           {
             "systems": [
@@ -49,7 +49,7 @@
             "size": 9202795,
             "sha256": "3c4c533bda0c5059eea3ddaea752d757ee2025041f0f47e6bcb0e87f6082b29f",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip",
-            "downloads": 207362
+            "downloads": 207407
           },
           {
             "systems": [
@@ -65,14 +65,14 @@
             "size": 2408590,
             "sha256": "c08e61ce3b96db41636f8ec7e76f4c7e2c13ebdac7fa1b5a1f52b4f32ec715ab",
             "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_Windows.zip",
-            "downloads": 307337
+            "downloads": 307427
           }
         ],
         "verified": true,
-        "downloads": 640932
+        "downloads": 641123
       }
     },
-    "downloads": 640932
+    "downloads": 641123
   },
   "tildearrow/furnace": {
     "slug": "tildearrow/furnace",
@@ -83,7 +83,7 @@
         "author": "tildearrow",
         "description": "Multi-system chiptune tracker compatible with DefleMask modules.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "Chiptune",
@@ -138,7 +138,7 @@
             "size": 37610122,
             "sha256": "298a4e30bbdfe5ad88ed7f3bd90bd657a3f0b2e6e7dfc2091663dda71424d555",
             "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-linux-x86_64.tar.gz",
-            "downloads": 8770
+            "downloads": 8772
           },
           {
             "systems": [
@@ -183,7 +183,7 @@
             "size": 35515017,
             "sha256": "8ebf60a773f73c9b56030cc4c7ae8add0e1fc1eedf92032202e9c96b91c85a0a",
             "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win32-XP-ONLY.zip",
-            "downloads": 959
+            "downloads": 960
           },
           {
             "systems": [
@@ -213,7 +213,7 @@
             "size": 36033773,
             "sha256": "2e2e6c9724a99355a40529f82f99a8602f8a808487e6ba31e30e3a77a59db369",
             "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win64-console.zip",
-            "downloads": 1900
+            "downloads": 1902
           },
           {
             "systems": [
@@ -228,7 +228,7 @@
             "size": 36138576,
             "sha256": "040c30cb522c9446d76bf2f17995c8ad3f21b34e4984b4cca6db8e2a9bf0fd87",
             "url": "https://github.com/tildearrow/furnace/releases/download/v0.6.8.3/furnace-0.6.8.3-win64.zip",
-            "downloads": 41510
+            "downloads": 41515
           },
           {
             "systems": [
@@ -247,10 +247,10 @@
           }
         ],
         "verified": true,
-        "downloads": 71083
+        "downloads": 71093
       }
     },
-    "downloads": 71083
+    "downloads": 71093
   },
   "tenacityteam/tenacity": {
     "slug": "tenacityteam/tenacity",
@@ -261,7 +261,7 @@
         "author": "Tenacity Team",
         "description": "Easy-to-use, privacy-friendly, FLOSS, cross-platform multi-track audio editor for Windows, macOS, Linux and other operating systems. A fork of Audacity.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Audio Editor",
           "Multitrack",
@@ -398,7 +398,7 @@
             "sha256": "a53cb8421516889da0c730e041423c1a00c436e2d1ed204825bfd0740927f7db",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.NVIDIA.tar.gz",
             "open": "StemDeck",
-            "downloads": 58
+            "downloads": 61
           },
           {
             "systems": [
@@ -414,7 +414,7 @@
             "sha256": "dd40882d0f60bb9fb294e1aa9609935cb655b0693a8f8446545a5bd967ab2975",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.tar.gz",
             "open": "StemDeck",
-            "downloads": 66
+            "downloads": 69
           },
           {
             "systems": [
@@ -430,7 +430,7 @@
             "sha256": "f1c46c648069308bd744c34a193e8ddf5480ccef1895488e05cd74f40c955a2b",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-arm64.dmg",
             "open": "StemDeck.app",
-            "downloads": 134
+            "downloads": 138
           },
           {
             "systems": [
@@ -446,7 +446,7 @@
             "sha256": "d8eb2e2a92bbb105d02fc9b438688b9db1469551a95610f91ba738c1ed51b463",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-x64.dmg",
             "open": "StemDeck.app",
-            "downloads": 67
+            "downloads": 70
           },
           {
             "systems": [
@@ -462,7 +462,7 @@
             "sha256": "c9a814636c83c5702f4c399c953cba5002f02bf529dc9500055801f8a8f79cae",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.NVIDIA.zip",
             "open": "StemDeck.exe",
-            "downloads": 523
+            "downloads": 561
           },
           {
             "systems": [
@@ -478,11 +478,11 @@
             "sha256": "f749a675d441ce65c3456d166a26115396550bebd0f6ec8a0ebf4e4c09bcc4f3",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.zip",
             "open": "StemDeck.exe",
-            "downloads": 359
+            "downloads": 369
           }
         ],
         "verified": true,
-        "downloads": 1207
+        "downloads": 1268
       },
       "0.14.0": {
         "name": "StemDeck",
@@ -603,7 +603,7 @@
         "downloads": 956
       }
     },
-    "downloads": 2163
+    "downloads": 2224
   },
   "steinberg/validator": {
     "slug": "steinberg/validator",
@@ -614,7 +614,7 @@
         "author": "Steinberg",
         "description": "Official VST3 plugin validation tool included in the VST3 SDK",
         "license": "mit",
-        "type": "tool",
+        "type": "validator",
         "tags": [
           "CLI",
           "Plugin",
@@ -689,7 +689,7 @@
         "author": "Stargate DAW",
         "description": "Digital audio workstation with a sequencer, built-in instrument and effect plugins, and a wave editor.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "DAW",
           "Sequencer",
@@ -960,7 +960,7 @@
         "author": "Schism Tracker",
         "description": "Oldschool sample-based music tracker that reimplements Impulse Tracker.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "Impulse Tracker",
@@ -1046,14 +1046,14 @@
             "size": 1804580,
             "sha256": "9ed481c2cc144b4cbf429d10bb9010d56910b31cb719b620c195382b99142661",
             "url": "https://github.com/schismtracker/schismtracker/releases/download/20261102/schismtracker-20261102-windows-x86_64.zip",
-            "downloads": 971
+            "downloads": 972
           }
         ],
         "verified": true,
-        "downloads": 2116
+        "downloads": 2117
       }
     },
-    "downloads": 2116
+    "downloads": 2117
   },
   "saivert/pwvucontrol": {
     "slug": "saivert/pwvucontrol",
@@ -1107,7 +1107,7 @@
         "author": "Rob Clouth",
         "description": "Sound design tool where you paint sounds or effects directly into a spectrogram.",
         "license": "agpl-3.0",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Sound Design",
           "Spectrogram",
@@ -1265,7 +1265,7 @@
             "size": 27877081,
             "sha256": "4601e7f4e4c03e59a4c5b5000216ef3add3e808799cfccd95e14e83ea4611081",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-aarch64-apple-darwin",
-            "downloads": 47076
+            "downloads": 47109
           },
           {
             "systems": [
@@ -1281,7 +1281,7 @@
             "size": 39238496,
             "sha256": "14e02a1c0028f3ca0bdf83b62b3336e56ba0556894ef295a95e8573f06557166",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-aarch64-unknown-linux-gnu",
-            "downloads": 14278
+            "downloads": 14282
           },
           {
             "systems": [
@@ -1329,7 +1329,7 @@
             "size": 26912256,
             "sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-pc-windows-msvc.exe",
-            "downloads": 80609
+            "downloads": 80649
           },
           {
             "systems": [
@@ -1345,14 +1345,14 @@
             "size": 36417296,
             "sha256": "70775e251eee44c0f2451a1e833326cf8bcbbe304d3e7cd12851e6fce72ef7da",
             "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-unknown-linux-musl",
-            "downloads": 190805
+            "downloads": 190896
           }
         ],
         "verified": true,
-        "downloads": 338750
+        "downloads": 338918
       }
     },
-    "downloads": 338750
+    "downloads": 338918
   },
   "pkunk/pwrate": {
     "slug": "pkunk/pwrate",
@@ -1464,7 +1464,7 @@
         "author": "OpenUtau",
         "description": "Open singing voice synthesis editor, a modern successor to UTAU.",
         "license": "mit",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Singing Synthesis",
           "Vocal",
@@ -1489,7 +1489,7 @@
             "size": 106080776,
             "sha256": "f011ee8bed170999bd39f8bcac06a24247451bc49da27c9a31a0f57164d2d005",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-arm64.AppImage",
-            "downloads": 1130
+            "downloads": 1131
           },
           {
             "systems": [
@@ -1504,7 +1504,7 @@
             "size": 117138436,
             "sha256": "dcafa48b309760a6ec4f1d43b1fd3ac1d06493a77265ea9b4d27d390f43581cf",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-arm64.tar.gz",
-            "downloads": 1155
+            "downloads": 1156
           },
           {
             "systems": [
@@ -1519,7 +1519,7 @@
             "size": 297150968,
             "sha256": "631abab283b7d003fa432c4515658033a117607480cedcfdbeb56fc5ca6bc319",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-x64.AppImage",
-            "downloads": 3187
+            "downloads": 3191
           },
           {
             "systems": [
@@ -1534,7 +1534,7 @@
             "size": 328383214,
             "sha256": "c119a33e822b49c64d39b0e17a992df17f216ab42fb14c15b0bb2b1d9005a849",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-linux-x64.tar.gz",
-            "downloads": 8467
+            "downloads": 8470
           },
           {
             "systems": [
@@ -1549,7 +1549,7 @@
             "size": 128926511,
             "sha256": "38017f593a4438d2e003b04d86a3b06d32de71039b6a3405189bc5de395a7307",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-osx-arm64.dmg",
-            "downloads": 11189
+            "downloads": 11200
           },
           {
             "systems": [
@@ -1564,7 +1564,7 @@
             "size": 166095680,
             "sha256": "56121eb8e183e17f5c9654c9019305ea09972f52eca5cb69986bdf104864b027",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-arm64.exe",
-            "downloads": 2490
+            "downloads": 2491
           },
           {
             "systems": [
@@ -1594,7 +1594,7 @@
             "size": 171891718,
             "sha256": "bac4f7dd5857b8bc722e85909f539d9230d2d1d1bb749a6ac776008cc44cc616",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.exe",
-            "downloads": 75561
+            "downloads": 75610
           },
           {
             "systems": [
@@ -1609,14 +1609,14 @@
             "size": 168465334,
             "sha256": "475c577f8f42061abc8eef0d6648d772bef87fecd1e81cbf4e82e8a651669c56",
             "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.zip",
-            "downloads": 49951
+            "downloads": 49968
           }
         ],
         "verified": true,
-        "downloads": 154660
+        "downloads": 154747
       }
     },
-    "downloads": 154660
+    "downloads": 154747
   },
   "openavproductions/openav-luppp": {
     "slug": "openavproductions/openav-luppp",
@@ -1627,7 +1627,7 @@
         "author": "OpenAV",
         "description": "Live performance looping tool created by OpenAV Productions.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Looper",
           "Live Performance",
@@ -1816,7 +1816,7 @@
         "author": "MuseScore",
         "description": "Free music notation software for writing, playing back and printing sheet music.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Notation",
           "Sheet Music",
@@ -1841,7 +1841,7 @@
             "size": 188664328,
             "sha256": "384b02f16147eb1dcdf7f75fd41f6dbee8faaa1cd7aa0d2b9e396e1b6b204eba",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-aarch64.AppImage",
-            "downloads": 632
+            "downloads": 635
           },
           {
             "systems": [
@@ -1856,7 +1856,7 @@
             "size": 192752120,
             "sha256": "afd44bd4917225b6ec6e7030ed2e9085250ac5f33e5ff617d7f9cdab7b4d5979",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.AppImage",
-            "downloads": 10052
+            "downloads": 10079
           },
           {
             "systems": [
@@ -1871,7 +1871,7 @@
             "size": 134897664,
             "sha256": "1c0e0b3d25c5ca67aaffef0e6930a04c52e1e2c75c94170902bcff8b33c12dad",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
-            "downloads": 93434
+            "downloads": 93816
           },
           {
             "systems": [
@@ -1886,7 +1886,7 @@
             "size": 120264376,
             "sha256": "1dde31d45c4cd4322cc51314260dbcfb8399f5ec0a33d02b517b1d54b519515b",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.paf.exe",
-            "downloads": 986
+            "downloads": 990
           },
           {
             "systems": [
@@ -1902,14 +1902,14 @@
             "size": 207020503,
             "sha256": "9d6f24d9cdf7293a1c6e9c5486e8f281ea18c91bf6794c48bc20ded255e63207",
             "url": "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124.dmg",
-            "downloads": 72646
+            "downloads": 72948
           }
         ],
         "verified": true,
-        "downloads": 177750
+        "downloads": 178468
       }
     },
-    "downloads": 177750
+    "downloads": 178468
   },
   "muse-sequencer/muse": {
     "slug": "muse-sequencer/muse",
@@ -1920,7 +1920,7 @@
         "author": "MusE",
         "description": "Digital audio workstation with support for both audio and MIDI.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "DAW",
           "MIDI",
@@ -1963,7 +1963,7 @@
         "author": "Monocasual Laboratories",
         "description": "A minimalistic, hardcore loop machine and sample player for DJs, live performers and electronic musicians, with MIDI sequencing and VST hosting.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Loop Machine",
           "Sample Player",
@@ -1989,7 +1989,7 @@
             "size": 8539302,
             "sha256": "c9a6469e888432e2844bc6c90637eb8c58f969d07dd31b231796b83ccc3366c4",
             "url": "https://github.com/monocasual/giada/releases/download/1.6.0/giada-1.6.0-arm64-macos.zip",
-            "downloads": 1270
+            "downloads": 1271
           },
           {
             "systems": [
@@ -2009,14 +2009,14 @@
           }
         ],
         "verified": true,
-        "downloads": 5335
+        "downloads": 5336
       },
       "1.5.0": {
         "name": "Giada",
         "author": "Monocasual Laboratories",
         "description": "A minimalistic, hardcore loop machine and sample player for DJs, live performers and electronic musicians, with MIDI sequencing and VST hosting.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Loop Machine",
           "Sample Player",
@@ -2065,7 +2065,7 @@
         "downloads": 4333
       }
     },
-    "downloads": 9668
+    "downloads": 9669
   },
   "milkytracker/milkytracker": {
     "slug": "milkytracker/milkytracker",
@@ -2076,7 +2076,7 @@
         "author": "MilkyTracker",
         "description": "Music editor compatible with Fasttracker II modules, with a classic tracker workflow.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "Chiptune",
@@ -2163,7 +2163,7 @@
             "size": 1379680,
             "sha256": "d2af55f26fe51ae411fd30890d7840d8327c78307b602b335b94fac5af6d3844",
             "url": "https://github.com/milkytracker/MilkyTracker/releases/download/v1.05.01/milkytracker-1.05.01-win64.zip",
-            "downloads": 23212
+            "downloads": 23213
           },
           {
             "systems": [
@@ -2197,10 +2197,10 @@
           }
         ],
         "verified": true,
-        "downloads": 41873
+        "downloads": 41874
       }
     },
-    "downloads": 41873
+    "downloads": 41874
   },
   "michele-perrone/openpiano": {
     "slug": "michele-perrone/openpiano",
@@ -2211,7 +2211,7 @@
         "author": "Michele Perrone",
         "description": "An open-source, real-time physically-modelled piano engine, distributed here as a standalone app (also bundles a companion Spectral Analysis tool).",
         "license": "agpl-3.0",
-        "type": "instrument",
+        "type": "tool",
         "tags": [
           "Physical Modelling",
           "Piano"
@@ -2286,7 +2286,7 @@
         "author": "Matthew Busel",
         "description": "Generative synth that plays chaos math live. 53 dynamical systems (Lorenz, Rossler, Kuramoto, Three-Body and more) drive 9 sonification modes and 20 scales, with MIDI export, a scene arranger and a headless WAV renderer.",
         "license": "mit",
-        "type": "instrument",
+        "type": "tool",
         "tags": [
           "Synth",
           "Generative",
@@ -2297,7 +2297,6 @@
         ],
         "url": "https://github.com/Mattbusel/math-sonify",
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/mattbusel/math-sonify/math-sonify.jpg",
-        "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/mattbusel/math-sonify/math-sonify.flac",
         "date": "2026-10-04T07:35:02Z",
         "changes": "- Prebuilt standalone app for Windows, macOS (Apple Silicon and Intel) and Linux\n- Run with --help for the headless WAV renderer",
         "files": [
@@ -2315,7 +2314,7 @@
             "size": 3756700,
             "sha256": "a8f558ef711d5c761f52675deaba80977349de79d482ab4135f0ce093c94a73f",
             "url": "https://github.com/Mattbusel/math-sonify/releases/download/v1.5.0/math-sonify-v1.5.0-aarch64-apple-darwin.tar.gz",
-            "downloads": 18
+            "downloads": 19
           },
           {
             "systems": [
@@ -2331,7 +2330,7 @@
             "size": 4147216,
             "sha256": "76e89052cf18bf07e52f19dc30b4b25a97c9f87da0901be7158e52ef18728d04",
             "url": "https://github.com/Mattbusel/math-sonify/releases/download/v1.5.0/math-sonify-v1.5.0-x86_64-apple-darwin.tar.gz",
-            "downloads": 16
+            "downloads": 17
           },
           {
             "systems": [
@@ -2347,7 +2346,7 @@
             "size": 4060896,
             "sha256": "9093ae7a7c988d2fcb925d61d2b5e6c5c17a2d396c415525ed1cff272272192c",
             "url": "https://github.com/Mattbusel/math-sonify/releases/download/v1.5.0/math-sonify-v1.5.0-x86_64-pc-windows-msvc.zip",
-            "downloads": 42
+            "downloads": 43
           },
           {
             "systems": [
@@ -2363,14 +2362,14 @@
             "size": 6405038,
             "sha256": "cdc628b161208f1e1aff9292f1f467165d55dcd839c0c6bbc7eb46ebf3113061",
             "url": "https://github.com/Mattbusel/math-sonify/releases/download/v1.5.0/math-sonify-v1.5.0-x86_64-unknown-linux-gnu.tar.gz",
-            "downloads": 18
+            "downloads": 19
           }
         ],
         "verified": true,
-        "downloads": 94
+        "downloads": 98
       }
     },
-    "downloads": 94
+    "downloads": 98
   },
   "lmms/lmms": {
     "slug": "lmms/lmms",
@@ -2381,7 +2380,7 @@
         "author": "LMMS",
         "description": "Cross-platform music production software for making beats, melodies and songs with built-in synths, samplers and effects.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "DAW",
           "Synth",
@@ -2406,7 +2405,7 @@
             "size": 96362536,
             "sha256": "6cdc45a0699b8cd85295c49bcac03fcce6f3d8ffd7da23d646d0cb4258869b76",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-linux-x86_64.AppImage",
-            "downloads": 561749
+            "downloads": 561758
           },
           {
             "systems": [
@@ -2421,7 +2420,7 @@
             "size": 39008833,
             "sha256": "e5aa82086dc67817a763f3e54aa0786cdca590f26981584c07f9ff2ff1fb0503",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg",
-            "downloads": 233827
+            "downloads": 233832
           },
           {
             "systems": [
@@ -2436,7 +2435,7 @@
             "size": 45684020,
             "sha256": "bcf9d6693cf4000df4a4c705afb8bbaa30a3caf4e146939c983cc31eecb66eb0",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.14.dmg",
-            "downloads": 306768
+            "downloads": 306779
           },
           {
             "systems": [
@@ -2451,7 +2450,7 @@
             "size": 33349896,
             "sha256": "cc701df9fc1b9e9e756d020edc4fcb90de5c28ed1e8229aa561ad4a065cd001b",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win32.exe",
-            "downloads": 1101838
+            "downloads": 1101855
           },
           {
             "systems": [
@@ -2466,14 +2465,14 @@
             "size": 36829951,
             "sha256": "5f20af1d782468507417d0785826b1f064fadba88ed1691e2def269922ace56b",
             "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-win64.exe",
-            "downloads": 3664213
+            "downloads": 3664300
           }
         ],
         "verified": true,
-        "downloads": 5868395
+        "downloads": 5868524
       }
     },
-    "downloads": 5868395
+    "downloads": 5868524
   },
   "lemonxah/zestbay": {
     "slug": "lemonxah/zestbay",
@@ -2677,7 +2676,7 @@
         "author": "Tero Lindeman",
         "description": "Chiptune tracker with a built-in synthesizer, inspired by classic Amiga trackers and the C64 SID. Compose music with an instrument editor and effect commands.",
         "license": "mit",
-        "type": "instrument",
+        "type": "daw",
         "tags": [
           "Chiptune",
           "Tracker",
@@ -2800,7 +2799,7 @@
         "author": "Jussi Lind",
         "description": "A MIDI tracker and sequencer with built-in synths and effects written in C++/Qt/QML targeted for Linux.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Midi",
           "Midi Controller",
@@ -3009,7 +3008,7 @@
             "size": 294661452,
             "sha256": "11221bd071d836c93efbf998ec3aec225e6206e25ec1528ecd0ce6329331d3c3",
             "url": "https://github.com/jjazzboss/JJazzLab/releases/download/5.2.1/JJazzLab-5.2.1-Win64-Setup.exe",
-            "downloads": 12191
+            "downloads": 12193
           },
           {
             "systems": [
@@ -3028,10 +3027,10 @@
           }
         ],
         "verified": true,
-        "downloads": 17768
+        "downloads": 17770
       }
     },
-    "downloads": 17768
+    "downloads": 17770
   },
   "j-p-higgins/soundthread": {
     "slug": "j-p-higgins/soundthread",
@@ -3042,7 +3041,7 @@
         "author": "Jonathan Higgins",
         "description": "Node-based graphical interface for the Composers Desktop Project sound transformation tools.",
         "license": "mit",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Sound Design",
           "Node Based",
@@ -3098,7 +3097,7 @@
             "size": 59395504,
             "sha256": "2eb1e98dce6c756a5467a8c776ba9ff3228fbae0db41a10da69d164196a21955",
             "url": "https://github.com/j-p-higgins/SoundThread/releases/download/v0.4.0-beta/SoundThread_v0-4-0-beta_macos.zip",
-            "downloads": 5203
+            "downloads": 5204
           },
           {
             "systems": [
@@ -3117,10 +3116,10 @@
           }
         ],
         "verified": true,
-        "downloads": 17797
+        "downloads": 17798
       }
     },
-    "downloads": 17797
+    "downloads": 17798
   },
   "hydrogen-music/hydrogen": {
     "slug": "hydrogen-music/hydrogen",
@@ -3131,7 +3130,7 @@
         "author": "Hydrogen Music",
         "description": "Advanced drum machine and pattern sequencer for Linux, macOS and Windows.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Drum Machine",
           "Sequencer",
@@ -3156,7 +3155,7 @@
             "size": 47198165,
             "sha256": "ae3b9d31b5e65ddf127c7aabb56a6f39cc85cb714729a74ce65acfe97623220c",
             "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-win64.exe",
-            "downloads": 7071
+            "downloads": 7073
           },
           {
             "systems": [
@@ -3186,14 +3185,14 @@
             "size": 82055009,
             "sha256": "3c7427fadcb492da15786cb14f7b6b9728ebbc9fad7254eedffc0ffb85faf127",
             "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7.dmg",
-            "downloads": 5988
+            "downloads": 5990
           }
         ],
         "verified": true,
-        "downloads": 15373
+        "downloads": 15377
       }
     },
-    "downloads": 15373
+    "downloads": 15377
   },
   "hisschemoller/music-pattern-generator": {
     "slug": "hisschemoller/music-pattern-generator",
@@ -3378,7 +3377,7 @@
             "size": 3010119,
             "sha256": "04388dfbf0999732c51a972fa7c3dc7fa17437333124af7918022445c459851a",
             "url": "https://github.com/HEnquist/camilladsp/releases/download/v4.1.3/camilladsp-linux-pipewire-amd64.tar.gz",
-            "downloads": 986
+            "downloads": 988
           },
           {
             "systems": [
@@ -3472,10 +3471,10 @@
           }
         ],
         "verified": true,
-        "downloads": 26129
+        "downloads": 26131
       }
     },
-    "downloads": 26129
+    "downloads": 26131
   },
   "helio-fm/helio-sequencer": {
     "slug": "helio-fm/helio-sequencer",
@@ -3486,7 +3485,7 @@
         "author": "Helio",
         "description": "A free and open-source music sequencer for desktop and mobile platforms, featuring a linear/pattern-based sequencer, integrated version control, and microtonal temperament support.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Sequencer",
           "Composition",
@@ -3604,7 +3603,7 @@
         "author": "PPsRetroVault",
         "description": "A modern VSTi tracker with FT2 heritage, VST3 plugin hosting, and MIDI + stems export",
         "license": "agpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "VSTi",
@@ -3641,7 +3640,7 @@
         "author": "PPsRetroVault",
         "description": "A modern VSTi tracker with FT2 heritage, VST3 plugin hosting, and MIDI + stems export",
         "license": "agpl-3.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "VSTi",
@@ -3713,7 +3712,7 @@
             "size": 38842927,
             "sha256": "24e269c7cf98cfcc6952a8983e32f049d0e4a135d5ed189b6d6cfe127395ad55",
             "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7.dmg",
-            "downloads": 68
+            "downloads": 69
           },
           {
             "systems": [
@@ -3749,14 +3748,14 @@
             "size": 71780868,
             "sha256": "04984b15ad88925812ae77bdff203098fcec6cea3c5c0eddfb57790c972c977d",
             "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_win64.exe",
-            "downloads": 281
+            "downloads": 283
           }
         ],
         "verified": true,
-        "downloads": 391
+        "downloads": 394
       }
     },
-    "downloads": 391
+    "downloads": 394
   },
   "gbevin/sendmidi": {
     "slug": "gbevin/sendmidi",
@@ -4240,7 +4239,7 @@
         "author": "Arthur Poiret",
         "description": "Audio plugin manager. Desktop application to organize and manage your installed VST/VST3/AU/LV2 plugins on Windows, macOS, and Linux.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "manager",
         "tags": [
           "Plugin Manager",
           "Utility"
@@ -4296,7 +4295,7 @@
             "size": 140345634,
             "sha256": "1811b32438d907b122a216aaec97afd675e3af2cdb0ca4f9b91c5882c7b2b721",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-osx-arm64.dmg",
-            "downloads": 11198
+            "downloads": 11213
           },
           {
             "systems": [
@@ -4312,7 +4311,7 @@
             "size": 136542181,
             "sha256": "0146729ab3db849e1bb931e95e6a9754d9a1ccf0566d45fcfc3db14661e45efa",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-osx-x64.dmg",
-            "downloads": 1326
+            "downloads": 1328
           },
           {
             "systems": [
@@ -4328,18 +4327,18 @@
             "size": 132063680,
             "sha256": "8c6f42f3e91e11521ce4d832d10dca32cb4e9542229a9cfbbf8710d5eba0a7dc",
             "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-win-x64.msi",
-            "downloads": 1715
+            "downloads": 1717
           }
         ],
         "verified": true,
-        "downloads": 14494
+        "downloads": 14513
       },
       "1.33.1": {
         "name": "OwlPlug",
         "author": "Arthur Poiret",
         "description": "Audio plugin manager. Desktop application to organize and manage your installed VST/VST3/AU/LV2 plugins on Windows, macOS, and Linux.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "manager",
         "tags": [
           "Plugin Manager",
           "Utility"
@@ -4434,7 +4433,7 @@
         "downloads": 2549
       }
     },
-    "downloads": 17043
+    "downloads": 17062
   },
   "dimtpap/coppwr": {
     "slug": "dimtpap/coppwr",
@@ -4583,7 +4582,7 @@
         "author": "Davy Triponney",
         "description": "A soundfont editor for quickly designing musical instruments.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Soundfonts",
           "Sf2",
@@ -4829,7 +4828,7 @@
             "size": 128600620,
             "sha256": "889635d5aa5eabee72ca1bc058e1c7b8fa06a0d33c500197edd7da027c5fe5a8",
             "url": "https://github.com/danielravina/stemkit/releases/download/v0.3.0/StemKit-0.3.0-win-x64.exe",
-            "downloads": 1920
+            "downloads": 1922
           },
           {
             "systems": [
@@ -4848,10 +4847,10 @@
           }
         ],
         "verified": true,
-        "downloads": 3413
+        "downloads": 3415
       }
     },
-    "downloads": 3413
+    "downloads": 3415
   },
   "csound/csound": {
     "slug": "csound/csound",
@@ -4919,7 +4918,7 @@
             "size": 32757760,
             "sha256": "ec90bd6e4d4374158c442712763ab7e43c260c8c610869b7c6c0e5aeedc4f3b0",
             "url": "https://github.com/csound/csound/releases/download/7.0.0/csound-windows-7.0.0.zip",
-            "downloads": 1628
+            "downloads": 1631
           },
           {
             "systems": [
@@ -4953,10 +4952,10 @@
           }
         ],
         "verified": true,
-        "downloads": 3805
+        "downloads": 3808
       }
     },
-    "downloads": 3805
+    "downloads": 3808
   },
   "christofmuc/knobkraft-orm": {
     "slug": "christofmuc/knobkraft-orm",
@@ -4994,7 +4993,7 @@
             "size": 80930279,
             "sha256": "89accb39c29fe193b30d2c4c36e2215de8aa87a5e12f0cc9e17526ae6ed71741",
             "url": "https://github.com/christofmuc/KnobKraft-orm/releases/download/2.9.0/KnobKraft_Orm-2.9.0-Darwin.dmg",
-            "downloads": 252
+            "downloads": 253
           },
           {
             "systems": [
@@ -5010,7 +5009,7 @@
             "size": 18058121,
             "sha256": "de23a08eae7ff413f8733205bbc6582efc4838bdc417653966047b924a190e51",
             "url": "https://github.com/christofmuc/KnobKraft-orm/releases/download/2.9.0/KnobKraft_Orm-2.9.0-Linux.tar.gz",
-            "downloads": 49
+            "downloads": 50
           },
           {
             "systems": [
@@ -5026,7 +5025,7 @@
             "size": 18087284,
             "sha256": "a24fe35bbf14e5fe33623a1c014dc648d600a88680ebd3694fee5a550749c212",
             "url": "https://github.com/christofmuc/KnobKraft-orm/releases/download/2.9.0/KnobKraft_Orm-2.9.0-Ubuntu24.tar.gz",
-            "downloads": 46
+            "downloads": 47
           },
           {
             "systems": [
@@ -5042,11 +5041,11 @@
             "size": 69131397,
             "sha256": "704e02f161eed15ad539331e975eee033b17a43ffa2041aebbcb9c931c34d6f3",
             "url": "https://github.com/christofmuc/KnobKraft-orm/releases/download/2.9.0/knobkraft_orm_setup_2.9.0.exe",
-            "downloads": 370
+            "downloads": 371
           }
         ],
         "verified": true,
-        "downloads": 717
+        "downloads": 721
       },
       "2.10.2": {
         "name": "KnobKraft Orm",
@@ -5135,7 +5134,7 @@
         "downloads": 566
       }
     },
-    "downloads": 1283
+    "downloads": 1287
   },
   "christofmuc/bcr2000-master": {
     "slug": "christofmuc/bcr2000-master",
@@ -5171,14 +5170,14 @@
             "size": 26108901,
             "sha256": "594d5c8e7a09c3deda6e807685d74b95004e3348c5070b326c4c738a970a590e",
             "url": "https://github.com/christofmuc/BCR2000_Master/releases/download/1.0.4/bcrmaster_setup.exe",
-            "downloads": 95
+            "downloads": 96
           }
         ],
         "verified": true,
-        "downloads": 95
+        "downloads": 96
       }
     },
-    "downloads": 95
+    "downloads": 96
   },
   "calloga/unshuffle": {
     "slug": "calloga/unshuffle",
@@ -5364,7 +5363,7 @@
         "author": "BleuBleu",
         "description": "NES music editor with a piano roll, pattern workflow and export to NSF, ROM, WAV and more.",
         "license": "mit",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "Chiptune",
@@ -5454,7 +5453,7 @@
         "author": "Klaus Bauer",
         "description": "Local-first chord analysis and practice for MP3, MP4 and WebM. Beat-synchronized playback, synced lyrics, optional BTC chord recognition and Demucs stem separation.",
         "license": "mit",
-        "type": "tool",
+        "type": "player",
         "tags": [
           "Chord Analysis",
           "Audio Analysis",
@@ -5519,7 +5518,7 @@
         "author": "BambooTracker",
         "description": "Music tracker for the Yamaha YM2608 (OPNA) sound chip, as used in the NEC PC-98.",
         "license": "gpl-2.0",
-        "type": "tool",
+        "type": "daw",
         "tags": [
           "Tracker",
           "Chiptune",
@@ -5611,7 +5610,7 @@
         "author": "Audacity",
         "description": "Free, open-source multi-track audio editor and recorder.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "editor",
         "tags": [
           "Audio Editor",
           "Recorder",
@@ -5635,7 +5634,7 @@
             "size": 70670856,
             "sha256": "88b1e16dd40a5b7d36bec5789b03f66bda34a7b964e19f338951bf6034d9db9c",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage",
-            "downloads": 6816
+            "downloads": 6827
           },
           {
             "systems": [
@@ -5650,7 +5649,7 @@
             "size": 73726456,
             "sha256": "a5f8787aa13cdb500a60fc013403b986776876b960cca962bc6e7fff066172f3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage",
-            "downloads": 65243
+            "downloads": 65280
           },
           {
             "systems": [
@@ -5665,7 +5664,7 @@
             "size": 50030766,
             "sha256": "fd462da6204cbf9758b44c7ce1c29d5fe5cab4f31ba308d33c125f1b170401c3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg",
-            "downloads": 358237
+            "downloads": 358591
           },
           {
             "systems": [
@@ -5681,7 +5680,7 @@
             "size": 91997209,
             "sha256": "73f1090b7dde6ff181c994af50dd927ea118cf9525b129133a2ae82e79a506a3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg",
-            "downloads": 428212
+            "downloads": 428432
           },
           {
             "systems": [
@@ -5696,7 +5695,7 @@
             "size": 54394541,
             "sha256": "4bf24e9f68e4af31dc47a6b1d02a44a74b537bdb88298d3bc14be55fb1fe6e58",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg",
-            "downloads": 75105
+            "downloads": 75186
           },
           {
             "systems": [
@@ -5711,7 +5710,7 @@
             "size": 32843241,
             "sha256": "2408c78a2784216af610afd3cd7ce70c6acc107ab08d2e7a5ab744ff4a4d40ae",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.7z",
-            "downloads": 11484
+            "downloads": 11495
           },
           {
             "systems": [
@@ -5726,7 +5725,7 @@
             "size": 38240256,
             "sha256": "78a11f84f3f28be7dee932f99a2da2f6a8ecb60ac1ee8fe2ff3c85f0f6a5a9d8",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
-            "downloads": 35484
+            "downloads": 35517
           },
           {
             "systems": [
@@ -5741,7 +5740,7 @@
             "size": 44336109,
             "sha256": "6f375602254672b4f0db959e8b1e6fd46a97462aeab85b7ff21e1e9d9a54c5b3",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.7z",
-            "downloads": 60716
+            "downloads": 60784
           },
           {
             "systems": [
@@ -5756,15 +5755,15 @@
             "size": 49823744,
             "sha256": "ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22",
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
-            "downloads": 1090562
+            "downloads": 1091362
           }
         ],
         "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
         "verified": true,
-        "downloads": 2131859
+        "downloads": 2133474
       }
     },
-    "downloads": 2131859
+    "downloads": 2133474
   },
   "anjok07/ultimatevocalremovergui": {
     "slug": "anjok07/ultimatevocalremovergui",
@@ -5800,7 +5799,7 @@
             "size": 483753929,
             "sha256": "3b3d925c0af0a3a72e44629db137240f4d22ac1e8b3156599c36164fffe55249",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg",
-            "downloads": 665008
+            "downloads": 665029
           },
           {
             "systems": [
@@ -5815,7 +5814,7 @@
             "size": 588327256,
             "sha256": "d822058155514387e769b053c1850541a87aff9052dcf945cf51bb1525e7e996",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_x86_64.dmg",
-            "downloads": 299969
+            "downloads": 299975
           },
           {
             "systems": [
@@ -5831,7 +5830,7 @@
             "size": 588328130,
             "sha256": "e749647281c2d3f164269f8ea068ce6c0202be453b07d77949266847072e400d",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/Ultimate_Vocal_Remover_v5_6_MacOS_x86_64_10_12.dmg",
-            "downloads": 23386
+            "downloads": 23387
           },
           {
             "systems": [
@@ -5846,7 +5845,7 @@
             "size": 1693745585,
             "sha256": "3516daea39ccb9fead27e8ba5879375a08b20a428264a7c1be6db1be7765b0fe",
             "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v5.6/UVR_v5.6.0_setup.exe",
-            "downloads": 3883165
+            "downloads": 3883198
           },
           {
             "systems": [
@@ -5865,10 +5864,10 @@
           }
         ],
         "verified": true,
-        "downloads": 5001168
+        "downloads": 5001229
       }
     },
-    "downloads": 5001168
+    "downloads": 5001229
   },
   "alemidev/scope-tui": {
     "slug": "alemidev/scope-tui",
@@ -5959,7 +5958,7 @@
         "author": "Agrigolo",
         "description": "A 16-track multitrack recorder for Linux, based on JACK. Supports LV2 plugins, MIDI learn, stem rendering and master mix export.",
         "license": "gpl-3.0",
-        "type": "tool",
+        "type": "recorder",
         "tags": [
           "Recorder",
           "Multitrack",
