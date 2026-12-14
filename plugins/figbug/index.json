@@ -556,7 +556,8 @@
             "type": "installer",
             "size": 42790386,
             "sha256": "68684f39a5806de4ee1deb3aa3aba8f5f63985691afd6bc592d543140774e25e",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.deb"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.deb",
+            "downloads": 12
           },
           {
             "systems": [
@@ -575,7 +576,8 @@
             "type": "installer",
             "size": 7363688,
             "sha256": "cc1bf87daed0276cca5c2481690ea7b08f61f187e7cfd946291b385c584cee79",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.exe"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.exe",
+            "downloads": 17
           },
           {
             "systems": [
@@ -596,10 +598,12 @@
             "type": "installer",
             "size": 47523984,
             "sha256": "4c9ce63e97b588d21fc33853ea0524cdf60846862335d43dfed5f413413fa596",
-            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.pkg"
+            "url": "https://github.com/FigBug/SID/releases/download/v1.1.5/SID.pkg",
+            "downloads": 12
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 41
       },
       "1.1.10": {
         "name": "SID",
@@ -685,7 +689,7 @@
         "downloads": 172
       }
     },
-    "downloads": 172
+    "downloads": 213
   },
   "figbug/rp2a03": {
     "slug": "figbug/rp2a03",
@@ -804,7 +808,8 @@
             "type": "installer",
             "size": 30195512,
             "sha256": "1cb56e45c420cefec89fba4d170e6661604ed5ec59dfb05ea459b241ef4608b8",
-            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.deb"
+            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.deb",
+            "downloads": 53
           },
           {
             "systems": [
@@ -823,7 +828,8 @@
             "type": "installer",
             "size": 7926432,
             "sha256": "5d776ea4fc0bfb868e6632f127b54a754130b16135869e391bb57d3a578f4d7e",
-            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.exe"
+            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.exe",
+            "downloads": 56
           },
           {
             "systems": [
@@ -844,12 +850,15 @@
             "type": "installer",
             "size": 45504935,
             "sha256": "5ff5059785a038200f2012dbaf19cf3e7ee00f7a6e7a95834e4de03ceb93a950",
-            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.pkg"
+            "url": "https://github.com/FigBug/RP2A03/releases/download/v1.1.10/RP2A03.pkg",
+            "downloads": 63
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 172
       }
-    }
+    },
+    "downloads": 172
   },
   "figbug/papu": {
     "slug": "figbug/papu",
@@ -1015,6 +1024,91 @@
       }
     }
   },
+  "figbug/organ": {
+    "slug": "figbug/organ",
+    "version": "1.0.14",
+    "versions": {
+      "1.0.14": {
+        "name": "Organ",
+        "author": "Roland Rabien",
+        "description": "Tonewheel organ plugin (VST3, AU, LV2) based on setBfree.",
+        "license": "gpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "Instrument",
+          "Organ",
+          "Tonewheel",
+          "Hammond"
+        ],
+        "url": "https://github.com/FigBug/Organ",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/figbug/organ/organ.jpg",
+        "date": "2026-08-21T18:43:22Z",
+        "changes": "- Fixed crash when processing with a mono channel configuration",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 31707844,
+            "sha256": "90ca7327e3d2e1857ac55691471af5a51bebd4255e8a9b041bb90322ecd5d42e",
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.deb"
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 8166112,
+            "sha256": "423b50d3173b14ae6775202297e67c062d8d27ebdfdfffaf28dca0cbc0856697",
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.exe"
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "vst",
+              "app"
+            ],
+            "type": "installer",
+            "size": 47552249,
+            "sha256": "35cb0fa7f00874d252d35252daad5762cc18a58b91f9ff23f9fa421127a7291b",
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.pkg"
+          }
+        ],
+        "verified": true
+      }
+    }
+  },
   "figbug/mverb": {
     "slug": "figbug/mverb",
     "version": "1.1.10",
@@ -1171,6 +1265,91 @@
             "size": 30007825,
             "sha256": "b6e0154a2d78f8225ec0e245338428a69d83dd15cdc0fe9192385cac38050680",
             "url": "https://github.com/FigBug/mverb/releases/download/v1.1.10/Mverb2020.pkg"
+          }
+        ],
+        "verified": true
+      }
+    }
+  },
+  "figbug/midimonitor": {
+    "slug": "figbug/midimonitor",
+    "version": "1.0.6",
+    "versions": {
+      "1.0.6": {
+        "name": "MidiMonitor",
+        "author": "Roland Rabien",
+        "description": "MIDI monitor plugin from SocaLabs that displays incoming MIDI messages.",
+        "license": "bsd-3-clause",
+        "type": "tool",
+        "tags": [
+          "Tool",
+          "MIDI",
+          "Monitor",
+          "Utility"
+        ],
+        "url": "https://github.com/FigBug/slPlugins",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/figbug/midimonitor/midimonitor.jpg",
+        "date": "2026-11-27T00:20:51Z",
+        "changes": "MidiMonitor 1.0.6 release.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 20997268,
+            "sha256": "59b7915a91b896e71b151b94a134424de2dc24005315b2257b8bc83138c15be7",
+            "url": "https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.deb"
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2"
+            ],
+            "type": "installer",
+            "size": 8022960,
+            "sha256": "c787214172fd2d29a650fa1f9798c878adfb22a9172e5785baa88127b8087d5c",
+            "url": "https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.exe"
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "clap",
+              "vst",
+              "app"
+            ],
+            "type": "installer",
+            "size": 41531258,
+            "sha256": "b30580fadb4604695b5093c13df1f9064fa946e228b381e1e8378391dd72556b",
+            "url": "https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.pkg"
           }
         ],
         "verified": true
