@@ -5521,7 +5521,7 @@
               "size": 70670856,
               "sha256": "88b1e16dd40a5b7d36bec5789b03f66bda34a7b964e19f338951bf6034d9db9c",
               "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage",
-              "downloads": 6803
+              "downloads": 6804
             },
             {
               "systems": [
@@ -5647,10 +5647,10 @@
           ],
           "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/audacity/audacity/audacity.jpg",
           "verified": true,
-          "downloads": 2129900
+          "downloads": 2129901
         }
       },
-      "downloads": 2129900
+      "downloads": 2129901
     },
     "anjok07/ultimatevocalremovergui": {
       "slug": "anjok07/ultimatevocalremovergui",
@@ -58296,7 +58296,8 @@
               "type": "installer",
               "size": 42798288,
               "sha256": "0254fdd101ce958df1928849e5247741e1cf2dce9d523c9f17d8d36092d80549",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.deb"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.deb",
+              "downloads": 17
             },
             {
               "systems": [
@@ -58315,7 +58316,8 @@
               "type": "installer",
               "size": 7365760,
               "sha256": "10bbff7df9a078c6297f9532d2d8875f92ac8c16e88a9a5d8a64e42f983b981b",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.exe"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.exe",
+              "downloads": 21
             },
             {
               "systems": [
@@ -58336,10 +58338,12 @@
               "type": "installer",
               "size": 47537023,
               "sha256": "65d496ccae94e50779a725115028dfc780a736bc77a24e4ebc703bfd9e0c787d",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.pkg"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.5/PAPU.pkg",
+              "downloads": 9
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 47
         },
         "1.2.10": {
           "name": "PAPU",
@@ -58425,7 +58429,7 @@
           "downloads": 203
         }
       },
-      "downloads": 203
+      "downloads": 250
     },
     "figbug/organ": {
       "slug": "figbug/organ",
@@ -66688,8 +66692,7 @@
               "type": "archive",
               "size": 34107648,
               "sha256": "78ddcb8e9ba0cc51ddfd00c03a79a57d7ef559e2392f6f7239310ca03f156f90",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap",
-              "downloads": 33
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.clap"
             },
             {
               "systems": [
@@ -66706,8 +66709,7 @@
               "type": "archive",
               "size": 26930753,
               "sha256": "2995d44ee2ebc27034af19d607485d85cee92b53bcb7e0ffacf6276f8a917084",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz",
-              "downloads": 75
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-linux-v4.0.0.vst3.tar.gz"
             },
             {
               "systems": [
@@ -66725,8 +66727,7 @@
               "type": "archive",
               "size": 51582369,
               "sha256": "527c612c5407f9bd762ee7b662db68383acc775f873c40361e723ff4c716be26",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip",
-              "downloads": 25
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.clap.zip"
             },
             {
               "systems": [
@@ -66744,8 +66745,7 @@
               "type": "archive",
               "size": 51582369,
               "sha256": "933e4467cf43658de55811e1c8a9a65fbbe730db15135f0ca7407827802b2093",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip",
-              "downloads": 28
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-mac-v4.0.0.vst3.zip"
             },
             {
               "systems": [
@@ -66762,8 +66762,7 @@
               "type": "archive",
               "size": 30971904,
               "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap",
-              "downloads": 10
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.clap"
             },
             {
               "systems": [
@@ -66780,12 +66779,10 @@
               "type": "archive",
               "size": 30971904,
               "sha256": "3648f08fed44a44cfd022dcf4d5cd50e9370a8444130464bfc7fdde15e8a4408",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3",
-              "downloads": 22
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v4.0.0/neampmod-the-tweed-win-v4.0.0.vst3"
             }
           ],
-          "verified": true,
-          "downloads": 193
+          "verified": true
         },
         "3.0.0": {
           "name": "NEAMPMOD The Tweed",
@@ -66912,8 +66909,7 @@
           ],
           "verified": true
         }
-      },
-      "downloads": 193
+      }
     },
     "danielrudrich/abcomparisonplugin": {
       "slug": "danielrudrich/abcomparisonplugin",
@@ -69492,6 +69488,75 @@
         }
       },
       "downloads": 212
+    },
+    "ccne4mocc/nelody-seq": {
+      "slug": "ccne4mocc/nelody-seq",
+      "version": "1.0.7",
+      "versions": {
+        "1.0.7": {
+          "name": "Nelody Seq",
+          "author": "nKira / feN",
+          "description": "Algorithmic melodic MIDI sequencer (CLAP/VST3) with 30 generators across rhythm, stochastic, chaos/physics, cellular, geometric, number theory, music theory and acid lines.",
+          "license": "gpl-3.0",
+          "type": "generator",
+          "tags": [
+            "Sequencer",
+            "MIDI",
+            "Generative Music",
+            "Algorithmic Composition",
+            "Cellular Automata",
+            "Music Theory",
+            "Acid"
+          ],
+          "url": "https://github.com/ccne4mocc/nelody-seq",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ccne4mocc/nelody-seq/nelody-seq.jpg",
+          "date": "2026-11-30T00:30:11Z",
+          "changes": "Playback parity with MIDI export for ratchet gates; one-loop export recentres pitch bend.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap"
+              ],
+              "type": "archive",
+              "size": 9751431,
+              "sha256": "61bd3bfc779e8d6bb19972beaac798294ac7d9e4ecb9bb553227c94eb8496379",
+              "url": "https://github.com/ccne4mocc/nelody-seq/releases/download/v1.0.7/nelody-seq-v1.0.7-linux-x86_64.tar.gz",
+              "downloads": 24
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "clap"
+              ],
+              "type": "archive",
+              "size": 9845491,
+              "sha256": "0732d929dcf24be23152189a39bd5e950db7a1329935159c7549f5ad56ba6f73",
+              "url": "https://github.com/ccne4mocc/nelody-seq/releases/download/v1.0.7/nelody-seq-v1.0.7-windows-x86_64.zip",
+              "downloads": 18
+            }
+          ],
+          "verified": true,
+          "downloads": 42
+        }
+      },
+      "downloads": 42
     },
     "cannerycoders/fluidsynth.clap": {
       "slug": "cannerycoders/fluidsynth.clap",

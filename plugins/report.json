@@ -6407,6 +6407,20 @@
       ]
     }
   },
+  "ccne4mocc/nelody-seq": {
+    "1.0.7": {
+      "recs": [
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Mac"
+        }
+      ]
+    }
+  },
   "cannerycoders/fluidsynth.clap": {
     "0.2.1": {
       "recs": [

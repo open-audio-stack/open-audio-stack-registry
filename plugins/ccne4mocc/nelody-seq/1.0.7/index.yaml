@@ -1,0 +1,40 @@
+name: Nelody Seq
+author: nKira / feN
+description: Algorithmic melodic MIDI sequencer (CLAP/VST3) with 30 generators across rhythm, stochastic, chaos/physics, cellular, geometric, number theory, music theory and acid lines.
+license: gpl-3.0
+type: generator
+tags:
+  - Sequencer
+  - MIDI
+  - Generative Music
+  - Algorithmic Composition
+  - Cellular Automata
+  - Music Theory
+  - Acid
+url: https://github.com/ccne4mocc/nelody-seq
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ccne4mocc/nelody-seq/nelody-seq.jpg
+date: '2026-11-30T00:30:11Z'
+changes: 'Playback parity with MIDI export for ratchet gates; one-loop export recentres pitch bend.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 9751431
+    sha256: 61bd3bfc779e8d6bb19972beaac798294ac7d9e4ecb9bb553227c94eb8496379
+    url: https://github.com/ccne4mocc/nelody-seq/releases/download/v1.0.7/nelody-seq-v1.0.7-linux-x86_64.tar.gz
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 9845491
+    sha256: 0732d929dcf24be23152189a39bd5e950db7a1329935159c7549f5ad56ba6f73
+    url: https://github.com/ccne4mocc/nelody-seq/releases/download/v1.0.7/nelody-seq-v1.0.7-windows-x86_64.zip
