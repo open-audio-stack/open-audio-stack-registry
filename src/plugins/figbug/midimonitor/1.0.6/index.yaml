@@ -1,0 +1,53 @@
+name: MidiMonitor
+author: Roland Rabien
+description: MIDI monitor plugin from SocaLabs that displays incoming MIDI messages.
+license: bsd-3-clause
+type: tool
+tags:
+  - Tool
+  - MIDI
+  - Monitor
+  - Utility
+url: https://github.com/FigBug/slPlugins
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/figbug/midimonitor/midimonitor.jpg
+date: '2026-11-27T00:20:51Z'
+changes: MidiMonitor 1.0.6 release.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: installer
+    size: 20997268
+    sha256: 59b7915a91b896e71b151b94a134424de2dc24005315b2257b8bc83138c15be7
+    url: https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.deb
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+    type: installer
+    size: 8022960
+    sha256: c787214172fd2d29a650fa1f9798c878adfb22a9172e5785baa88127b8087d5c
+    url: https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.exe
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+      - vst
+      - app
+    type: installer
+    size: 41531258
+    sha256: b30580fadb4604695b5093c13df1f9064fa946e228b381e1e8378391dd72556b
+    url: https://github.com/FigBug/slPlugins/releases/download/midimonitor_v1.0.6/MidiMonitor.pkg
