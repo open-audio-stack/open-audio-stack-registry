@@ -13,6 +13,7 @@ import {
   pathGetVersion,
   PluginFile,
   PresetFile,
+  RegistryType,
   ProjectFile,
 } from '@open-audio-stack/core';
 import path from 'path';
@@ -43,7 +44,9 @@ if (imageResult.status === 'converted') {
 }
 
 // Report schema errors one per line, instead of letting addVersion() throw a raw JSON dump.
-const schemaErrors = packageErrors(pkgJson);
+// The path is src/<registry type>/<org>/<package>/<version>/index.yaml
+const registryType = Object.values(RegistryType).find(type => filePath.split(/[\\/]/).includes(type));
+const schemaErrors = packageErrors(pkgJson, registryType);
 if (schemaErrors.length > 0) {
   console.error(formatIssues(`${slug}/${version}`, schemaErrors, pkgJson));
   console.error(`\n${schemaErrors.length} validation error(s). Fix these and run validate again.`);
