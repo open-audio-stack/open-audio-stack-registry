@@ -1,10 +1,17 @@
 // VirusTotal helpers shared by `npm run dev:validate` and the CI VirusTotal report.
 // Results and links only ever come from the file report, looked up by sha256: the antivirus results
 // for the binary itself. The url report only rates the link, so a flagged binary can show 0 flags there.
-// A release url is still submitted for files VirusTotal has no report for, which asks it to fetch them.
+// Submitting a url does not create a file report, so a file VirusTotal has never seen is uploaded itself
+// (read from a local path when given, otherwise downloaded from its url) and the sha256 is checked first.
 // Public API is limited to 4 requests/min, so requests are paced and only made when needed.
 
+import { createHash } from 'crypto';
+import { readFile } from 'fs/promises';
+
 const API = 'https://www.virustotal.com/api/v3';
+// The plain upload endpoint accepts up to 32 MB. Larger files need a one-off upload url, up to 650 MB.
+const MAX_DIRECT_UPLOAD = 32 * 1024 * 1024;
+const MAX_UPLOAD = 650 * 1024 * 1024;
 
 export type VtSubmitted = 'yes' | 'no' | 'unknown';
 
@@ -12,7 +19,7 @@ export interface VtResult {
   url: string;
   // The file report, empty when the sha256 is not known
   link: string;
-  // Whether the url was submitted to VirusTotal in this run, or the file already has a report
+  // Whether the file was uploaded to VirusTotal in this run, or already has a report
   submitted: VtSubmitted;
   // 'N flags', 'pending', 'not scanned', or empty when there is no result to show
   result: string;
@@ -24,15 +31,16 @@ export interface VtResult {
 export interface VtFile {
   url: string;
   sha256?: string;
+  // Local copy of the file (e.g. from validate), uploaded instead of downloading the url again
+  path?: string;
 }
 
 export interface VtOptions {
   apiKey?: string;
-  // Submit the urls of files VirusTotal has no report for (default true)
+  // Upload files VirusTotal has no report for (default true)
   submit?: boolean;
-  // Look up each file report before submitting (default true). Without it every url is submitted
-  // directly, which needs half the requests but gives no scan result.
-  lookup?: boolean;
+  // Returns the bytes of a file to upload. Defaults to reading its local path, else downloading its url.
+  getBytes?: (file: VtFile) => Promise<Uint8Array>;
   log?: (message: string) => void;
   wait?: (ms: number) => Promise<void>;
   fetchFn?: typeof fetch;
@@ -42,7 +50,7 @@ export function vtFileLink(sha256: string): string {
   return `https://www.virustotal.com/gui/file/${sha256}`;
 }
 
-// A file VirusTotal has never analysed. Submitting its url does not guarantee a scan: it may need uploading.
+// A file VirusTotal has never analysed and that could not be uploaded.
 export const NOT_SCANNED = 'not scanned';
 
 function flagsText(flags: number): string {
@@ -52,7 +60,7 @@ function flagsText(flags: number): string {
 const sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms));
 
 export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions = {}): Promise<VtResult[]> {
-  const { apiKey, submit = true, lookup = true } = options;
+  const { apiKey, submit = true } = options;
   const log = options.log || (() => {});
   const wait = options.wait || sleep;
   const fetchFn = options.fetchFn || fetch;
@@ -79,25 +87,51 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
     return res;
   };
 
-  const submitUrl = async (entry: VtResult): Promise<boolean> => {
-    const post = await request(`${API}/urls`, {
-      method: 'POST',
-      headers: { 'x-apikey': apiKey, 'content-type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ url: entry.url }),
-    });
+  const defaultBytes = async (file: VtFile): Promise<Uint8Array> => {
+    if (file.path) return new Uint8Array(await readFile(file.path));
+    const res = await fetchFn(file.url);
+    if (!res.ok) throw new Error(`download failed (${res.status})`);
+    return new Uint8Array(await res.arrayBuffer());
+  };
+  const getBytes = options.getBytes || defaultBytes;
+
+  // Upload a file that has no report. Returns true when the quota is exhausted and the run should stop.
+  const uploadFile = async (entry: VtResult, file: VtFile): Promise<boolean> => {
+    const bytes = await getBytes(file);
+    if (file.sha256 && createHash('sha256').update(bytes).digest('hex') !== file.sha256) {
+      log(`VirusTotal upload skipped, sha256 does not match the file: ${entry.url}`);
+      return false;
+    }
+    if (bytes.length > MAX_UPLOAD) {
+      log(`VirusTotal upload skipped, file is over 650 MB: ${entry.url}`);
+      return false;
+    }
+    let target = `${API}/files`;
+    if (bytes.length > MAX_DIRECT_UPLOAD) {
+      const res = await request(`${API}/files/upload_url`, { headers: { 'x-apikey': apiKey } });
+      if (res.status === 429) return true;
+      if (!res.ok) {
+        log(`VirusTotal upload url request failed (${res.status}): ${entry.url}`);
+        return false;
+      }
+      target = ((await res.json()) as any).data;
+    }
+    const form = new FormData();
+    form.append('file', new Blob([bytes as BlobPart]), entry.url.split('/').pop() || 'file');
+    const post = await request(target, { method: 'POST', headers: { 'x-apikey': apiKey }, body: form });
     if (post.ok) {
       entry.submitted = 'yes';
-      log(`Submitted to VirusTotal: ${entry.url}`);
+      entry.result = 'pending'; // uploaded, analysis still queued
+      log(`Uploaded to VirusTotal: ${entry.url}`);
     } else if (post.status === 429) {
-      entry.submitted = 'unknown';
       log('VirusTotal rate limit still reached after retry, skipping remaining files');
       return true;
-    } else log(`VirusTotal submit failed (${post.status}): ${entry.url}`);
+    } else log(`VirusTotal upload failed (${post.status}): ${entry.url}`);
     return false;
   };
 
   let quotaExhausted = false;
-  const readFileReport = async (entry: VtResult, sha256: string): Promise<void> => {
+  const readFileReport = async (entry: VtResult, file: VtFile, sha256: string): Promise<void> => {
     const res = await request(`${API}/files/${sha256}`, { headers: { 'x-apikey': apiKey } });
     if (res.status === 429) {
       quotaExhausted = true;
@@ -107,7 +141,7 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
     if (res.status === 404) {
       entry.result = NOT_SCANNED;
       entry.submitted = 'no';
-      if (submit) quotaExhausted = await submitUrl(entry);
+      if (submit) quotaExhausted = await uploadFile(entry, file);
       return;
     }
     if (!res.ok) {
@@ -132,9 +166,7 @@ export async function vtScanUrls(files: (string | VtFile)[], options: VtOptions 
     if (quotaExhausted) break;
     try {
       const sha256 = inputs[i].sha256;
-      if (!lookup) {
-        if (submit) quotaExhausted = await submitUrl(entry);
-      } else if (sha256) await readFileReport(entry, sha256);
+      if (sha256) await readFileReport(entry, inputs[i], sha256);
     } catch (e) {
       log(`VirusTotal request failed: ${entry.url} ${e instanceof Error ? e.message : String(e)}`);
     }
@@ -163,7 +195,7 @@ export function vtReport(entries: VtReportEntry[], results: VtResult[], hasKey: 
   if (withoutResult)
     output += `\n**${withoutResult} of ${results.length} files have no result. This is not a clean scan.**\n`;
   output +=
-    '\nResults are the antivirus engines that flagged the file itself. `no result` means it was not looked up (rate limit, error or no API key, as on fork PRs). `not scanned` means VirusTotal has never analysed the file: re-run this check later, or upload it to VirusTotal. `pending` means a scan has not finished yet.\n';
+    '\nResults are the antivirus engines that flagged the file itself. `no result` means it was not looked up (rate limit, error or no API key, as on fork PRs). `not scanned` means VirusTotal has never analysed the file and it could not be uploaded (no API key, as on fork PRs, or an upload error): upload it to VirusTotal by hand. `pending` means a scan has not finished yet.\n';
 
   return output;
 }

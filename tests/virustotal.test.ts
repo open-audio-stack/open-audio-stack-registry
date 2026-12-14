@@ -1,15 +1,19 @@
+import { createHash } from 'crypto';
 import { expect, test } from 'vitest';
 import { vtFileLink, vtReport, vtScanUrls } from '../src/virustotal.js';
 
 const URL1 = 'https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.1/ZL.Equalizer.2-1.4.1-macOS-x86-64.dmg';
 const status = (code: number) => ({ ok: code >= 200 && code < 300, status: code });
 const noWait = async () => {};
+const BYTES = new TextEncoder().encode('release file');
+const BYTES_SHA = createHash('sha256').update(BYTES).digest('hex');
+const getBytes = async () => BYTES;
 
 // Build a fetch mock that answers from a queue and records the calls
 function mock(...responses: any[]) {
   const calls: string[] = [];
   const fetchFn = (async (input: string, init: RequestInit) => {
-    calls.push(`${init?.method || 'GET'} ${input.split('/api/v3')[1]}`);
+    calls.push(`${init?.method || 'GET'} ${input.split('/api/v3')[1] ?? input}`);
     return responses.shift();
   }) as unknown as typeof fetch;
   return { fetchFn, calls };
@@ -77,20 +81,42 @@ test('uploaded file still being analysed is pending', async () => {
   expect(r).toMatchObject({ result: 'pending', link: vtFileLink(SHA) });
 });
 
-test('file with no report is submitted and never reads the url report', async () => {
+test('file with no report is uploaded, never submitted by url', async () => {
   const { fetchFn, calls } = mock(status(404), status(200));
-  const [r] = await run([FILE], fetchFn);
-  expect(calls).toEqual([`GET /files/${SHA}`, 'POST /urls']);
-  expect(r).toMatchObject({ submitted: 'yes', result: 'not scanned', link: vtFileLink(SHA) });
+  const file = { url: URL1, sha256: BYTES_SHA };
+  const [r] = await run([file], fetchFn, { getBytes });
+  expect(calls).toEqual([`GET /files/${BYTES_SHA}`, 'POST /files']);
+  expect(r).toMatchObject({ submitted: 'yes', result: 'pending', link: vtFileLink(BYTES_SHA) });
   expect(r.flags).toBeUndefined();
 });
 
-test('submit disabled or failed leaves the file as not submitted', async () => {
+test('file over 32 MB is uploaded through a one-off upload url', async () => {
+  const big = new Uint8Array(33 * 1024 * 1024);
+  const sha = createHash('sha256').update(big).digest('hex');
+  const upload = { ok: true, status: 200, json: async () => ({ data: 'https://upload.example/abc' }) };
+  const { fetchFn, calls } = mock(status(404), upload, status(200));
+  const [r] = await run([{ url: URL1, sha256: sha }], fetchFn, { getBytes: async () => big });
+  expect(calls).toEqual([`GET /files/${sha}`, 'GET /files/upload_url', 'POST https://upload.example/abc']);
+  expect(r).toMatchObject({ submitted: 'yes', result: 'pending' });
+});
+
+test('file whose sha256 does not match is not uploaded', async () => {
+  const { fetchFn, calls } = mock(status(404));
+  const [r] = await run([FILE], fetchFn, { getBytes });
+  expect(calls).toEqual([`GET /files/${SHA}`]);
+  expect(r).toMatchObject({ submitted: 'no', result: 'not scanned' });
+});
+
+test('upload disabled or failed leaves the file as not scanned', async () => {
+  const file = { url: URL1, sha256: BYTES_SHA };
   const off = mock(status(404));
-  expect((await run([FILE], off.fetchFn, { submit: false }))[0]).toMatchObject({ submitted: 'no' });
+  expect((await run([file], off.fetchFn, { submit: false, getBytes }))[0]).toMatchObject({ submitted: 'no' });
   expect(off.calls).toHaveLength(1);
   const failed = mock(status(404), status(500));
-  expect((await run([FILE], failed.fetchFn))[0]).toMatchObject({ submitted: 'no', result: 'not scanned' });
+  expect((await run([file], failed.fetchFn, { getBytes }))[0]).toMatchObject({
+    submitted: 'no',
+    result: 'not scanned',
+  });
 });
 
 test('without a sha256 there is nothing to look up or link', async () => {
@@ -117,23 +143,13 @@ test('exhausted quota gives no result and stops further requests', async () => {
   expect(results.map(r => r.link)).toEqual([vtFileLink(FILE.sha256), vtFileLink(FILE2.sha256)]);
 });
 
-test('quota hit while submitting stops the rest', async () => {
+test('quota hit while uploading stops the rest', async () => {
+  const f1 = { url: URL1, sha256: BYTES_SHA };
+  const f2 = { url: URL1 + '2', sha256: BYTES_SHA.replace(/^./, c => (c === 'a' ? 'b' : 'a')) };
   const { fetchFn, calls } = mock(status(404), status(429), status(429));
-  const results = await run([FILE, FILE2], fetchFn);
+  const results = await run([f1, f2], fetchFn, { getBytes });
   expect(calls).toHaveLength(3);
   expect(results.map(r => r.result)).toEqual(['not scanned', '']);
-});
-
-test('lookup disabled submits directly with one request per url and no trailing wait', async () => {
-  const { fetchFn, calls } = mock(status(200), status(200));
-  const waits: number[] = [];
-  const results = await run([FILE, FILE2], fetchFn, {
-    lookup: false,
-    wait: async (ms: number) => void waits.push(ms),
-  });
-  expect(calls).toEqual(['POST /urls', 'POST /urls']);
-  expect(waits).toEqual([15000]);
-  expect(results.map(r => r.submitted)).toEqual(['yes', 'yes']);
 });
 
 test('vtReport lists engines and total flags', () => {

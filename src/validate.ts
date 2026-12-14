@@ -126,19 +126,27 @@ if (!fileExists(imagePathLocal)) {
   ] as ZodIssue[]);
 }
 
-// Submit the release urls to VirusTotal when an API key is set. This never changes the exit code.
-// Without a key the urls are still submitted in CI, if it has a key.
+// Upload any release files VirusTotal has never seen, so their report links resolve. This never changes the
+// exit code. Without a key CI does the same upload, but fork PRs have no key, so run this locally with
+// VT_API_KEY set before opening the PR.
 const apiKey = process.env.VT_API_KEY;
 if (!apiKey) {
-  console.log('VT_API_KEY is not set, skipping VirusTotal submission.');
+  console.log('VT_API_KEY is not set, skipping VirusTotal upload.');
 } else {
-  const files = Object.values(pkgJson.files).map(file => ({ url: file.url, sha256: file.sha256 }));
+  const files = Object.entries(pkgJson.files).map(([type, file]) => ({
+    url: file.url,
+    sha256: file.sha256,
+    path: path.join('test', 'downloads', slug, version, `${type}-${path.basename(file.url).replace(/[^\w.-]/g, '_')}`),
+  }));
   console.log(
-    `Submitting ${files.length} urls to VirusTotal (paced to stay within the free API limit, results appear in the PR comment)...`,
+    `Checking ${files.length} files on VirusTotal and uploading any it has not seen (paced to stay within the free API limit)...`,
   );
-  const results = await vtScanUrls(files, { apiKey, lookup: false, log: console.log });
+  const results = await vtScanUrls(
+    files.map(f => (fileExists(f.path) ? f : { url: f.url, sha256: f.sha256 })),
+    { apiKey, log: console.log },
+  );
   for (const r of results) {
-    console.log(`VirusTotal: ${r.url}\n  submitted: ${r.submitted}\n  ${r.link}`);
+    console.log(`VirusTotal: ${r.url}\n  result: ${r.result || 'no result'}\n  ${r.link}`);
   }
 }
 
