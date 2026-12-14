@@ -1,0 +1,45 @@
+name: JackAss
+author: Filipe Coelho
+description: 'VST plugin that exposes JACK MIDI ports to VST hosts, including Wine hosts. Lets a host send and receive MIDI through JACK.'
+license: mit
+type: tool
+tags:
+  - JACK
+  - MIDI
+  - Linux
+  - Utility
+url: https://github.com/falkTX/JackAss
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/falktx/jackass/jackass.jpg
+date: '2019-01-13T15:45:48Z'
+changes: 'Fix Wine 64bit builds'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - so
+    type: archive
+    size: 35346
+    sha256: d593693bfee6d34b52c23dcf79b8a62b7e570c99e1b4ca313cd65b5e7584754f
+    url: https://github.com/falkTX/JackAss/releases/download/v1.1/JackAss-v1.1_linux64.tar.gz
+  - systems:
+      - type: mac
+    architectures:
+      - x64
+    contains:
+      - vst
+    type: installer
+    size: 61907
+    sha256: 2fa2e3535e7a9d47ae0eb24fbe7b4c65c7e9499c9efa824c3de6a05c67175643
+    url: https://github.com/falkTX/JackAss/releases/download/v1.1/JackAss-v1.1_osx64.dmg
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - dll
+    type: archive
+    size: 164250
+    sha256: a67a06deb7578c4570074e08556edf0c7467bd7d360d59e5ba0868332fff0859
+    url: https://github.com/falkTX/JackAss/releases/download/v1.1/JackAss-v1.1_win64.zip

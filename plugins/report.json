@@ -5491,6 +5491,20 @@
       ]
     }
   },
+  "falktx/jackass": {
+    "1.1.0": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        }
+      ]
+    }
+  },
   "falktx/carla": {
     "2.5.9": {
       "recs": [
