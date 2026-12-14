@@ -2,7 +2,7 @@ name: Math Sonify
 author: Matthew Busel
 description: Generative synth that plays chaos math live. 53 dynamical systems (Lorenz, Rossler, Kuramoto, Three-Body and more) drive 9 sonification modes and 20 scales, with MIDI export, a scene arranger and a headless WAV renderer.
 license: mit
-type: instrument
+type: tool
 tags:
   - Synth
   - Generative
@@ -12,7 +12,6 @@ tags:
   - Midi Export
 url: https://github.com/Mattbusel/math-sonify
 image: https://open-audio-stack.github.io/open-audio-stack-registry/apps/mattbusel/math-sonify/math-sonify.jpg
-audio: https://open-audio-stack.github.io/open-audio-stack-registry/apps/mattbusel/math-sonify/math-sonify.flac
 date: '2026-10-04T07:35:02Z'
 changes: |-
   - Prebuilt standalone app for Windows, macOS (Apple Silicon and Intel) and Linux

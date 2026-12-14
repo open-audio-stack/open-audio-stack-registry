@@ -1,3 +1,4 @@
+import { statSync } from 'fs';
 import {
   apiStream,
   dirCreate,
@@ -12,6 +13,7 @@ import {
   pathGetVersion,
   PluginFile,
   PresetFile,
+  RegistryType,
   ProjectFile,
 } from '@open-audio-stack/core';
 import path from 'path';
@@ -42,7 +44,9 @@ if (imageResult.status === 'converted') {
 }
 
 // Report schema errors one per line, instead of letting addVersion() throw a raw JSON dump.
-const schemaErrors = packageErrors(pkgJson);
+// The path is src/<registry type>/<org>/<package>/<version>/index.yaml
+const registryType = Object.values(RegistryType).find(type => filePath.split(/[\\/]/).includes(type));
+const schemaErrors = packageErrors(pkgJson, registryType);
 if (schemaErrors.length > 0) {
   console.error(formatIssues(`${slug}/${version}`, schemaErrors, pkgJson));
   console.error(`\n${schemaErrors.length} validation error(s). Fix these and run validate again.`);
@@ -104,23 +108,24 @@ for (const type in pkgJson.files) {
   pkg.logErrors(errorsFile);
 }
 
-// Ensure image and audio files exist locally in registry
+// Ensure image and audio files exist locally in registry, and have content
+const isMissingOrEmpty = (filePath: string) => !fileExists(filePath) || statSync(filePath).size === 0;
 const audioPathLocal = pkgJson.audio?.replace('https://open-audio-stack.github.io/open-audio-stack-registry/', 'src/');
-if (audioPathLocal && !fileExists(audioPathLocal)) {
+if (audioPathLocal && isMissingOrEmpty(audioPathLocal)) {
   hasErrors = true;
   pkg.logErrors([
     {
-      message: 'File does not exist locally',
+      message: 'File does not exist locally or is empty',
       path: [audioPathLocal],
     },
   ] as ZodIssue[]);
 }
 const imagePathLocal: string = pkgJson.image.replace(registryUrl, 'src/');
-if (!fileExists(imagePathLocal)) {
+if (isMissingOrEmpty(imagePathLocal)) {
   hasErrors = true;
   pkg.logErrors([
     {
-      message: 'File does not exist locally',
+      message: 'File does not exist locally or is empty',
       path: [imagePathLocal],
     },
   ] as ZodIssue[]);
