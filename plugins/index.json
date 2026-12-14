@@ -18373,14 +18373,14 @@
             "size": 481838512,
             "sha256": "ba95221d32fb6386c5d0a0799b93904fd55520aca017c5f121da290075c140c0",
             "url": "https://github.com/sfzinstruments/karoryfer.black-and-green-guitars/releases/download/v1.000/Karoryfer_Black_And_Green_Guitars_1000.zip",
-            "downloads": 13801
+            "downloads": 13802
           }
         ],
         "verified": true,
-        "downloads": 13801
+        "downloads": 13802
       }
     },
-    "downloads": 13801
+    "downloads": 13802
   },
   "sfzinstruments/bear-sax": {
     "slug": "sfzinstruments/bear-sax",
@@ -32349,14 +32349,14 @@
             "size": 4706043,
             "sha256": "d0fe5d00d9f6b107eaf912694e1295343b5a05ca1581335dd251942832035282",
             "url": "https://github.com/MikeMorenoDSP/EP-MK1/releases/download/v2.4/EP-MK1-Windows64.zip",
-            "downloads": 650
+            "downloads": 651
           }
         ],
         "verified": true,
-        "downloads": 1305
+        "downloads": 1306
       }
     },
-    "downloads": 1305
+    "downloads": 1306
   },
   "midilab/jc303": {
     "slug": "midilab/jc303",
@@ -52590,7 +52590,8 @@
             "type": "installer",
             "size": 31707844,
             "sha256": "90ca7327e3d2e1857ac55691471af5a51bebd4255e8a9b041bb90322ecd5d42e",
-            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.deb"
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.deb",
+            "downloads": 135
           },
           {
             "systems": [
@@ -52608,7 +52609,8 @@
             "type": "installer",
             "size": 8166112,
             "sha256": "423b50d3173b14ae6775202297e67c062d8d27ebdfdfffaf28dca0cbc0856697",
-            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.exe"
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.exe",
+            "downloads": 184
           },
           {
             "systems": [
@@ -52630,12 +52632,15 @@
             "type": "installer",
             "size": 47552249,
             "sha256": "35cb0fa7f00874d252d35252daad5762cc18a58b91f9ff23f9fa421127a7291b",
-            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.pkg"
+            "url": "https://github.com/FigBug/Organ/releases/download/v1.0.14/Organ.pkg",
+            "downloads": 118
           }
         ],
-        "verified": true
+        "verified": true,
+        "downloads": 437
       }
-    }
+    },
+    "downloads": 437
   },
   "figbug/mverb": {
     "slug": "figbug/mverb",
@@ -61066,8 +61071,7 @@
             "type": "archive",
             "size": 1998025,
             "sha256": "9bcf459c0448839d9c9c7a3292077fa8b86ff3521d2fa4c0ff7510978131be24",
-            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_macOS.zip",
-            "downloads": 80
+            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_macOS.zip"
           },
           {
             "systems": [
@@ -61084,15 +61088,12 @@
             "type": "archive",
             "size": 965140,
             "sha256": "45744215fa4adc91f267b52c7f388eb9d6ee7069eb9f85b69d4bb85a63471dcd",
-            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_win.zip",
-            "downloads": 87
+            "url": "https://github.com/DanielRudrich/ABComparisonPlugin/releases/download/v1.4.0/ABComparison_win.zip"
           }
         ],
-        "verified": true,
-        "downloads": 167
+        "verified": true
       }
-    },
-    "downloads": 167
+    }
   },
   "dan-k-k/vocal-gate": {
     "slug": "dan-k-k/vocal-gate",
@@ -63609,6 +63610,75 @@
       }
     },
     "downloads": 212
+  },
+  "ccne4mocc/nrum-seq": {
+    "slug": "ccne4mocc/nrum-seq",
+    "version": "1.0.7",
+    "versions": {
+      "1.0.7": {
+        "name": "Nrum Seq",
+        "author": "nKira / feN",
+        "description": "Algorithmic percussion MIDI sequencer (CLAP/VST3) with 40 generative modes across rhythm, stochastic, chaos/physics, fractal, cellular, geometric, number theory and music theory.",
+        "license": "gpl-3.0",
+        "type": "generator",
+        "tags": [
+          "Sequencer",
+          "MIDI",
+          "Drums",
+          "Generative Music",
+          "Algorithmic Composition",
+          "Cellular Automata",
+          "Fractal"
+        ],
+        "url": "https://github.com/ccne4mocc/nrum-seq",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/ccne4mocc/nrum-seq/nrum-seq.jpg",
+        "date": "2026-11-30T00:28:00Z",
+        "changes": "Auto regeneration stays off while the base interval is 0; settings written atomically.",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap"
+            ],
+            "type": "archive",
+            "size": 9520056,
+            "sha256": "6b0682a9abf91ab1def91df8d8ad78e779da6e6689befeafa94db2672281eeb0",
+            "url": "https://github.com/ccne4mocc/nrum-seq/releases/download/v1.0.7/nrum-seq-v1.0.7-linux-x86_64.tar.gz",
+            "downloads": 22
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "clap"
+            ],
+            "type": "archive",
+            "size": 9520874,
+            "sha256": "2e382511f7acf95bd7cbd9a502768727a1de4bc2d5c9d33199ce2c00aa821858",
+            "url": "https://github.com/ccne4mocc/nrum-seq/releases/download/v1.0.7/nrum-seq-v1.0.7-windows-x86_64.zip",
+            "downloads": 20
+          }
+        ],
+        "verified": true,
+        "downloads": 42
+      }
+    },
+    "downloads": 42
   },
   "ccne4mocc/nelody-seq": {
     "slug": "ccne4mocc/nelody-seq",
@@ -68073,7 +68143,7 @@
             "size": 7612454,
             "sha256": "5d026f53504f9303ae2a4a635cf6fdfc50ab9c947cbc0a20ecb5c8f323402dab",
             "url": "https://github.com/asb2m10/dexed/releases/download/v0.9.8/dexed-0.9.8-lnx.zip",
-            "downloads": 9788
+            "downloads": 9789
           },
           {
             "systems": [
@@ -68118,10 +68188,10 @@
           }
         ],
         "verified": true,
-        "downloads": 199229
+        "downloads": 199230
       }
     },
-    "downloads": 419415
+    "downloads": 419416
   },
   "arunas-cesonis/live-sampler": {
     "slug": "arunas-cesonis/live-sampler",
