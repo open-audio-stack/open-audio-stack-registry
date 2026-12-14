@@ -1495,14 +1495,14 @@
               "size": 168465334,
               "sha256": "475c577f8f42061abc8eef0d6648d772bef87fecd1e81cbf4e82e8a651669c56",
               "url": "https://github.com/openutau/OpenUtau/releases/download/0.1.576/OpenUtau-win-x64.zip",
-              "downloads": 49923
+              "downloads": 49926
             }
           ],
           "verified": true,
-          "downloads": 154536
+          "downloads": 154539
         }
       },
-      "downloads": 154536
+      "downloads": 154539
     },
     "openavproductions/openav-luppp": {
       "slug": "openavproductions/openav-luppp",
@@ -2307,7 +2307,7 @@
               "size": 39008833,
               "sha256": "e5aa82086dc67817a763f3e54aa0786cdca590f26981584c07f9ff2ff1fb0503",
               "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg",
-              "downloads": 233814
+              "downloads": 233815
             },
             {
               "systems": [
@@ -2322,7 +2322,7 @@
               "size": 45684020,
               "sha256": "bcf9d6693cf4000df4a4c705afb8bbaa30a3caf4e146939c983cc31eecb66eb0",
               "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.14.dmg",
-              "downloads": 306752
+              "downloads": 306753
             },
             {
               "systems": [
@@ -2356,10 +2356,10 @@
             }
           ],
           "verified": true,
-          "downloads": 5868208
+          "downloads": 5868210
         }
       },
-      "downloads": 5868208
+      "downloads": 5868210
     },
     "lemonxah/zestbay": {
       "slug": "lemonxah/zestbay",
@@ -3561,6 +3561,88 @@
         }
       },
       "downloads": 26
+    },
+    "gillesdegottex/fmit": {
+      "slug": "gillesdegottex/fmit",
+      "version": "1.4.7",
+      "versions": {
+        "1.4.7": {
+          "name": "FMIT",
+          "author": "Gilles Degottex",
+          "description": "Free Music Instrument Tuner. Shows the pitch of a played note in real time, with tuning error, spectrum and scope views for tuning instruments and checking intonation.",
+          "license": "gpl-2.0",
+          "type": "tool",
+          "tags": [
+            "Tuner",
+            "Instrument Tuner",
+            "Pitch Detection",
+            "Analyzer"
+          ],
+          "url": "https://github.com/gillesdegottex/fmit",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/apps/gillesdegottex/fmit/fmit.jpg",
+          "date": "2026-11-19T17:23:04Z",
+          "changes": "Modernized Linux packaging metadata: AppStream metadata is installed in the new standard location.",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64"
+              ],
+              "contains": [
+                "app"
+              ],
+              "type": "installer",
+              "size": 38842927,
+              "sha256": "24e269c7cf98cfcc6952a8983e32f049d0e4a135d5ed189b6d6cfe127395ad55",
+              "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7.dmg",
+              "downloads": 62
+            },
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "elf"
+              ],
+              "type": "installer",
+              "size": 356048,
+              "sha256": "9ea55edfe6e7ba6ec065c325b8b1abed4266f0b7e2283716c7e1a1ccaa9462f6",
+              "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_amd64.deb",
+              "downloads": 37
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "exe"
+              ],
+              "type": "installer",
+              "size": 71780868,
+              "sha256": "04984b15ad88925812ae77bdff203098fcec6cea3c5c0eddfb57790c972c977d",
+              "url": "https://github.com/gillesdegottex/fmit/releases/download/v1.4.7/fmit_1.4.7_win64.exe",
+              "downloads": 276
+            }
+          ],
+          "verified": true,
+          "downloads": 375
+        }
+      },
+      "downloads": 375
     },
     "gbevin/sendmidi": {
       "slug": "gbevin/sendmidi",
@@ -58293,7 +58375,8 @@
               "type": "installer",
               "size": 30250868,
               "sha256": "dd7fa60809c8a5bca8c2b83ac7879da14c56d3fb93ec002bc27f7ca49a48e2b2",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.deb"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.deb",
+              "downloads": 58
             },
             {
               "systems": [
@@ -58312,7 +58395,8 @@
               "type": "installer",
               "size": 7938208,
               "sha256": "25ae26c25667e83c20895fcd5279af3da4e56bf92cf233136248af354732df9e",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.exe"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.exe",
+              "downloads": 74
             },
             {
               "systems": [
@@ -58333,12 +58417,15 @@
               "type": "installer",
               "size": 45599405,
               "sha256": "56f30fa798fd5719ee36f15b063ba8f6b1d8caef269a6b766fcb09778a072609",
-              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.pkg"
+              "url": "https://github.com/FigBug/PAPU/releases/download/v1.2.10/PAPU.pkg",
+              "downloads": 71
             }
           ],
-          "verified": true
+          "verified": true,
+          "downloads": 203
         }
-      }
+      },
+      "downloads": 203
     },
     "figbug/organ": {
       "slug": "figbug/organ",
@@ -66733,8 +66820,7 @@
               "type": "archive",
               "size": 62492448,
               "sha256": "1b20d510c7c83ce6cac382040d580fa6105bf2e0d1913a67ac687aaf4509b72a",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.clap",
-              "downloads": 29
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.clap"
             },
             {
               "systems": [
@@ -66751,8 +66837,7 @@
               "type": "archive",
               "size": 45903981,
               "sha256": "0da5b25380391350bcdc48b92bbfa4045b5b35ed8e19bb32eef3fa04d7af06dc",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.vst3.tar.gz",
-              "downloads": 43
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-linux-v3.0.0.vst3.tar.gz"
             },
             {
               "systems": [
@@ -66770,8 +66855,7 @@
               "type": "archive",
               "size": 89048695,
               "sha256": "a9f545b9fb5a54da031097a3a6610788f41e4e982c7289235c8aa1e4b9c82052",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.clap.zip",
-              "downloads": 5
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.clap.zip"
             },
             {
               "systems": [
@@ -66789,8 +66873,7 @@
               "type": "archive",
               "size": 89048695,
               "sha256": "a9f545b9fb5a54da031097a3a6610788f41e4e982c7289235c8aa1e4b9c82052",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.vst3.zip",
-              "downloads": 6
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-mac-v3.0.0.vst3.zip"
             },
             {
               "systems": [
@@ -66807,8 +66890,7 @@
               "type": "archive",
               "size": 59355136,
               "sha256": "406bb55925c102db6d233c37389c370212f4ae7d1e1731870f63ed3a48094566",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.clap",
-              "downloads": 19
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.clap"
             },
             {
               "systems": [
@@ -66825,15 +66907,13 @@
               "type": "archive",
               "size": 59355136,
               "sha256": "406bb55925c102db6d233c37389c370212f4ae7d1e1731870f63ed3a48094566",
-              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.vst3",
-              "downloads": 27
+              "url": "https://github.com/danielwray/neampmod-the-tweed/releases/download/v3.0.0/neampmod-the-tweed-win-v3.0.0.vst3"
             }
           ],
-          "verified": true,
-          "downloads": 129
+          "verified": true
         }
       },
-      "downloads": 322
+      "downloads": 193
     },
     "danielrudrich/abcomparisonplugin": {
       "slug": "danielrudrich/abcomparisonplugin",
