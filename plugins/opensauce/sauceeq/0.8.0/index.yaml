@@ -1,0 +1,50 @@
+name: SauceEQ
+author: Leigh
+description: Zero-latency parametric EQ with a spectrum analyzer and dynamic bands, written in Rust. Developed on Linux first; CLAP and VST3 for Linux, macOS and Windows.
+license: mit
+type: effect
+tags:
+  - Equalizer
+  - Parametric EQ
+  - Spectrum Analyzer
+  - Dynamic EQ
+  - Linux Audio
+url: https://github.com/OpenSauce/SauceEQ
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/opensauce/sauceeq/sauceeq.jpg
+date: '2026-12-13T20:53:39Z'
+changes: 'Fades, a clearer bypass and the final pieces of the design. New Hints and Frequency readout switches in the ? menu, saved with the plugin state.'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 13522931
+    sha256: a2c0ac1f0a7bb141e3233d29b3c926ccf1095cba5301ede5d40b1f66ca322140
+    url: https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-linux-x86_64.tar.gz
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 21096350
+    sha256: dd2ddeb4228fb5a9a7f8b930da6359b9ff3e6508af4345e48dc32c36fcd41711
+    url: https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-macos-universal.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 11508561
+    sha256: 7fcd5b996e6f66a332fec0c98a23c07c0a2cb86e72774af0b1be8fe4fcf47e99
+    url: https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-windows-x86_64.zip
