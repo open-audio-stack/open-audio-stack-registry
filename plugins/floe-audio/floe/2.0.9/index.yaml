@@ -1,0 +1,117 @@
+name: Floe
+author: Floe
+description: A streamlined sample-based instrument platform that loads and plays sample libraries in the Floe format.
+license: gpl-3.0
+type: instrument
+tags:
+  - Sampler
+  - Sample Library
+url: https://github.com/floe-audio/Floe
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/floe-audio/floe/floe.jpg
+date: '2026-12-08T13:05:34Z'
+changes: '- Windows installer: give more fitting advice when security software blocks a fresh install
+
+  - AU and VST3: if Floe hits an internal error it now stops itself rather than closing your DAW...'
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - clap
+    type: archive
+    size: 14583959
+    sha256: d2b85e2ab9bff1ff8259a82411a443a8750b35c4c5776f0547603d6645a303ab
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-CLAP-v2.0.9-Linux.tar.gz
+  - systems:
+      - type: mac
+        min: 10.15
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - component
+      - clap
+    type: archive
+    size: 35779905
+    sha256: aa3feef2973bdb887cdf117e0c465a972e8d12c51dcd5108bfc433a78a0450e2
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Apple-Silicon.zip
+  - systems:
+      - type: mac
+        min: 10.15
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+    type: archive
+    size: 36520941
+    sha256: 762387e3d3f63ded8ef2123290d9f66337975ee8d8839f70f01bca09ce0fe816
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Intel.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 34396999
+    sha256: 24d2cfede6697660296713bca213e6858c5163eba40d2238b36f68dfb5af24e9
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-Windows.zip
+  - systems:
+      - type: mac
+        min: 10.15
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - component
+      - clap
+    type: archive
+    size: 36055628
+    sha256: ee490bbd4bb28bcdba748d7bb1a88640d9ef3b6a6bcebf714faba8933068c198
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-macOS-Apple-Silicon.zip
+  - systems:
+      - type: mac
+        min: 10.15
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+    type: archive
+    size: 36785501
+    sha256: c0ec9004927be15e485b807cd6f52f03733b697341a06c0dad287b5159de7d7d
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-macOS-Intel.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 29779345
+    sha256: 72b6fa8d603c9f6abecb11fce8764a2edbe3e6a24a8a03dcedc29f1a91b27a35
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-Windows.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 15043912
+    sha256: 426f754554a4d4e36a75f034eb56e1a7b5e6a783cf857e2b5fc6b825a48a6a7c
+    attested: true
+    url: https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-VST3-v2.0.9-Linux.tar.gz
