@@ -1,0 +1,63 @@
+name: DuskVerb 2
+author: Dusk Audio
+description: Algorithmic reverb with multiple engines including plate, chamber, room, hall, spring, gated, shimmer and reverse, with factory presets, ducking and tone controls. Free alternative to Aurora and Raum.
+license: gpl-3.0
+type: effect
+tags:
+  - Reverb
+  - Plate
+  - Shimmer
+url: https://github.com/dusk-audio/dusk-audio-plugins
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/dusk-audio/duskverb-2/duskverb-2.jpg
+date: '2026-11-27T17:07:42Z'
+changes: "- 21 new factory programs in seven families\n- Eight new engines, including Room, Hall II and Studio Plates\n- Lower CPU use on the new engines"
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: archive
+    size: 6413489
+    sha256: 2f9edc37342b299ee1cde0a8dcf2a388847e7dd2509724a088eb4ec7efcf58a4
+    url: https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-linux-arm64.zip
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: archive
+    size: 6753658
+    sha256: d5a6ecdc8e7b21db8ba40413c6793b2ba78aa84efb5521ffb7e9bdc2d3cdb6ff
+    url: https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-linux.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+      - lv2
+    type: archive
+    size: 14943067
+    sha256: e3d60cf275e1de651571830a57567ebc47e7c5ef6a4ccad1e665c3622f7897c6
+    url: https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-macos.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+    type: archive
+    size: 3118729
+    sha256: ba1991b23f4e3a7c3b3e37bd6d7e2ca8558921289b1190d36399dbeb501dd12f
+    url: https://github.com/dusk-audio/dusk-audio-plugins/releases/download/duskverb-2-v1.1.0/duskverb-2-windows.zip
