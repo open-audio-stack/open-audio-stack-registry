@@ -81,6 +81,23 @@ The issue body will contain a `url:` field with the package homepage. Extract al
 
 If no URL was provided or found, ask the user to supply one before proceeding.
 
+### Package types
+
+Decide which top-level type the package is before generating files. Each type has its own `src/` folder, `type` values, `contains` values and extra fields. See the <a href="specification.md">specification</a> for the full field list.
+
+| Type    | Folder         | What qualifies                                                                    | `type` values                                                         | `contains` values                   | Extra fields                     | Reference yaml                                                     |
+| :------ | :------------- | :-------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :---------------------------------- | :------------------------------- | :----------------------------------------------------------------- |
+| App     | `src/apps`     | Standalone software with no plugin format: DAWs, editors, tools, validators, etc. | `daw`, `editor`, `manager`, `player`, `recorder`, `tool`, `validator` | optional: `elf`, `exe`, `app`       | none                             | [clapinfo](src/apps/free-audio/clapinfo/1.2.2/index.yaml)          |
+| Plugin  | `src/plugins`  | Ships at least one plugin format (VST, VST3, CLAP, AU, LV2, AAX, etc.)            | `instrument`, `effect`, `sampler`, `generator`, `tool`                | plugin formats, e.g. `vst3`, `clap` | none                             | [surge](src/plugins/surge-synthesizer/surge/1.3.4/index.yaml)      |
+| Preset  | `src/presets`  | Sound settings or patches loaded into a plugin                                    | `chain`, `layout`, `mapping`, `patch`, `pattern`, `theme`             | preset formats, e.g. `fxp`          | `plugins`: required plugin slugs | [floating-rhodes](src/presets/jh/floating-rhodes/1.0.0/index.yaml) |
+| Project | `src/projects` | A song or session file opened in a DAW                                            | `audiobook`, `dj`, `performance`, `podcast`, `remix`, `song`, `score` | project formats, e.g. `als`, `rpp`  | `plugins`: required plugin slugs | [banwer](src/projects/kmt/banwer/1.0.1/index.yaml)                 |
+
+Notes:
+
+- **Presets and projects must list their dependencies.** Use the plugin's registry slug and the version it was made with, e.g. `plugins: { surge-synthesizer/surge: 1.3.1 }`. Check that every listed slug exists under `src/plugins`. Projects may also list `presets` the same way (optional, see the specification).
+- **Authoritative values** live in `@open-audio-stack/core`: `node_modules/@open-audio-stack/core/build/types/` (`AppType`, `PluginType`, `PresetType`, `ProjectType`, `PluginFormat`, `PresetFormat`, `ProjectFormat`).
+- **Plugin vs. app**: see "App vs. plugin" in step 3b.
+
 ### Step 2: Route each URL
 
 For each URL, determine how to proceed:
@@ -108,7 +125,7 @@ If this returns an error, the repository does not exist or is private. Inform th
 
 **3b. Valid content type**
 
-Confirm the repository is an audio application, plugin, preset, or project — not a library, framework, DAW, or unrelated tool. Read the repository description and README to decide. If it is not a valid content type for this registry, inform the user and stop.
+Confirm the repository is an audio app, plugin, preset, or project (see [Package types](#package-types)) — not a library, framework, or unrelated tool. DAWs and other full applications are valid **apps** (type `daw`). Read the repository description and README to decide. If it is not a valid content type for this registry, inform the user and stop.
 
 Check these before spending any time on 3d/3e/3f — each one has burned a tracking issue on a repo that was never going to qualify:
 
@@ -116,7 +133,7 @@ Check these before spending any time on 3d/3e/3f — each one has burned a track
 - **Python CLI / research library, not a packaged plugin**: a `pip install`-style tool, a bare inference script, or a library meant to be imported (even one that happens to process audio) isn't a plugin/app/preset/project just because it's audio-related. Look for an actual installable artifact (VST/CLAP/AU/standalone binary), not a `requirements.txt` and a CLI entrypoint.
 - **Orphaned / abandoned**: check the last commit date (`gh repo view <org>/<repo> --json pushedAt`) alongside the README. No commits or releases in a year or more, combined with an explicit "alpha"/"unfinished"/"WIP" self-description, means the gap is very unlikely to close — don't file on the assumption someone is still working on it.
 
-**App vs. plugin**: if the release ships any plugin format (`vst`/`vst3`/`component`/`clap`/`lv2`/`aax`/etc.), add it under `src/plugins` even if it also ships a standalone build — the plugin formats are usually the primary distribution. Only use `src/apps` when **none** of the release assets contain a plugin format (pure standalone executables, installers, CLI tools). When unsure, inspect the assets first (see `contains` below) before picking a folder — several submissions this way round needed a late move from `src/plugins` to `src/apps` after fetch had already run, which is wasted work you can avoid by checking formats before generating files.
+**App vs. plugin** (a plugin that also ships a standalone build is a plugin; a DAW is always an app): if the release ships any plugin format (`vst`/`vst3`/`component`/`clap`/`lv2`/`aax`/etc.), add it under `src/plugins` even if it also ships a standalone build — the plugin formats are usually the primary distribution. Only use `src/apps` when **none** of the release assets contain a plugin format (pure standalone executables, installers, CLI tools). When unsure, inspect the assets first (see `contains` below) before picking a folder — several submissions this way round needed a late move from `src/plugins` to `src/apps` after fetch had already run, which is wasted work you can avoid by checking formats before generating files.
 
 **3c. No existing entry or open PR**
 
@@ -206,7 +223,7 @@ If neither condition is met, inform the user, file/update an upstream tracking i
 
 Only file a tracking issue for a repo that already passed 3b (valid plugin/app/preset/project content) and fails purely on 3d (license), 3e (releases/binaries), or the `image` requirement (see [Reviewing and correcting the output](#reviewing-and-correcting-the-output) below) — a genuinely fixable gap. **Never** file one for a repo that fails 3b itself; that's an out-of-scope repo, not a "few small changes" ask. Telling the two apart takes judgment beyond the initial 3b pass, since a repo's one-line description can call itself a "plugin" while its own README says otherwise:
 
-- **Content type invalid** — a library/framework/source-module meant for embedding (even if some third-party list describes it as "a plugin"), a DAW or full application, a research/training repo with no packaged distributable, or a browser-only tool with no installable artifact at all (no systems/binary concept applies). Read past the one-line description; check what the README actually says the project _is_ and how it's meant to be used. The README's own words are usually the tell — treat any of these phrases as a strong signal to stop and re-read the whole README before filing, not just skim past them: "learning resource," "code example(s)," "experimental," "thesis"/"demo," "proof of concept." A repo that describes itself this way is telling you directly it isn't meant for general use, regardless of what license/release/image status it happens to have.
+- **Content type invalid** — a library/framework/source-module meant for embedding (even if some third-party list describes it as "a plugin"), a research/training repo with no packaged distributable, or a browser-only tool with no installable artifact at all (no systems/binary concept applies). Read past the one-line description; check what the README actually says the project _is_ and how it's meant to be used. The README's own words are usually the tell — treat any of these phrases as a strong signal to stop and re-read the whole README before filing, not just skim past them: "learning resource," "code example(s)," "experimental," "thesis"/"demo," "proof of concept." A repo that describes itself this way is telling you directly it isn't meant for general use, regardless of what license/release/image status it happens to have.
 - **Fork exists only to feed a bundler/host project** — a fork whose own description says it exists to pull upstream code into a different host app/bundle (e.g. "downstream fork to aid in bundling into X") has no intention of shipping its own releases or images, even if it welcomes contributions. This isn't quite the same as "content type invalid" (the underlying plugin format may be real) — it's that _this particular repo_ isn't the place a release will ever come from.
 - **Maintainer disclaims the distributable form** — the README explicitly says a mode is unmaintained/untested/"do not use," or redirects users to a different, already-registered project instead. Treat this the same as failing 3b: the plugin/app form doesn't really exist to package.
 - **Maintainer already opted out** — if the package was previously in the registry and removed at its own maintainer's deliberate request (check recent PRs/commits touching that path), don't re-add or re-file; respect that decision.
@@ -250,6 +267,8 @@ Use these reference yaml files as starting points:
 Update `.yaml` details to match your package. Refer to the <a href="specification.md">Open Audio Registry Specification</a> for all the possible fields and values allowed.
 
 ### Running GitHub repo fetch script
+
+The fetch script currently generates **plugin** packages only (it writes to `src/plugins`). For an app, preset or project, run it and move the output to the right folder, or copy the reference yaml for that type and fill it in by hand. Then adjust `type`, `contains` and any extra fields (e.g. `plugins` dependencies) using the [Package types](#package-types) table.
 
 For GitHub repos, run the fetch script with the repository url and an optional version tag:
 
