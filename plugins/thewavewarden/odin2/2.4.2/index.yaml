@@ -1,0 +1,69 @@
+name: Odin 2
+author: TheWaveWarden
+description: 24-voice polyphonic synthesizer with filter emulations and a modulation matrix, supporting classic analog waveforms and custom-drawn waves.
+license: gpl-3.0
+type: instrument
+tags:
+  - Synthesizer
+  - Polyphonic
+  - Analog
+  - Modulation Matrix
+url: https://github.com/TheWaveWarden/odin2
+audio: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/thewavewarden/odin2/odin2.flac
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/thewavewarden/odin2/odin2.jpg
+date: '2026-12-15T22:05:24Z'
+changes: |-
+  - Aldrich font on Linux and macOS is now scaled to match Windows metrics
+  - popup menus now open asynchronously
+  - These GitHub installers are built automatically and are not code-signed; signed installers are available at https://thewavewarden.com/odin2
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: installer
+    size: 61840120
+    sha256: 3dfe42fccd2cd4fee7d7a7e93f905bd1c90a1b4c53ad81c4eedc318c5162534c
+    url: https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2-synth_2.4-2.deb
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: archive
+    size: 66599206
+    sha256: 003839477e43ccaf84fe49df6e7f76c83c7978f99a612ec2d6d97c5bea62cd4e
+    url: https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2Linux.zip
+  - systems:
+      - type: mac
+        min: 10.13
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - clap
+    type: installer
+    size: 132678614
+    sha256: b535ec02ca12cbbffc094c1dade69149d3ac711b3da77a5a874b77699370b6f5
+    url: https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - clap
+      - lv2
+    type: installer
+    size: 41117713
+    sha256: 492178a13e9f4c88704b7d68fc23c946f9fb295d6b3499beae7acf4a35e994d1
+    url: https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2WinInstaller.exe

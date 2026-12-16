@@ -35,7 +35,7 @@
             "sha256": "d2b85e2ab9bff1ff8259a82411a443a8750b35c4c5776f0547603d6645a303ab",
             "attested": true,
             "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-CLAP-v2.0.9-Linux.tar.gz",
-            "downloads": 29
+            "downloads": 30
           },
           {
             "systems": [
@@ -57,7 +57,7 @@
             "sha256": "aa3feef2973bdb887cdf117e0c465a972e8d12c51dcd5108bfc433a78a0450e2",
             "attested": true,
             "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Apple-Silicon.zip",
-            "downloads": 94
+            "downloads": 96
           },
           {
             "systems": [
@@ -79,7 +79,7 @@
             "sha256": "762387e3d3f63ded8ef2123290d9f66337975ee8d8839f70f01bca09ce0fe816",
             "attested": true,
             "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Intel.zip",
-            "downloads": 28
+            "downloads": 32
           },
           {
             "systems": [
@@ -99,7 +99,7 @@
             "sha256": "24d2cfede6697660296713bca213e6858c5163eba40d2238b36f68dfb5af24e9",
             "attested": true,
             "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-Windows.zip",
-            "downloads": 191
+            "downloads": 215
           },
           {
             "systems": [
@@ -163,7 +163,7 @@
             "sha256": "72b6fa8d603c9f6abecb11fce8764a2edbe3e6a24a8a03dcedc29f1a91b27a35",
             "attested": true,
             "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-Windows.zip",
-            "downloads": 43
+            "downloads": 57
           },
           {
             "systems": [
@@ -186,7 +186,7 @@
           }
         ],
         "verified": true,
-        "downloads": 454
+        "downloads": 499
       },
       "2.0.5": {
         "name": "Floe",
@@ -543,6 +543,6 @@
         "downloads": 516
       }
     },
-    "downloads": 1643
+    "downloads": 1688
   }
 }

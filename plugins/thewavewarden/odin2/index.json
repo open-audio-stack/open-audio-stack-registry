@@ -1,8 +1,8 @@
 {
   "slug": "thewavewarden/odin2",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "versions": {
-    "2.4.1": {
+    "2.4.2": {
       "name": "Odin 2",
       "author": "TheWaveWarden",
       "description": "24-voice polyphonic synthesizer with filter emulations and a modulation matrix, supporting classic analog waveforms and custom-drawn waves.",
@@ -15,9 +15,10 @@
         "Modulation Matrix"
       ],
       "url": "https://github.com/TheWaveWarden/odin2",
+      "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/thewavewarden/odin2/odin2.flac",
       "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/thewavewarden/odin2/odin2.jpg",
-      "date": "2025-05-30T11:17:00Z",
-      "changes": "Nightly build of the devel branch, containing the newest features in development. Presets created with these builds are not guaranteed to be compatible with following releases.",
+      "date": "2026-12-15T22:05:24Z",
+      "changes": "- Aldrich font on Linux and macOS is now scaled to match Windows metrics\n- popup menus now open asynchronously\n- These GitHub installers are built automatically and are not code-signed; signed installers are available at https://thewavewarden.com/odin2",
       "files": [
         {
           "systems": [
@@ -34,9 +35,9 @@
             "lv2"
           ],
           "type": "installer",
-          "size": 61833878,
-          "sha256": "b0c5e1f27f3e20725eff5ece545122a1bd63468e91e3675125e72d1523229ef6",
-          "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2-synth_2.4-1.deb"
+          "size": 61840120,
+          "sha256": "3dfe42fccd2cd4fee7d7a7e93f905bd1c90a1b4c53ad81c4eedc318c5162534c",
+          "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2-synth_2.4-2.deb"
         },
         {
           "systems": [
@@ -53,9 +54,9 @@
             "lv2"
           ],
           "type": "archive",
-          "size": 66588004,
-          "sha256": "462c4fffda99ff91a6c362d8cf41616b50807778ae7a96471753046a799aed63",
-          "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip"
+          "size": 66599206,
+          "sha256": "003839477e43ccaf84fe49df6e7f76c83c7978f99a612ec2d6d97c5bea62cd4e",
+          "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2Linux.zip"
         },
         {
           "systems": [
@@ -70,13 +71,13 @@
           ],
           "contains": [
             "vst3",
-            "clap",
-            "component"
+            "component",
+            "clap"
           ],
           "type": "installer",
-          "size": 132362369,
-          "sha256": "9541a2551b85e6e50a4dcc74905d5edcf66c4f6c25ee91fa500b32738c67cd7f",
-          "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1MacInstaller.pkg"
+          "size": 132678614,
+          "sha256": "b535ec02ca12cbbffc094c1dade69149d3ac711b3da77a5a874b77699370b6f5",
+          "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2MacInstaller.pkg"
         },
         {
           "systems": [
@@ -93,9 +94,9 @@
             "lv2"
           ],
           "type": "installer",
-          "size": 40936418,
-          "sha256": "c8e42d8f67f7a49328de0727bb9e97c7681b02300f1b0ccc5c24d31d065e3ae2",
-          "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe"
+          "size": 41117713,
+          "sha256": "492178a13e9f4c88704b7d68fc23c946f9fb295d6b3499beae7acf4a35e994d1",
+          "url": "https://github.com/TheWaveWarden/odin2/releases/download/v2.4.2/Odin2.4.2WinInstaller.exe"
         }
       ],
       "verified": true
