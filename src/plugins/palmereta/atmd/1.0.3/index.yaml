@@ -1,0 +1,54 @@
+name: ATMD
+author: Alejandro Duarte
+description: Recreation of the Moog Minimoog Model D (1970) monophonic synthesizer with transistor ladder filter.
+license: agpl-3.0
+type: instrument
+tags:
+  - synthesizer
+  - instrument
+  - emulation
+url: https://github.com/palmereta/audio_tools
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/atmd/atmd.jpg
+date: '2026-10-22T18:34:27Z'
+changes: |-
+  What's new:
+
+  - Automating Cutoff and Emphasis is smooth: no more zipper at the host's block rate.
+  - Bypassing in REAPER while a note is held no longer leaves it stuck; renders are reproducible after a re-prepare....
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 31654687
+    sha256: 64e9d2d41f1b1bc4469c85287f3b40ab1338223e7e4f605e248386809d7607eb
+    url: https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-Linux.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - app
+    type: archive
+    size: 60965538
+    sha256: b2da543a81869bf637fdacc40ad345f76ca29055713ad88748e5b378d519e353
+    url: https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-macOS.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - exe
+    type: archive
+    size: 20692840
+    sha256: 02d13c86e8be6fb38b3960056e3f43b8035998a8467db0a6242db48f670812e1
+    url: https://github.com/palmereta/audio_tools/releases/download/atmd-v1.0.3/ATMD-1.0.3-Windows.zip
