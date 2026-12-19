@@ -1,0 +1,55 @@
+name: AT101V
+author: Alejandro Duarte
+description: Recreation of the Roland SH-101 (1982) monophonic synthesizer with arpeggiator and 100-step sequencer.
+license: agpl-3.0
+type: instrument
+tags:
+  - synthesizer
+  - instrument
+  - emulation
+url: https://github.com/palmereta/audio_tools
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at101v/at101v.jpg
+date: '2026-10-23T12:31:47Z'
+changes: |-
+  What's new:
+
+  - The mixer levels (Pulse, Saw, Sub Osc, Noise) and Volume follow automation sample by sample, not in steps of 32 samples.
+  - Manual: why REAPER lists every factory preset twice.
+  ...
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - lv2
+      - elf
+    type: archive
+    size: 25398074
+    sha256: ba6e525456752b469f0818f6551ac85a9a734ee4dd81f4667c2022c6d2705a64
+    url: https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-Linux.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - app
+    type: archive
+    size: 48263317
+    sha256: 54fef8f47e10177aa13518e67aaf99aea9a1496074e14ca8b5e0bd424e4fa9e0
+    url: https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-macOS.zip
+  - systems:
+      - type: win
+    architectures:
+      - x64
+    contains:
+      - vst3
+      - exe
+    type: archive
+    size: 16439734
+    sha256: 08d7865288f4a34416120f35bf2a63b1740b1286c8f268150da50090828e9b8f
+    url: https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-Windows.zip
