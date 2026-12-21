@@ -487,6 +487,7 @@ GET /plugins/{slug}/{version}
 | Audio Units                       | Apple's proprietary plugin format for macOS and iOS.                       | `component` |
 | Avid Audio Extension              | Avid's plugin format for Pro Tools, offering deep integration.             | `aax`       |
 | Clever Audio Plugin               | Modern open-source plugin format designed for performance and flexibility. | `clap`      |
+| JSFX                              | REAPER effect format, also hosted in other DAWs by ysfx.                   | `jsfx`      |
 | LADSPA Version 2                  | Linux-friendly plugin format primarily used in open-source environments.   | `lv2`       |
 | Linux Standalone                  | Linux standalone application.                                              | `elf`       |
 | MacOS Standalone                  | MacOS standalone application.                                              | `app`       |
@@ -620,20 +621,21 @@ GET /projects/{slug}/{version}
 
 ### Project formats
 
-| Name                 | Description                                                            | Value        |
-| :------------------- | :--------------------------------------------------------------------- | :----------- |
-| Ableton Live Project | Used to store all information about a Live set.                        | `als`        |
-| Bitwig Project       | Containing all Bitwig project-related information.                     | `bwproject`  |
-| Cubase Project       | Used to save Steinberg Cubase arrangements and settings.               | `cpr`        |
-| DAWproject Project   | Open standard for storing various audio project settings.              | `dawproject` |
-| FL Studio Project    | Used for saving FL Studio compositions and arrangements.               | `flp`        |
-| Garageband Project   | A package containing audio files and Garageband timeline and settings. | `band`       |
-| LMMS Project         | Music project for open-source, cross-platform software.                | `mmp`        |
-| Logic Project        | Containing all Apple's Logic Pro audio, MIDI, and arrangement data.    | `logic`      |
-| Musescore Project    | Compressed Musescore project along with metadata and image preview.    | `mscz`       |
-| Pro Tools Project    | Used for Avid Pro Tools audio recording and production.                | `ptx`        |
-| Reaper Project       | Containing Reaper tracks, arrangements, and settings.                  | `rpp`        |
-| Sonar Project        | Used for Cakewalk Sonar music production and audio editing.            | `cwp`        |
+| Name                        | Description                                                                                  | Value        |
+| :-------------------------- | :------------------------------------------------------------------------------------------- | :----------- |
+| Ableton Live Project        | Used to store all information about a Live set.                                              | `als`        |
+| Bitwig Project              | Containing all Bitwig project-related information.                                           | `bwproject`  |
+| Cubase Project              | Used to save Steinberg Cubase arrangements and settings.                                     | `cpr`        |
+| DAWproject Project          | Open standard for storing various audio project settings.                                    | `dawproject` |
+| FL Studio Project           | Used for saving FL Studio compositions and arrangements.                                     | `flp`        |
+| Garageband Project          | A package containing audio files and Garageband timeline and settings.                       | `band`       |
+| LMMS Project                | Music project for open-source, cross-platform software. Compressed, the default LMMS format. | `mmpz`       |
+| LMMS Project (uncompressed) | LMMS music project saved as plain XML.                                                       | `mmp`        |
+| Logic Project               | Containing all Apple's Logic Pro audio, MIDI, and arrangement data.                          | `logic`      |
+| Musescore Project           | Compressed Musescore project along with metadata and image preview.                          | `mscz`       |
+| Pro Tools Project           | Used for Avid Pro Tools audio recording and production.                                      | `ptx`        |
+| Reaper Project              | Containing Reaper tracks, arrangements, and settings.                                        | `rpp`        |
+| Sonar Project               | Used for Cakewalk Sonar music production and audio editing.                                  | `cwp`        |
 
 ### Project types
 
@@ -780,19 +782,22 @@ Required file fields: `architectures`, `sha256` (64 characters), `size` (bytes),
 
 ### File formats
 
-| Name                 | Description                                                                          | Value      | Recommended format   |
-| :------------------- | :----------------------------------------------------------------------------------- | :--------- | :------------------- |
-| AppImage             | App package for Linux systems. Does not support headless installation.               | `appimage` |                      |
-| Apple Disk Image     | Disk image format used on macOS. User friendly, but can result in nested installers. | `dmg`      |                      |
-| Apple package        | macOS and iOS software package installer.                                            | `pkg`      | ✅ Mac installer     |
-| Debian package       | Package for Debian-based Linux such as Ubuntu                                        | `deb`      | ✅ Linux installer   |
-| Executable installer | Executable file format used by Windows.                                              | `exe`      |                      |
-| Red Hat package      | Originally developed for Red Hat based enterprise systems.                           | `rpm`      |                      |
-| Tarball              | Compressed archive format common on Linux and Unix systems.                          | `tar.gz`   |                      |
-| Tarball (alt)        | Legacy compressed archive format similar to .tar.gz.                                 | `tgz`      |                      |
-| Windows installer    | Installer format for Windows.                                                        | `msi`      | ✅ Windows installer |
-| Zip                  | Widely-used compressed file format compatible with many operating systems.           | `zip`      | ✅ Archive           |
-| 7-Zip                | Archive file format which compresses files and folders into a single file.           | `7z`       |                      |
+| Name                   | Description                                                                          | Value      | Recommended format   |
+| :--------------------- | :----------------------------------------------------------------------------------- | :--------- | :------------------- |
+| AppImage               | App package for Linux systems. Does not support headless installation.               | `appimage` |                      |
+| Apple Disk Image       | Disk image format used on macOS. User friendly, but can result in nested installers. | `dmg`      |                      |
+| Apple package          | macOS and iOS software package installer.                                            | `pkg`      | ✅ Mac installer     |
+| Debian package         | Package for Debian-based Linux such as Ubuntu                                        | `deb`      | ✅ Linux installer   |
+| Executable installer   | Executable file format used by Windows.                                              | `exe`      |                      |
+| Red Hat package        | Originally developed for Red Hat based enterprise systems.                           | `rpm`      |                      |
+| Tarball                | Compressed archive format common on Linux and Unix systems.                          | `tar.gz`   |                      |
+| Tarball (alt)          | Legacy compressed archive format similar to .tar.gz.                                 | `tgz`      |                      |
+| Tarball (bzip2)        | Compressed archive format using bzip2 compression.                                   | `tar.bz2`  |                      |
+| Tarball (uncompressed) | Uncompressed archive format common on Linux and Unix systems.                        | `tar`      |                      |
+| Tarball (xz)           | Compressed archive format using xz compression, common on Linux.                     | `tar.xz`   |                      |
+| Windows installer      | Installer format for Windows.                                                        | `msi`      | ✅ Windows installer |
+| Zip                    | Widely-used compressed file format compatible with many operating systems.           | `zip`      | ✅ Archive           |
+| 7-Zip                  | Archive file format which compresses files and folders into a single file.           | `7z`       |                      |
 
 ### File format recommendations
 
