@@ -1,0 +1,76 @@
+name: LSP Plugins
+author: Vladimir Sadovnikov
+description: A collection of open-source audio effects, synthesizers, and tools designed for music and sound production, primarily on the GNU/Linux platform.
+license: lgpl-3.0
+type: effect
+tags:
+  - Effect
+  - Multiband
+  - Dynamics
+  - Gate
+  - Density
+  - Phase
+  - De-Esser
+  - Breath Control
+url: https://github.com/lsp-plugins/lsp-plugins
+audio: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/lsp-plugins/lsp-plugins/lsp-plugins.flac
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/lsp-plugins/lsp-plugins/lsp-plugins.jpg
+donate: https://www.patreon.com/c/sadko4u
+date: '2026-12-20T22:24:02Z'
+changes: |
+  * Added Stereo Scissors plugin for controlling the stereo image of a track.
+  * Added offline processing support: file loading and other offline jobs now run immediately.
+  * Raised maximum fader gain to +36 dB in Mixer plugins.
+files:
+  - systems:
+      - type: linux
+    architectures:
+      - arm64
+    contains:
+      - clap
+      - lv2
+      - vst3
+      - so
+    type: archive
+    size: 36047948
+    sha256: 97800ade9fa893e831eee2a50d8c34aac447d8649c3432fe12108297b77f0173
+    url: https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-aarch64.7z
+  - systems:
+      - type: linux
+    architectures:
+      - arm32
+    contains:
+      - clap
+      - lv2
+      - vst3
+      - so
+    type: archive
+    size: 32341896
+    sha256: 2abd0974c16bf7a1b6f6c4089b4cb2151d255cc75727fb73d7fabca66f8c97aa
+    url: https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-arm32.7z
+  - systems:
+      - type: linux
+    architectures:
+      - x32
+    contains:
+      - clap
+      - lv2
+      - vst3
+      - so
+    type: archive
+    size: 33166022
+    sha256: 6501c5f7f51e36ebd63ed4585fe85cd42eb9f4360ced752c29c96f65a0a929d6
+    url: https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-i586.7z
+  - systems:
+      - type: linux
+    architectures:
+      - x64
+    contains:
+      - clap
+      - lv2
+      - vst3
+      - so
+    type: archive
+    size: 39013963
+    sha256: ec42b59eae3fb5c8794c4fcc4ffbc3470e61cfa438f1988b71ace350ff1c0f1d
+    url: https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-x86_64.7z
