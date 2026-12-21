@@ -1,0 +1,87 @@
+{
+  "slug": "palmereta/devicenti",
+  "version": "1.0.2",
+  "versions": {
+    "1.0.2": {
+      "name": "DeviceNTI V",
+      "author": "Alejandro Duarte",
+      "description": "FM groovebox for downtempo, trip hop, acid jazz and ambient: four tracks of four-operator FM, an FM drum machine, and a 64-step sequencer with step locks and conditions.",
+      "license": "agpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "synthesizer",
+        "instrument",
+        "emulation"
+      ],
+      "url": "https://github.com/palmereta/audio_tools",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/devicenti/devicenti.jpg",
+      "date": "2026-10-26T14:36:39Z",
+      "changes": "What's new:\n\n- The preset bar: the next-preset arrow was hidden under the LEARN button. The preset box now sits between the title and the buttons, so both arrows show and work, also with a page open.\n...",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 27049693,
+          "sha256": "42c1ec60d29afa4b622d8819d696a87751fa27d0c73220a5e89abad068f6a971",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-Linux.zip",
+          "downloads": 4
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 44439486,
+          "sha256": "eca84ab2243dae70ccd5bf192046255e929acb7adfd86af8b3c2dbff59548a98",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-macOS.zip",
+          "downloads": 6
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 14932602,
+          "sha256": "d7c81570e6bb164b5f0879ecf33395970e5b82c45d28f26536d6b1434d76e755",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-Windows.zip",
+          "downloads": 6
+        }
+      ],
+      "verified": true,
+      "downloads": 16
+    }
+  },
+  "downloads": 16
+}

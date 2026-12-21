@@ -1333,7 +1333,7 @@
               "size": 26912256,
               "sha256": "75e11fa16445f560cb6b021521ddb89e89270d13b83089705d98776f58fd7915",
               "url": "https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/deep-filter-0.5.6-x86_64-pc-windows-msvc.exe",
-              "downloads": 90832
+              "downloads": 90837
             },
             {
               "systems": [
@@ -1353,10 +1353,10 @@
             }
           ],
           "verified": true,
-          "downloads": 377527
+          "downloads": 377532
         }
       },
-      "downloads": 377527
+      "downloads": 377532
     },
     "pkunk/pwrate": {
       "slug": "pkunk/pwrate",
@@ -2424,7 +2424,7 @@
               "size": 39008833,
               "sha256": "e5aa82086dc67817a763f3e54aa0786cdca590f26981584c07f9ff2ff1fb0503",
               "url": "https://github.com/LMMS/lmms/releases/download/v1.2.2/lmms-1.2.2-mac10.13.dmg",
-              "downloads": 234846
+              "downloads": 234848
             },
             {
               "systems": [
@@ -2473,10 +2473,10 @@
             }
           ],
           "verified": true,
-          "downloads": 5896362
+          "downloads": 5896364
         }
       },
-      "downloads": 5896362
+      "downloads": 5896364
     },
     "lemonxah/zestbay": {
       "slug": "lemonxah/zestbay",
@@ -3159,7 +3159,7 @@
               "size": 47198165,
               "sha256": "ae3b9d31b5e65ddf127c7aabb56a6f39cc85cb714729a74ce65acfe97623220c",
               "url": "https://github.com/hydrogen-music/hydrogen/releases/download/1.2.7/Hydrogen-1.2.7-win64.exe",
-              "downloads": 7834
+              "downloads": 7835
             },
             {
               "systems": [
@@ -3193,10 +3193,10 @@
             }
           ],
           "verified": true,
-          "downloads": 16985
+          "downloads": 16986
         }
       },
-      "downloads": 16985
+      "downloads": 16986
     },
     "hisschemoller/music-pattern-generator": {
       "slug": "hisschemoller/music-pattern-generator",
@@ -4331,11 +4331,11 @@
               "size": 132063680,
               "sha256": "8c6f42f3e91e11521ce4d832d10dca32cb4e9542229a9cfbbf8710d5eba0a7dc",
               "url": "https://github.com/DropSnorz/OwlPlug/releases/download/2.1.1/OwlPlug-2.1.1-win-x64.msi",
-              "downloads": 1973
+              "downloads": 1974
             }
           ],
           "verified": true,
-          "downloads": 17352
+          "downloads": 17353
         },
         "1.33.1": {
           "name": "OwlPlug",
@@ -4437,7 +4437,7 @@
           "downloads": 2567
         }
       },
-      "downloads": 19919
+      "downloads": 19920
     },
     "dimtpap/coppwr": {
       "slug": "dimtpap/coppwr",
@@ -32974,6 +32974,93 @@
       },
       "downloads": 29
     },
+    "palmereta/devicenti": {
+      "slug": "palmereta/devicenti",
+      "version": "1.0.2",
+      "versions": {
+        "1.0.2": {
+          "name": "DeviceNTI V",
+          "author": "Alejandro Duarte",
+          "description": "FM groovebox for downtempo, trip hop, acid jazz and ambient: four tracks of four-operator FM, an FM drum machine, and a 64-step sequencer with step locks and conditions.",
+          "license": "agpl-3.0",
+          "type": "instrument",
+          "tags": [
+            "synthesizer",
+            "instrument",
+            "emulation"
+          ],
+          "url": "https://github.com/palmereta/audio_tools",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/devicenti/devicenti.jpg",
+          "date": "2026-10-26T14:36:39Z",
+          "changes": "What's new:\n\n- The preset bar: the next-preset arrow was hidden under the LEARN button. The preset box now sits between the title and the buttons, so both arrows show and work, also with a page open.\n...",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "lv2",
+                "elf"
+              ],
+              "type": "archive",
+              "size": 27049693,
+              "sha256": "42c1ec60d29afa4b622d8819d696a87751fa27d0c73220a5e89abad068f6a971",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-Linux.zip",
+              "downloads": 4
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "component",
+                "app"
+              ],
+              "type": "archive",
+              "size": 44439486,
+              "sha256": "eca84ab2243dae70ccd5bf192046255e929acb7adfd86af8b3c2dbff59548a98",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-macOS.zip",
+              "downloads": 6
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "exe"
+              ],
+              "type": "archive",
+              "size": 14932602,
+              "sha256": "d7c81570e6bb164b5f0879ecf33395970e5b82c45d28f26536d6b1434d76e755",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/devicenti-v1.0.2/DeviceNTI-V-1.0.2-Windows.zip",
+              "downloads": 6
+            }
+          ],
+          "verified": true,
+          "downloads": 16
+        }
+      },
+      "downloads": 16
+    },
     "palmereta/atmd": {
       "slug": "palmereta/atmd",
       "version": "1.0.3",
@@ -33060,6 +33147,93 @@
         }
       },
       "downloads": 19
+    },
+    "palmereta/atfs1": {
+      "slug": "palmereta/atfs1",
+      "version": "1.0.6",
+      "versions": {
+        "1.0.6": {
+          "name": "ATFS1",
+          "author": "Alejandro Duarte",
+          "description": "Recreation of the Yamaha FS1R (1998) formant and FM synthesizer.",
+          "license": "agpl-3.0",
+          "type": "instrument",
+          "tags": [
+            "synthesizer",
+            "instrument",
+            "emulation"
+          ],
+          "url": "https://github.com/palmereta/audio_tools",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/atfs1/atfs1.jpg",
+          "date": "2026-10-23T12:32:18Z",
+          "changes": "What's new:\n\n- A second offline render in a row with the Audio Unit (REAPER) sounds the same as the first: the host's reset now returns voices and effects to a clean start, as preparing the plugin again already did....",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "lv2",
+                "elf"
+              ],
+              "type": "archive",
+              "size": 23044870,
+              "sha256": "c6a9cc108c63795e3c68a533f8e323f87c143b64c4cb8aa6261204582d5a3237",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-Linux.zip",
+              "downloads": 9
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "component",
+                "app"
+              ],
+              "type": "archive",
+              "size": 43323020,
+              "sha256": "2dbfedeef0874b9d2795f645895b03b63ca091df6167ba19e6e642effbcf2589",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-macOS.zip",
+              "downloads": 7
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "exe"
+              ],
+              "type": "archive",
+              "size": 14247354,
+              "sha256": "3e5e0ab36db61930b4f5b3854a52389a3907be8cfb59b1d0630d0de80165a9ed",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-Windows.zip",
+              "downloads": 8
+            }
+          ],
+          "verified": true,
+          "downloads": 24
+        }
+      },
+      "downloads": 24
     },
     "palmereta/at700": {
       "slug": "palmereta/at700",
@@ -33321,6 +33495,93 @@
         }
       },
       "downloads": 20
+    },
+    "palmereta/at101v": {
+      "slug": "palmereta/at101v",
+      "version": "1.0.7",
+      "versions": {
+        "1.0.7": {
+          "name": "AT101V",
+          "author": "Alejandro Duarte",
+          "description": "Recreation of the Roland SH-101 (1982) monophonic synthesizer with arpeggiator and 100-step sequencer.",
+          "license": "agpl-3.0",
+          "type": "instrument",
+          "tags": [
+            "synthesizer",
+            "instrument",
+            "emulation"
+          ],
+          "url": "https://github.com/palmereta/audio_tools",
+          "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at101v/at101v.jpg",
+          "date": "2026-10-23T12:31:47Z",
+          "changes": "What's new:\n\n- The mixer levels (Pulse, Saw, Sub Osc, Noise) and Volume follow automation sample by sample, not in steps of 32 samples.\n- Manual: why REAPER lists every factory preset twice.\n...",
+          "files": [
+            {
+              "systems": [
+                {
+                  "type": "linux"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "lv2",
+                "elf"
+              ],
+              "type": "archive",
+              "size": 25398074,
+              "sha256": "ba6e525456752b469f0818f6551ac85a9a734ee4dd81f4667c2022c6d2705a64",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-Linux.zip",
+              "downloads": 4
+            },
+            {
+              "systems": [
+                {
+                  "type": "mac"
+                }
+              ],
+              "architectures": [
+                "arm64",
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "component",
+                "app"
+              ],
+              "type": "archive",
+              "size": 48263317,
+              "sha256": "54fef8f47e10177aa13518e67aaf99aea9a1496074e14ca8b5e0bd424e4fa9e0",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-macOS.zip",
+              "downloads": 6
+            },
+            {
+              "systems": [
+                {
+                  "type": "win"
+                }
+              ],
+              "architectures": [
+                "x64"
+              ],
+              "contains": [
+                "vst3",
+                "exe"
+              ],
+              "type": "archive",
+              "size": 16439734,
+              "sha256": "08d7865288f4a34416120f35bf2a63b1740b1286c8f268150da50090828e9b8f",
+              "url": "https://github.com/palmereta/audio_tools/releases/download/at101v-v1.0.7/AT101V-1.0.7-Windows.zip",
+              "downloads": 6
+            }
+          ],
+          "verified": true,
+          "downloads": 16
+        }
+      },
+      "downloads": 16
     },
     "pachii/topaz-pan": {
       "slug": "pachii/topaz-pan",
@@ -56706,11 +56967,11 @@
               "size": 19402095,
               "sha256": "c11df2d5fa87be29589e094e301b13ba13968ce66b0ccb87c9f7d884821ebf55",
               "url": "https://github.com/gabrielsoule/resonarium/releases/download/v0.1.1/Resonarium-Instrument-0.1.1-Windows.zip",
-              "downloads": 254
+              "downloads": 255
             }
           ],
           "verified": true,
-          "downloads": 1486
+          "downloads": 1487
         },
         "0.0.11": {
           "name": "Resonarium",
@@ -56847,7 +57108,7 @@
           "downloads": 8415
         }
       },
-      "downloads": 9901
+      "downloads": 9902
     },
     "furmanlukasz/frequency-shifter": {
       "slug": "furmanlukasz/frequency-shifter",

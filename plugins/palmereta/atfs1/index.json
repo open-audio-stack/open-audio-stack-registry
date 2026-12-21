@@ -1,0 +1,87 @@
+{
+  "slug": "palmereta/atfs1",
+  "version": "1.0.6",
+  "versions": {
+    "1.0.6": {
+      "name": "ATFS1",
+      "author": "Alejandro Duarte",
+      "description": "Recreation of the Yamaha FS1R (1998) formant and FM synthesizer.",
+      "license": "agpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "synthesizer",
+        "instrument",
+        "emulation"
+      ],
+      "url": "https://github.com/palmereta/audio_tools",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/atfs1/atfs1.jpg",
+      "date": "2026-10-23T12:32:18Z",
+      "changes": "What's new:\n\n- A second offline render in a row with the Audio Unit (REAPER) sounds the same as the first: the host's reset now returns voices and effects to a clean start, as preparing the plugin again already did....",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 23044870,
+          "sha256": "c6a9cc108c63795e3c68a533f8e323f87c143b64c4cb8aa6261204582d5a3237",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-Linux.zip",
+          "downloads": 9
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 43323020,
+          "sha256": "2dbfedeef0874b9d2795f645895b03b63ca091df6167ba19e6e642effbcf2589",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-macOS.zip",
+          "downloads": 7
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 14247354,
+          "sha256": "3e5e0ab36db61930b4f5b3854a52389a3907be8cfb59b1d0630d0de80165a9ed",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/atfs1-v1.0.6/ATFS1-1.0.6-Windows.zip",
+          "downloads": 8
+        }
+      ],
+      "verified": true,
+      "downloads": 24
+    }
+  },
+  "downloads": 24
+}
