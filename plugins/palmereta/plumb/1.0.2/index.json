@@ -1,0 +1,78 @@
+{
+  "name": "Plumb",
+  "author": "Alejandro Duarte",
+  "description": "Real-time pitch correction for voice, from natural to hard, with 0.67 ms of latency.",
+  "license": "agpl-3.0",
+  "type": "effect",
+  "tags": [
+    "effect"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/plumb/plumb.jpg",
+  "date": "2026-10-22T18:35:36Z",
+  "changes": "What's new:\n\n- A preset sounds the same whichever one you loaded before: the latency mode, voice or MIDI mode set by one preset go back on the next, and a latency mode you chose yourself stays....",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 18602672,
+      "sha256": "51962956148f69141f3f6dac49bc103f83a6df3d8810e7d954bd289b0cc1ccff",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-Linux.zip",
+      "downloads": 4
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 33881798,
+      "sha256": "2eea70823583daf04fdc32cbb1002505f84b938c79fe02e6c14b32baa4290c87",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-macOS.zip",
+      "downloads": 4
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 10915461,
+      "sha256": "3f9befa0bfa6bca26bc1925b24a74ad9717258b41461ec961483bf23bfdaec37",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-Windows.zip",
+      "downloads": 5
+    }
+  ],
+  "verified": true,
+  "downloads": 13
+}

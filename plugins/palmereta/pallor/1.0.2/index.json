@@ -1,0 +1,81 @@
+{
+  "name": "Pallor",
+  "author": "Alejandro Duarte",
+  "description": "Drum machine for dark wave, coldwave, post-punk and EBM with analog and 80s digital engines, 80s/90s effects and a step sequencer.",
+  "license": "agpl-3.0",
+  "type": "instrument",
+  "tags": [
+    "synthesizer",
+    "instrument",
+    "emulation",
+    "drum-machine"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/pallor/pallor.jpg",
+  "date": "2026-10-23T12:32:49Z",
+  "changes": "What's new:\n\n- 46 factory presets are 0.6 to 7.1 dB quieter (2.9 dB median) so that their peaks stay below -1 dBFS; 25 of them reached 0 dBFS and the output ceiling flattened them. Their sound is the same....",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 23503925,
+      "sha256": "2335fc67b33b451be6c4ee5970e8b86866964b16814572ac233030edd9797f4c",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-Linux.zip",
+      "downloads": 4
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 43401650,
+      "sha256": "9383d1af0a84993334e5b0c500c71568a055dc791eefe14ddb9aebabb75b7ac0",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-macOS.zip",
+      "downloads": 5
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 14427549,
+      "sha256": "c3996d385f06188be6be621f7ce8f20636ee124dbb2be8ed11c82bf7f85c14c2",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-Windows.zip",
+      "downloads": 6
+    }
+  ],
+  "verified": true,
+  "downloads": 15
+}

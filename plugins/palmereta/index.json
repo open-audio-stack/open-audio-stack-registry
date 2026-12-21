@@ -88,6 +88,264 @@
     },
     "downloads": 29
   },
+  "palmereta/tarnish": {
+    "slug": "palmereta/tarnish",
+    "version": "1.0.3",
+    "versions": {
+      "1.0.3": {
+        "name": "Tarnish",
+        "author": "Alejandro Duarte",
+        "description": "Tape, cassette, video, vinyl, AM radio and telephone degradation with magnetic hysteresis.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "effect"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/tarnish/tarnish.jpg",
+        "date": "2026-10-22T18:35:46Z",
+        "changes": "What's new:\n\n- A new instance starts on its first preset, Warm Studio Tape, as the host's preset list says....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 17954345,
+            "sha256": "fb104921fb5516c8afd08cbdef24caddd358691da3c4310726cffb1dbc61bbe4",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/tarnish-v1.0.3/Tarnish-1.0.3-Linux.zip",
+            "downloads": 5
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 32572537,
+            "sha256": "a321184e950d02955351af1c149520321c41c047f52c3c58e6c0e5dc236838d8",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/tarnish-v1.0.3/Tarnish-1.0.3-macOS.zip",
+            "downloads": 6
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 10453779,
+            "sha256": "ae3de0f22833c1f64864410cf5c635eceaa82ae4392c845021b1a33cb74ffebb",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/tarnish-v1.0.3/Tarnish-1.0.3-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 17
+      }
+    },
+    "downloads": 17
+  },
+  "palmereta/plumb": {
+    "slug": "palmereta/plumb",
+    "version": "1.0.2",
+    "versions": {
+      "1.0.2": {
+        "name": "Plumb",
+        "author": "Alejandro Duarte",
+        "description": "Real-time pitch correction for voice, from natural to hard, with 0.67 ms of latency.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "effect"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/plumb/plumb.jpg",
+        "date": "2026-10-22T18:35:36Z",
+        "changes": "What's new:\n\n- A preset sounds the same whichever one you loaded before: the latency mode, voice or MIDI mode set by one preset go back on the next, and a latency mode you chose yourself stays....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 18602672,
+            "sha256": "51962956148f69141f3f6dac49bc103f83a6df3d8810e7d954bd289b0cc1ccff",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-Linux.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 33881798,
+            "sha256": "2eea70823583daf04fdc32cbb1002505f84b938c79fe02e6c14b32baa4290c87",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-macOS.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 10915461,
+            "sha256": "3f9befa0bfa6bca26bc1925b24a74ad9717258b41461ec961483bf23bfdaec37",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/plumb-v1.0.2/Plumb-1.0.2-Windows.zip",
+            "downloads": 5
+          }
+        ],
+        "verified": true,
+        "downloads": 13
+      }
+    },
+    "downloads": 13
+  },
+  "palmereta/pallor": {
+    "slug": "palmereta/pallor",
+    "version": "1.0.2",
+    "versions": {
+      "1.0.2": {
+        "name": "Pallor",
+        "author": "Alejandro Duarte",
+        "description": "Drum machine for dark wave, coldwave, post-punk and EBM with analog and 80s digital engines, 80s/90s effects and a step sequencer.",
+        "license": "agpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "synthesizer",
+          "instrument",
+          "emulation",
+          "drum-machine"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/pallor/pallor.jpg",
+        "date": "2026-10-23T12:32:49Z",
+        "changes": "What's new:\n\n- 46 factory presets are 0.6 to 7.1 dB quieter (2.9 dB median) so that their peaks stay below -1 dBFS; 25 of them reached 0 dBFS and the output ceiling flattened them. Their sound is the same....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 23503925,
+            "sha256": "2335fc67b33b451be6c4ee5970e8b86866964b16814572ac233030edd9797f4c",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-Linux.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 43401650,
+            "sha256": "9383d1af0a84993334e5b0c500c71568a055dc791eefe14ddb9aebabb75b7ac0",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-macOS.zip",
+            "downloads": 5
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 14427549,
+            "sha256": "c3996d385f06188be6be621f7ce8f20636ee124dbb2be8ed11c82bf7f85c14c2",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/pallor-v1.0.2/Pallor-1.0.2-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 15
+      }
+    },
+    "downloads": 15
+  },
   "palmereta/devicenti": {
     "slug": "palmereta/devicenti",
     "version": "1.0.2",
@@ -522,6 +780,93 @@
       }
     },
     "downloads": 19
+  },
+  "palmereta/at330": {
+    "slug": "palmereta/at330",
+    "version": "1.0.0",
+    "versions": {
+      "1.0.0": {
+        "name": "AT330",
+        "author": "Alejandro Duarte",
+        "description": "Recreation of the Roland VP-330 (1979) strings, choir and 10-band vocoder with a BBD ensemble.",
+        "license": "agpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "synthesizer",
+          "instrument",
+          "emulation"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at330/at330.jpg",
+        "date": "2026-10-23T23:07:49Z",
+        "changes": "What's new:\n\n- First release: strings, choir and a ten-band vocoder with a four-BBD ensemble, recreated from the service documentation of a 1979 string, choir and vocoder keyboard....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 20893637,
+            "sha256": "71420f1528c1bf510b2db5c99c91a9bd121759e11633889183a46e79cea307a8",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-Linux.zip",
+            "downloads": 6
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 38784122,
+            "sha256": "f5b38e2979306c1c1378ae5f369191d7c0a8f4bcd639bb07c61af8c530e6c2db",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-macOS.zip",
+            "downloads": 5
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 13376987,
+            "sha256": "629085aabf781e70d21f94547898ac9e9aa683ab8dc2e04a8379df3bcf1c8147",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-Windows.zip",
+            "downloads": 7
+          }
+        ],
+        "verified": true,
+        "downloads": 18
+      }
+    },
+    "downloads": 18
   },
   "palmereta/at20v": {
     "slug": "palmereta/at20v",

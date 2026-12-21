@@ -1,0 +1,87 @@
+{
+  "slug": "palmereta/at330",
+  "version": "1.0.0",
+  "versions": {
+    "1.0.0": {
+      "name": "AT330",
+      "author": "Alejandro Duarte",
+      "description": "Recreation of the Roland VP-330 (1979) strings, choir and 10-band vocoder with a BBD ensemble.",
+      "license": "agpl-3.0",
+      "type": "instrument",
+      "tags": [
+        "synthesizer",
+        "instrument",
+        "emulation"
+      ],
+      "url": "https://github.com/palmereta/audio_tools",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at330/at330.jpg",
+      "date": "2026-10-23T23:07:49Z",
+      "changes": "What's new:\n\n- First release: strings, choir and a ten-band vocoder with a four-BBD ensemble, recreated from the service documentation of a 1979 string, choir and vocoder keyboard....",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 20893637,
+          "sha256": "71420f1528c1bf510b2db5c99c91a9bd121759e11633889183a46e79cea307a8",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-Linux.zip",
+          "downloads": 6
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 38784122,
+          "sha256": "f5b38e2979306c1c1378ae5f369191d7c0a8f4bcd639bb07c61af8c530e6c2db",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-macOS.zip",
+          "downloads": 5
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 13376987,
+          "sha256": "629085aabf781e70d21f94547898ac9e9aa683ab8dc2e04a8379df3bcf1c8147",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at330-v1.0.0/AT330-1.0.0-Windows.zip",
+          "downloads": 7
+        }
+      ],
+      "verified": true,
+      "downloads": 18
+    }
+  },
+  "downloads": 18
+}
