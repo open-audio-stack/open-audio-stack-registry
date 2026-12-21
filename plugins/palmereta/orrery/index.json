@@ -1,0 +1,86 @@
+{
+  "slug": "palmereta/orrery",
+  "version": "1.0.7",
+  "versions": {
+    "1.0.7": {
+      "name": "Orrery",
+      "author": "Alejandro Duarte",
+      "description": "Generative MIDI for ambient, dark ambient and drone, with eight lanes on their own channels.",
+      "license": "agpl-3.0",
+      "type": "generator",
+      "tags": [
+        "midi",
+        "generator"
+      ],
+      "url": "https://github.com/palmereta/audio_tools",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/orrery/orrery.jpg",
+      "date": "2026-10-23T12:32:40Z",
+      "changes": "What's new:\n\n- Satellites stay in sync when the host prepares the plugin again at the same sample rate, as REAPER does before every offline render: the satellite no longer leaves its drone hanging without a note-off and attacks it again one to nine buf...",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 13324521,
+          "sha256": "4315e7935d6a7aedb0c19a44da46869849342a2280cf4a08c8c4714a4e357fc4",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-Linux.zip",
+          "downloads": 4
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 21269282,
+          "sha256": "f67fbddc2ebdf03351b6a0ef0690dc9ef91ae8e3e9e82552a12864ad9d1af4c8",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-macOS.zip",
+          "downloads": 7
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 7314494,
+          "sha256": "bec9f05cb00280a4fb96fe70d418d35baa3a505965b54f30023c21908f383510",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-Windows.zip",
+          "downloads": 6
+        }
+      ],
+      "verified": true,
+      "downloads": 17
+    }
+  },
+  "downloads": 17
+}

@@ -1,4 +1,90 @@
 {
+  "palmereta/valence": {
+    "slug": "palmereta/valence",
+    "version": "1.0.0",
+    "versions": {
+      "1.0.0": {
+        "name": "Valence",
+        "author": "Alejandro Duarte",
+        "description": "Multi-layer MIDI arpeggiator: four layers of their own length, figure and channel that drift in and out of phase over the chord you hold.",
+        "license": "agpl-3.0",
+        "type": "generator",
+        "tags": [
+          "midi",
+          "generator"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/valence/valence.jpg",
+        "date": "2026-10-28T14:09:41Z",
+        "changes": "What's new:\n\n- First release: a MIDI arpeggiator with four layers that play the chord you hold, for minimal techno, minimal house, drum and bass, acid, dub and ambient. It plays other instruments; a small preview sound lets you try it alone....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 9652333,
+            "sha256": "50a15f92bc95373d134fe121713b661100eccdcf4f70bb00f0677135aee9e7ac",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-Linux.zip",
+            "downloads": 5
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 21698917,
+            "sha256": "89f3c75f5909f5c48f7dded7b10a442bfdb3668b7b37c44fb6f4f5b01157e23e",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-macOS.zip",
+            "downloads": 8
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 6660690,
+            "sha256": "0791d8e41b203eda9a25b61f9cea05b0cd5b97c60b4110357e24471c7deca1b7",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 19
+      }
+    },
+    "downloads": 19
+  },
   "palmereta/thrum": {
     "slug": "palmereta/thrum",
     "version": "1.0.1",
@@ -345,6 +431,347 @@
       }
     },
     "downloads": 15
+  },
+  "palmereta/orrery": {
+    "slug": "palmereta/orrery",
+    "version": "1.0.7",
+    "versions": {
+      "1.0.7": {
+        "name": "Orrery",
+        "author": "Alejandro Duarte",
+        "description": "Generative MIDI for ambient, dark ambient and drone, with eight lanes on their own channels.",
+        "license": "agpl-3.0",
+        "type": "generator",
+        "tags": [
+          "midi",
+          "generator"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/orrery/orrery.jpg",
+        "date": "2026-10-23T12:32:40Z",
+        "changes": "What's new:\n\n- Satellites stay in sync when the host prepares the plugin again at the same sample rate, as REAPER does before every offline render: the satellite no longer leaves its drone hanging without a note-off and attacks it again one to nine buf...",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 13324521,
+            "sha256": "4315e7935d6a7aedb0c19a44da46869849342a2280cf4a08c8c4714a4e357fc4",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-Linux.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 21269282,
+            "sha256": "f67fbddc2ebdf03351b6a0ef0690dc9ef91ae8e3e9e82552a12864ad9d1af4c8",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-macOS.zip",
+            "downloads": 7
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 7314494,
+            "sha256": "bec9f05cb00280a4fb96fe70d418d35baa3a505965b54f30023c21908f383510",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/orrery-v1.0.7/Orrery-1.0.7-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 17
+      }
+    },
+    "downloads": 17
+  },
+  "palmereta/murmur": {
+    "slug": "palmereta/murmur",
+    "version": "1.0.4",
+    "versions": {
+      "1.0.4": {
+        "name": "Murmur",
+        "author": "Alejandro Duarte",
+        "description": "Real-time granular effect with up to 128 grains over a 16-second memory.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "effect"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/murmur/murmur.jpg",
+        "date": "2026-10-23T12:32:31Z",
+        "changes": "What's new:\n\n- A render no longer depends on the buffer size or on what played before: preparing the plugin again, or the host's reset before a render, starts from a clean state like a fresh instance (grains, memory, randomness, the LFOs and the reverb...",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 13202811,
+            "sha256": "8f6d197c6e34973818eb97ab632545c8bdc0dd7bc24abdbb63c546986c22cf9d",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-Linux.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 23537711,
+            "sha256": "5ce7b698e1093ffd6056b9f377026837bec7ae5153a2143d929fa58d579850f7",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-macOS.zip",
+            "downloads": 7
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 7875817,
+            "sha256": "93dab2cb0817a71ddeb7e89c6ee2bf15e2fc5e1395ee1ae77748c5f661fc48b4",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 17
+      }
+    },
+    "downloads": 17
+  },
+  "palmereta/lacquer": {
+    "slug": "palmereta/lacquer",
+    "version": "1.0.4",
+    "versions": {
+      "1.0.4": {
+        "name": "Lacquer",
+        "author": "Alejandro Duarte",
+        "description": "Automatic mastering processor, live (Learn) or from a file, with a command-line renderer.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "effect"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/lacquer/lacquer.jpg",
+        "date": "2026-11-03T15:22:52Z",
+        "changes": "What's new:\n\n- File mode shows a progress bar under the disc with the stage it is working on, the percentage and the seconds elapsed, plus a strip along the top bar....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 14427832,
+            "sha256": "fdd6fc8ed1d3646b91c53cea95b907b6c150d22cd232f4af602d619ee6483871",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/lacquer-v1.0.4/Lacquer-1.0.4-Linux.zip",
+            "downloads": 8
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 25823114,
+            "sha256": "01856b37230d9104c33d41c8052d212cbbc4fe9cf0d4d83c72c3a58c16af5e95",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/lacquer-v1.0.4/Lacquer-1.0.4-macOS.zip",
+            "downloads": 9
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 8682157,
+            "sha256": "05ef69d8a2ae6516c1c2253b1b361eb5c11dc07448504c8dca8cd1e26a7d28e8",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/lacquer-v1.0.4/Lacquer-1.0.4-Windows.zip",
+            "downloads": 12
+          }
+        ],
+        "verified": true,
+        "downloads": 29
+      }
+    },
+    "downloads": 29
+  },
+  "palmereta/halation": {
+    "slug": "palmereta/halation",
+    "version": "1.0.3",
+    "versions": {
+      "1.0.3": {
+        "name": "Halation",
+        "author": "Alejandro Duarte",
+        "description": "Delay and reverb in one space, with freeze, shimmer, reverse and grains.",
+        "license": "agpl-3.0",
+        "type": "effect",
+        "tags": [
+          "effect"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/halation/halation.jpg",
+        "date": "2026-10-22T18:34:42Z",
+        "changes": "What's new:\n\n- A new instance starts on its first preset, Tape Echo 1974, as the host's preset list says.\n- The VST3 no longer lists about 2,000 \"MIDI CC\" parameters in the host; the Resonator still follows MIDI notes....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 17655514,
+            "sha256": "42628ae692a1f1eb7e215d80050829f31501caa0e1d693c38fde4f6fee7491e4",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-Linux.zip",
+            "downloads": 6
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 31863679,
+            "sha256": "6d17dcb498cba26d6a4a8305f20cd32a9bcc507d1142b96bf99b4a51482944bb",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-macOS.zip",
+            "downloads": 6
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 10190645,
+            "sha256": "7f19698abfe30ab0783bfe798a13d7d7a0f6d089a8c111cdbb6078a4fda8c248",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-Windows.zip",
+            "downloads": 5
+          }
+        ],
+        "verified": true,
+        "downloads": 17
+      }
+    },
+    "downloads": 17
   },
   "palmereta/devicenti": {
     "slug": "palmereta/devicenti",
@@ -867,6 +1294,93 @@
       }
     },
     "downloads": 18
+  },
+  "palmereta/at303": {
+    "slug": "palmereta/at303",
+    "version": "1.0.3",
+    "versions": {
+      "1.0.3": {
+        "name": "AT303",
+        "author": "Alejandro Duarte",
+        "description": "Recreation of a classic 1981 bass line synthesizer with sequencer: diode ladder filter, accent and slide.",
+        "license": "agpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "synthesizer",
+          "instrument",
+          "emulation"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at303/at303.jpg",
+        "date": "2026-10-22T18:33:19Z",
+        "changes": "What's new:\n\n- A fresh AT303 is First Squelch, as the host's program list says, and choosing the first program works.\n- Overdriven Ladder no longer has DC offset or slams 0 dBFS; the four Driven presets sit near the others....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 15840252,
+            "sha256": "eceb656b2c2fbf29031913c32f4da7e39cd136ff6bd15eacaef417f31d3d02c0",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-Linux.zip",
+            "downloads": 4
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 28735153,
+            "sha256": "cc77fab00fcefb35ce64279c98319f573f48ea97301531354ce6973bac86a47b",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-macOS.zip",
+            "downloads": 6
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 9284142,
+            "sha256": "5987806ae953566d8cf434c6efa32f67d2cae0c6bd22086cca31702f0046810c",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-Windows.zip",
+            "downloads": 6
+          }
+        ],
+        "verified": true,
+        "downloads": 16
+      }
+    },
+    "downloads": 16
   },
   "palmereta/at20v": {
     "slug": "palmereta/at20v",

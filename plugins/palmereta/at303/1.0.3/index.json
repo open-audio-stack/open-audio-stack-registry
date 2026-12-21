@@ -1,0 +1,80 @@
+{
+  "name": "AT303",
+  "author": "Alejandro Duarte",
+  "description": "Recreation of a classic 1981 bass line synthesizer with sequencer: diode ladder filter, accent and slide.",
+  "license": "agpl-3.0",
+  "type": "instrument",
+  "tags": [
+    "synthesizer",
+    "instrument",
+    "emulation"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at303/at303.jpg",
+  "date": "2026-10-22T18:33:19Z",
+  "changes": "What's new:\n\n- A fresh AT303 is First Squelch, as the host's program list says, and choosing the first program works.\n- Overdriven Ladder no longer has DC offset or slams 0 dBFS; the four Driven presets sit near the others....",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 15840252,
+      "sha256": "eceb656b2c2fbf29031913c32f4da7e39cd136ff6bd15eacaef417f31d3d02c0",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-Linux.zip",
+      "downloads": 4
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 28735153,
+      "sha256": "cc77fab00fcefb35ce64279c98319f573f48ea97301531354ce6973bac86a47b",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-macOS.zip",
+      "downloads": 6
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 9284142,
+      "sha256": "5987806ae953566d8cf434c6efa32f67d2cae0c6bd22086cca31702f0046810c",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at303-v1.0.3/AT303-1.0.3-Windows.zip",
+      "downloads": 6
+    }
+  ],
+  "verified": true,
+  "downloads": 16
+}

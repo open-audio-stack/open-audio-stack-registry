@@ -1,0 +1,86 @@
+{
+  "slug": "palmereta/valence",
+  "version": "1.0.0",
+  "versions": {
+    "1.0.0": {
+      "name": "Valence",
+      "author": "Alejandro Duarte",
+      "description": "Multi-layer MIDI arpeggiator: four layers of their own length, figure and channel that drift in and out of phase over the chord you hold.",
+      "license": "agpl-3.0",
+      "type": "generator",
+      "tags": [
+        "midi",
+        "generator"
+      ],
+      "url": "https://github.com/palmereta/audio_tools",
+      "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/valence/valence.jpg",
+      "date": "2026-10-28T14:09:41Z",
+      "changes": "What's new:\n\n- First release: a MIDI arpeggiator with four layers that play the chord you hold, for minimal techno, minimal house, drum and bass, acid, dub and ambient. It plays other instruments; a small preview sound lets you try it alone....",
+      "files": [
+        {
+          "systems": [
+            {
+              "type": "linux"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "lv2",
+            "elf"
+          ],
+          "type": "archive",
+          "size": 9652333,
+          "sha256": "50a15f92bc95373d134fe121713b661100eccdcf4f70bb00f0677135aee9e7ac",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-Linux.zip",
+          "downloads": 5
+        },
+        {
+          "systems": [
+            {
+              "type": "mac"
+            }
+          ],
+          "architectures": [
+            "arm64",
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "component",
+            "app"
+          ],
+          "type": "archive",
+          "size": 21698917,
+          "sha256": "89f3c75f5909f5c48f7dded7b10a442bfdb3668b7b37c44fb6f4f5b01157e23e",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-macOS.zip",
+          "downloads": 8
+        },
+        {
+          "systems": [
+            {
+              "type": "win"
+            }
+          ],
+          "architectures": [
+            "x64"
+          ],
+          "contains": [
+            "vst3",
+            "exe"
+          ],
+          "type": "archive",
+          "size": 6660690,
+          "sha256": "0791d8e41b203eda9a25b61f9cea05b0cd5b97c60b4110357e24471c7deca1b7",
+          "url": "https://github.com/palmereta/audio_tools/releases/download/valence-v1.0.0/Valence-1.0.0-Windows.zip",
+          "downloads": 6
+        }
+      ],
+      "verified": true,
+      "downloads": 19
+    }
+  },
+  "downloads": 19
+}

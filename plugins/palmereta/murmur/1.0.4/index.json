@@ -1,0 +1,78 @@
+{
+  "name": "Murmur",
+  "author": "Alejandro Duarte",
+  "description": "Real-time granular effect with up to 128 grains over a 16-second memory.",
+  "license": "agpl-3.0",
+  "type": "effect",
+  "tags": [
+    "effect"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/murmur/murmur.jpg",
+  "date": "2026-10-23T12:32:31Z",
+  "changes": "What's new:\n\n- A render no longer depends on the buffer size or on what played before: preparing the plugin again, or the host's reset before a render, starts from a clean state like a fresh instance (grains, memory, randomness, the LFOs and the reverb...",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 13202811,
+      "sha256": "8f6d197c6e34973818eb97ab632545c8bdc0dd7bc24abdbb63c546986c22cf9d",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-Linux.zip",
+      "downloads": 4
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 23537711,
+      "sha256": "5ce7b698e1093ffd6056b9f377026837bec7ae5153a2143d929fa58d579850f7",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-macOS.zip",
+      "downloads": 7
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 7875817,
+      "sha256": "93dab2cb0817a71ddeb7e89c6ee2bf15e2fc5e1395ee1ae77748c5f661fc48b4",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/murmur-v1.0.4/Murmur-1.0.4-Windows.zip",
+      "downloads": 6
+    }
+  ],
+  "verified": true,
+  "downloads": 17
+}

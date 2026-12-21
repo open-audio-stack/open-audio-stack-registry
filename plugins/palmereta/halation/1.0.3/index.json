@@ -1,0 +1,78 @@
+{
+  "name": "Halation",
+  "author": "Alejandro Duarte",
+  "description": "Delay and reverb in one space, with freeze, shimmer, reverse and grains.",
+  "license": "agpl-3.0",
+  "type": "effect",
+  "tags": [
+    "effect"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/halation/halation.jpg",
+  "date": "2026-10-22T18:34:42Z",
+  "changes": "What's new:\n\n- A new instance starts on its first preset, Tape Echo 1974, as the host's preset list says.\n- The VST3 no longer lists about 2,000 \"MIDI CC\" parameters in the host; the Resonator still follows MIDI notes....",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 17655514,
+      "sha256": "42628ae692a1f1eb7e215d80050829f31501caa0e1d693c38fde4f6fee7491e4",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-Linux.zip",
+      "downloads": 6
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 31863679,
+      "sha256": "6d17dcb498cba26d6a4a8305f20cd32a9bcc507d1142b96bf99b4a51482944bb",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-macOS.zip",
+      "downloads": 6
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 10190645,
+      "sha256": "7f19698abfe30ab0783bfe798a13d7d7a0f6d089a8c111cdbb6078a4fda8c248",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/halation-v1.0.3/Halation-1.0.3-Windows.zip",
+      "downloads": 5
+    }
+  ],
+  "verified": true,
+  "downloads": 17
+}
