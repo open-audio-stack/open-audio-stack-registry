@@ -629,15 +629,14 @@
               "x64"
             ],
             "contains": [
-              "au",
-              "dll",
+              "vst",
               "vst3"
             ],
             "type": "archive",
             "size": 9472202,
             "sha256": "206bfe64ea8b26067f3d550d24ba6e93f5550c1f588e92c2b3d3128c8ba1dc0a",
             "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_macos.zip",
-            "downloads": 247
+            "downloads": 249
           },
           {
             "systems": [
@@ -657,14 +656,14 @@
             "size": 2428873,
             "sha256": "3c1bb2f8ca87966a3047a73c2bab4ea9af629af0d7356103bd6ff940de2da45c",
             "url": "https://github.com/igorski/fogpad/releases/download/1.0.3/fogpad.1.0.3_windows.zip",
-            "downloads": 269
+            "downloads": 270
           }
         ],
         "verified": true,
-        "downloads": 516
+        "downloads": 519
       }
     },
-    "downloads": 516
+    "downloads": 519
   },
   "igorski/delirion": {
     "slug": "igorski/delirion",
