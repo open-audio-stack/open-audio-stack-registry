@@ -1,0 +1,84 @@
+{
+  "palmereta/at20v": {
+    "slug": "palmereta/at20v",
+    "version": "1.0.7",
+    "versions": {
+      "1.0.7": {
+        "name": "AT20V",
+        "author": "Alejandro Duarte",
+        "description": "Recreation of the Korg MS-20 (1978) semi-modular monophonic synthesizer, with a 35-jack patch bay, vocoder, unison, MIDI out and effects.",
+        "license": "agpl-3.0",
+        "type": "instrument",
+        "tags": [
+          "synthesizer",
+          "instrument",
+          "emulation"
+        ],
+        "url": "https://github.com/palmereta/audio_tools",
+        "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at20v/at20v.jpg",
+        "date": "2026-10-22T18:32:12Z",
+        "changes": "What's new:\n\n- Bypassing AT20V in REAPER while a note is held no longer leaves the note stuck when the bypass ends....",
+        "files": [
+          {
+            "systems": [
+              {
+                "type": "linux"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "lv2",
+              "elf"
+            ],
+            "type": "archive",
+            "size": 93339697,
+            "sha256": "b5ed78f295cad9bf0472396990e14099a02371e75bfccda0d228dfa8ff7ab491",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Linux.zip"
+          },
+          {
+            "systems": [
+              {
+                "type": "mac"
+              }
+            ],
+            "architectures": [
+              "arm64",
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "component",
+              "app"
+            ],
+            "type": "archive",
+            "size": 182199559,
+            "sha256": "3e1428ecb4cf95e33317db0a37a03e8551e3e48eb6cb3c234dcd5785ad7eb633",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-macOS.zip"
+          },
+          {
+            "systems": [
+              {
+                "type": "win"
+              }
+            ],
+            "architectures": [
+              "x64"
+            ],
+            "contains": [
+              "vst3",
+              "exe"
+            ],
+            "type": "archive",
+            "size": 61411251,
+            "sha256": "86fa7ce5b751029af87de21444ec295ff9520898edf40ea7ea8fd589758f3d3e",
+            "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Windows.zip"
+          }
+        ],
+        "verified": true
+      }
+    }
+  }
+}

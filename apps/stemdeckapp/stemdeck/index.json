@@ -34,7 +34,7 @@
           "sha256": "a53cb8421516889da0c730e041423c1a00c436e2d1ed204825bfd0740927f7db",
           "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.NVIDIA.tar.gz",
           "open": "StemDeck",
-          "downloads": 61
+          "downloads": 63
         },
         {
           "systems": [
@@ -66,7 +66,7 @@
           "sha256": "f1c46c648069308bd744c34a193e8ddf5480ccef1895488e05cd74f40c955a2b",
           "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-arm64.dmg",
           "open": "StemDeck.app",
-          "downloads": 138
+          "downloads": 142
         },
         {
           "systems": [
@@ -82,7 +82,7 @@
           "sha256": "d8eb2e2a92bbb105d02fc9b438688b9db1469551a95610f91ba738c1ed51b463",
           "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-x64.dmg",
           "open": "StemDeck.app",
-          "downloads": 72
+          "downloads": 73
         },
         {
           "systems": [
@@ -118,7 +118,7 @@
         }
       ],
       "verified": true,
-      "downloads": 1329
+      "downloads": 1336
     },
     "0.14.0": {
       "name": "StemDeck",
@@ -239,5 +239,5 @@
       "downloads": 956
     }
   },
-  "downloads": 2285
+  "downloads": 2292
 }
