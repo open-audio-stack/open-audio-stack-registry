@@ -433,10 +433,10 @@ The validate script downloads each release asset and recomputes the `sha256` and
 - A file URL redirects to a different binary than expected
 - The `architectures` field was inferred from the filename but the binary itself targets a different architecture
 
-The script exits with code 1 if any errors are found (missing image/audio, SHA256/size mismatch), and exits 0 for informational warnings only. All issues are logged before exiting:
+The script exits with code 1 if any errors are found (no `image`, an `image` or `audio` url whose file is missing from the repo, SHA256/size mismatch), and exits 0 for informational warnings only. All issues are logged before exiting:
 
     X surge-synthesizer/surge/1.3.1
-    - changes (String must contain at most 256 character(s))
+    - description (String must contain at most 256 character(s))
 
     X surge-synthesizer/surge/1.3.1
     - sha256 (Required) received 'e30b218700...' expected '3d766adb0d...'
