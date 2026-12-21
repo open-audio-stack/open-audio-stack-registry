@@ -35,7 +35,8 @@
           "type": "archive",
           "size": 93339697,
           "sha256": "b5ed78f295cad9bf0472396990e14099a02371e75bfccda0d228dfa8ff7ab491",
-          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Linux.zip"
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Linux.zip",
+          "downloads": 5
         },
         {
           "systems": [
@@ -55,7 +56,8 @@
           "type": "archive",
           "size": 182199559,
           "sha256": "3e1428ecb4cf95e33317db0a37a03e8551e3e48eb6cb3c234dcd5785ad7eb633",
-          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-macOS.zip"
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-macOS.zip",
+          "downloads": 7
         },
         {
           "systems": [
@@ -73,10 +75,13 @@
           "type": "archive",
           "size": 61411251,
           "sha256": "86fa7ce5b751029af87de21444ec295ff9520898edf40ea7ea8fd589758f3d3e",
-          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Windows.zip"
+          "url": "https://github.com/palmereta/audio_tools/releases/download/at20v-v1.0.7/AT20V-1.0.7-Windows.zip",
+          "downloads": 8
         }
       ],
-      "verified": true
+      "verified": true,
+      "downloads": 20
     }
-  }
+  },
+  "downloads": 20
 }

@@ -1,0 +1,80 @@
+{
+  "name": "AT42",
+  "author": "Alejandro Duarte",
+  "description": "Recreation of the Elta Music SOLAR 42 (2023) ambient drone machine.",
+  "license": "agpl-3.0",
+  "type": "instrument",
+  "tags": [
+    "synthesizer",
+    "instrument",
+    "emulation"
+  ],
+  "url": "https://github.com/palmereta/audio_tools",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/palmereta/at42/at42.jpg",
+  "date": "2026-10-24T17:12:10Z",
+  "changes": "What's new:\n\n- The orbs respond to a click and a drag, not only to hovering: press on an orb (or touch it on a touch screen) to cover it with your hand, drag to move the hand away or onto another orb. The pointer gets a hand cursor over the orbs, and a...",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "lv2",
+        "elf"
+      ],
+      "type": "archive",
+      "size": 53601323,
+      "sha256": "87c2568cba7c727d8f3eb4053e5eb1e69ab16f0397eafde23c4d6adfe5e3ab0f",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at42-v1.0.8/AT42-1.0.8-Linux.zip",
+      "downloads": 6
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "archive",
+      "size": 105043295,
+      "sha256": "d138815ac45a405f667800bdc28b63bcc9c5fa9e2d7f145ec881d197bdf3fdad",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at42-v1.0.8/AT42-1.0.8-macOS.zip",
+      "downloads": 8
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "exe"
+      ],
+      "type": "archive",
+      "size": 35342636,
+      "sha256": "caafbf3ce460213e601c4229a99984014572d1e7d24a5e386df318e26152068a",
+      "url": "https://github.com/palmereta/audio_tools/releases/download/at42-v1.0.8/AT42-1.0.8-Windows.zip",
+      "downloads": 5
+    }
+  ],
+  "verified": true,
+  "downloads": 19
+}
