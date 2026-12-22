@@ -1971,6 +1971,24 @@
       ]
     }
   },
+  "sachhm/blackheart": {
+    "1.0.0": {
+      "recs": [
+        {
+          "field": "architectures",
+          "rec": "should support arm64"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Linux"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Mac"
+        }
+      ]
+    }
+  },
   "s-oram/grace": {
     "1.0.4": {
       "recs": [

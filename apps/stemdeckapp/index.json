@@ -34,8 +34,7 @@
             "size": 419972848,
             "sha256": "a53cb8421516889da0c730e041423c1a00c436e2d1ed204825bfd0740927f7db",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.NVIDIA.tar.gz",
-            "open": "StemDeck",
-            "downloads": 63
+            "open": "StemDeck"
           },
           {
             "systems": [
@@ -50,8 +49,7 @@
             "size": 419865588,
             "sha256": "dd40882d0f60bb9fb294e1aa9609935cb655b0693a8f8446545a5bd967ab2975",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Linux-x64.tar.gz",
-            "open": "StemDeck",
-            "downloads": 69
+            "open": "StemDeck"
           },
           {
             "systems": [
@@ -66,8 +64,7 @@
             "size": 9287150,
             "sha256": "f1c46c648069308bd744c34a193e8ddf5480ccef1895488e05cd74f40c955a2b",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-arm64.dmg",
-            "open": "StemDeck.app",
-            "downloads": 142
+            "open": "StemDeck.app"
           },
           {
             "systems": [
@@ -82,8 +79,7 @@
             "size": 9835170,
             "sha256": "d8eb2e2a92bbb105d02fc9b438688b9db1469551a95610f91ba738c1ed51b463",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-macOS-x64.dmg",
-            "open": "StemDeck.app",
-            "downloads": 73
+            "open": "StemDeck.app"
           },
           {
             "systems": [
@@ -98,8 +94,7 @@
             "size": 310199098,
             "sha256": "c9a814636c83c5702f4c399c953cba5002f02bf529dc9500055801f8a8f79cae",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.NVIDIA.zip",
-            "open": "StemDeck.exe",
-            "downloads": 617
+            "open": "StemDeck.exe"
           },
           {
             "systems": [
@@ -114,12 +109,10 @@
             "size": 310201170,
             "sha256": "f749a675d441ce65c3456d166a26115396550bebd0f6ec8a0ebf4e4c09bcc4f3",
             "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.22.3/StemDeck-Windows-x64.zip",
-            "open": "StemDeck.exe",
-            "downloads": 372
+            "open": "StemDeck.exe"
           }
         ],
-        "verified": true,
-        "downloads": 1336
+        "verified": true
       },
       "0.14.0": {
         "name": "StemDeck",
@@ -152,8 +145,7 @@
             "open": "StemDeck",
             "size": 391797882,
             "sha256": "2050d509f0656766aa529328cd28447c8d53be739f43876b641942edd0b54b68",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Linux-x64.tar.gz",
-            "downloads": 74
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Linux-x64.tar.gz"
           },
           {
             "systems": [
@@ -168,8 +160,7 @@
             "open": "StemDeck",
             "size": 391931628,
             "sha256": "c6de6504e4c1b919e198e1bae47bde6d76d384e2da0580f71367282b71daa3ec",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Linux-x64.NVIDIA.tar.gz",
-            "downloads": 60
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Linux-x64.NVIDIA.tar.gz"
           },
           {
             "systems": [
@@ -184,8 +175,7 @@
             "open": "StemDeck.app",
             "size": 7755967,
             "sha256": "65e463c2b083fed6f76771bc8b562f5e268f3e41a9dec962e67c035814e8d575",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-macOS-arm64.dmg",
-            "downloads": 179
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-macOS-arm64.dmg"
           },
           {
             "systems": [
@@ -200,8 +190,7 @@
             "open": "StemDeck.app",
             "size": 7938696,
             "sha256": "30157c1670854fc6626fdda49168f3dabfc61ee9da06b6eca610eb0c1f6e8e85",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-macOS-x64.dmg",
-            "downloads": 108
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-macOS-x64.dmg"
           },
           {
             "systems": [
@@ -216,8 +205,7 @@
             "open": "StemDeck.exe",
             "size": 284008736,
             "sha256": "0d781c98de787c1e0a1ed6b9ac77015abaef8510f8c36722db6934c7669eedd0",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Windows-x64.zip",
-            "downloads": 263
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Windows-x64.zip"
           },
           {
             "systems": [
@@ -232,14 +220,11 @@
             "open": "StemDeck.exe",
             "size": 284007982,
             "sha256": "c039699ad0603e5579b1d350dd6f54260f8711017d21cd0d4196dbbce467a259",
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Windows-x64.NVIDIA.zip",
-            "downloads": 272
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.14.0/StemDeck-Windows-x64.NVIDIA.zip"
           }
         ],
-        "verified": true,
-        "downloads": 956
+        "verified": true
       }
-    },
-    "downloads": 2292
+    }
   }
 }
