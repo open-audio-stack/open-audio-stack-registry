@@ -1,0 +1,62 @@
+name: SpaceMaid
+author: GareBear99
+description: Free, open-source (MIT), zero-latency spatial reverb for macOS (universal Intel 10.15+ and Apple silicon 11+), with stackable wet racks and Crush. v1.0.1-alpha pre-release, macOS only in this alpha.
+license: mit
+type: effect
+tags:
+  - Reverb
+  - Spatial
+  - Effect
+url: https://github.com/GareBear99/SpaceMaid
+audio: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/garebear99/spacemaid/spacemaid.flac
+image: https://open-audio-stack.github.io/open-audio-stack-registry/plugins/garebear99/spacemaid/spacemaid.jpg
+date: '2026-12-24T00:00:00.000Z'
+changes: |-
+  SpaceMaid v1.0.1-alpha macOS-only pre-release (VST3/AU/Standalone), Catalina paint and SPSC transport fix. Ad-hoc signed and not notarized; planned Plus edition not available.
+files:
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+      - component
+      - app
+    type: installer
+    size: 58945709
+    sha256: 2783e41d1f6052465d64683e32e645942ada65f51198953e89b708d8356594df
+    url: https://github.com/GareBear99/SpaceMaid/releases/download/v1.0.1-alpha/SpaceMaid-v1.0.1-alpha-macOS-universal.dmg
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - component
+    type: archive
+    size: 19169060
+    sha256: 206fed0c36985390a8199b685c9df30280c1fab43d0c014be556b4933473fc44
+    url: https://github.com/GareBear99/SpaceMaid/releases/download/v1.0.1-alpha/SpaceMaid-v1.0.1-alpha-macOS-universal-AU.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - vst3
+    type: archive
+    size: 19364377
+    sha256: d9e91eb38fa8386bc494371f53426de0db022b0a8efe1a34d079cb15a401ed3a
+    url: https://github.com/GareBear99/SpaceMaid/releases/download/v1.0.1-alpha/SpaceMaid-v1.0.1-alpha-macOS-universal-VST3.zip
+  - systems:
+      - type: mac
+    architectures:
+      - arm64
+      - x64
+    contains:
+      - app
+    type: archive
+    size: 20237088
+    sha256: 8561200cacd03b6aa5e90a5ef33386cd84662da87b84572929e91d992660a6e0
+    url: https://github.com/GareBear99/SpaceMaid/releases/download/v1.0.1-alpha/SpaceMaid-v1.0.1-alpha-macOS-universal-Standalone.zip
