@@ -38,7 +38,7 @@
             "size": 13522931,
             "sha256": "a2c0ac1f0a7bb141e3233d29b3c926ccf1095cba5301ede5d40b1f66ca322140",
             "url": "https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-linux-x86_64.tar.gz",
-            "downloads": 27
+            "downloads": 42
           },
           {
             "systems": [
@@ -58,7 +58,7 @@
             "size": 21096350,
             "sha256": "dd2ddeb4228fb5a9a7f8b930da6359b9ff3e6508af4345e48dc32c36fcd41711",
             "url": "https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-macos-universal.zip",
-            "downloads": 19
+            "downloads": 28
           },
           {
             "systems": [
@@ -77,14 +77,14 @@
             "size": 11508561,
             "sha256": "7fcd5b996e6f66a332fec0c98a23c07c0a2cb86e72774af0b1be8fe4fcf47e99",
             "url": "https://github.com/OpenSauce/SauceEQ/releases/download/v0.8.0/SauceEQ-v0.8.0-windows-x86_64.zip",
-            "downloads": 25
+            "downloads": 35
           }
         ],
         "verified": true,
-        "downloads": 71
+        "downloads": 105
       }
     },
-    "downloads": 71
+    "downloads": 105
   },
   "opensauce/rustortion": {
     "slug": "opensauce/rustortion",
@@ -125,7 +125,7 @@
             "size": 24896406,
             "sha256": "c3c3c9d28297628361e05aa53e0e5fb6bbdfc10b1d09b6a7255b8895b3dfc9d7",
             "url": "https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-linux-aarch64.zip",
-            "downloads": 19
+            "downloads": 26
           },
           {
             "systems": [
@@ -144,7 +144,7 @@
             "size": 25752198,
             "sha256": "da18658543b670fa004fe36780346374e682aaac5757aff4fd2a5d19114fed3d",
             "url": "https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-linux-x86_64.zip",
-            "downloads": 39
+            "downloads": 50
           },
           {
             "systems": [
@@ -180,7 +180,7 @@
             "size": 11866096,
             "sha256": "378d8a423887614eda0d57a3ec1b2e28c4d927bb45e34c86404db033c8781419",
             "url": "https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/rustortion-standalone-x86_64-unknown-linux-gnu.tar.xz",
-            "downloads": 42
+            "downloads": 45
           },
           {
             "systems": [
@@ -199,13 +199,13 @@
             "size": 25097142,
             "sha256": "913bb2d12fa7df2e9ab49213792ac1e93ba24e660aeea766ec3ea8cbf5e9650a",
             "url": "https://github.com/OpenSauce/rustortion/releases/download/v0.3.1/Rustortion-windows-x86_64.zip",
-            "downloads": 41
+            "downloads": 49
           }
         ],
         "verified": true,
-        "downloads": 166
+        "downloads": 195
       }
     },
-    "downloads": 166
+    "downloads": 195
   }
 }

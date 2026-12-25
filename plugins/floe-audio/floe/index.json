@@ -34,7 +34,7 @@
           "sha256": "d2b85e2ab9bff1ff8259a82411a443a8750b35c4c5776f0547603d6645a303ab",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-CLAP-v2.0.9-Linux.tar.gz",
-          "downloads": 45
+          "downloads": 56
         },
         {
           "systems": [
@@ -56,7 +56,7 @@
           "sha256": "aa3feef2973bdb887cdf117e0c465a972e8d12c51dcd5108bfc433a78a0450e2",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Apple-Silicon.zip",
-          "downloads": 123
+          "downloads": 153
         },
         {
           "systems": [
@@ -78,7 +78,7 @@
           "sha256": "762387e3d3f63ded8ef2123290d9f66337975ee8d8839f70f01bca09ce0fe816",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-macOS-Intel.zip",
-          "downloads": 39
+          "downloads": 53
         },
         {
           "systems": [
@@ -98,7 +98,7 @@
           "sha256": "24d2cfede6697660296713bca213e6858c5163eba40d2238b36f68dfb5af24e9",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Installer-v2.0.9-Windows.zip",
-          "downloads": 345
+          "downloads": 426
         },
         {
           "systems": [
@@ -120,7 +120,7 @@
           "sha256": "ee490bbd4bb28bcdba748d7bb1a88640d9ef3b6a6bcebf714faba8933068c198",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-macOS-Apple-Silicon.zip",
-          "downloads": 28
+          "downloads": 34
         },
         {
           "systems": [
@@ -142,7 +142,7 @@
           "sha256": "c0ec9004927be15e485b807cd6f52f03733b697341a06c0dad287b5159de7d7d",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-macOS-Intel.zip",
-          "downloads": 21
+          "downloads": 22
         },
         {
           "systems": [
@@ -162,7 +162,7 @@
           "sha256": "72b6fa8d603c9f6abecb11fce8764a2edbe3e6a24a8a03dcedc29f1a91b27a35",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-Manual-Install-v2.0.9-Windows.zip",
-          "downloads": 79
+          "downloads": 90
         },
         {
           "systems": [
@@ -181,11 +181,11 @@
           "sha256": "426f754554a4d4e36a75f034eb56e1a7b5e6a783cf857e2b5fc6b825a48a6a7c",
           "attested": true,
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.9/Floe-VST3-v2.0.9-Linux.tar.gz",
-          "downloads": 36
+          "downloads": 51
         }
       ],
       "verified": true,
-      "downloads": 716
+      "downloads": 885
     },
     "2.0.5": {
       "name": "Floe",
@@ -257,7 +257,7 @@
           "size": 35456862,
           "sha256": "b4ed6c4e995495f2b2156236585a18af54b3d90cf49809b9b5ec3170f0b0f984",
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-macOS-Apple-Silicon.zip",
-          "downloads": 152
+          "downloads": 155
         },
         {
           "systems": [
@@ -339,7 +339,7 @@
           "size": 33842957,
           "sha256": "3f072432ccb5b312ebebd0bb03ff45a9626d7d84a0511952cecd212c94598cc5",
           "url": "https://github.com/floe-audio/Floe/releases/download/v2.0.5/Floe-Installer-v2.0.5-Windows.zip",
-          "downloads": 376
+          "downloads": 377
         },
         {
           "systems": [
@@ -362,7 +362,7 @@
         }
       ],
       "verified": true,
-      "downloads": 680
+      "downloads": 684
     },
     "2.0.1": {
       "name": "Floe",
@@ -542,5 +542,5 @@
       "downloads": 516
     }
   },
-  "downloads": 1912
+  "downloads": 2085
 }

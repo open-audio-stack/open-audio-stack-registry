@@ -44,7 +44,7 @@
           "size": 36047948,
           "sha256": "97800ade9fa893e831eee2a50d8c34aac447d8649c3432fe12108297b77f0173",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-aarch64.7z",
-          "downloads": 5
+          "downloads": 15
         },
         {
           "systems": [
@@ -65,7 +65,7 @@
           "size": 32341896,
           "sha256": "2abd0974c16bf7a1b6f6c4089b4cb2151d255cc75727fb73d7fabca66f8c97aa",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-arm32.7z",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "systems": [
@@ -86,7 +86,7 @@
           "size": 33166022,
           "sha256": "6501c5f7f51e36ebd63ed4585fe85cd42eb9f4360ced752c29c96f65a0a929d6",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-i586.7z",
-          "downloads": 8
+          "downloads": 13
         },
         {
           "systems": [
@@ -107,11 +107,11 @@
           "size": 39013963,
           "sha256": "ec42b59eae3fb5c8794c4fcc4ffbc3470e61cfa438f1988b71ace350ff1c0f1d",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.38/lsp-plugins-1.2.38-Linux-x86_64.7z",
-          "downloads": 121
+          "downloads": 468
         }
       ],
       "verified": true,
-      "downloads": 138
+      "downloads": 502
     },
     "1.2.37": {
       "name": "LSP Plugins",
@@ -155,7 +155,7 @@
           "size": 35810437,
           "sha256": "d0fc5c5600bee23eb088f99f899b7dd0bae6da43dc12e020df3ad56e3e0ed15a",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.37/lsp-plugins-1.2.37-Linux-aarch64.7z",
-          "downloads": 253
+          "downloads": 256
         },
         {
           "systems": [
@@ -197,7 +197,7 @@
           "size": 32932536,
           "sha256": "1ece3956df412e30f6773231de311bce97488ca178030c180ae630092882feab",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.37/lsp-plugins-1.2.37-Linux-i586.7z",
-          "downloads": 172
+          "downloads": 175
         },
         {
           "systems": [
@@ -218,11 +218,11 @@
           "size": 38726486,
           "sha256": "bbdfbfce4591ea07e7ac9dac0b1aca8ea7ccf9d850aafbf9ac0a347a1340ee55",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.37/lsp-plugins-1.2.37-Linux-x86_64.7z",
-          "downloads": 4229
+          "downloads": 4273
         }
       ],
       "verified": true,
-      "downloads": 4703
+      "downloads": 4753
     },
     "1.2.35": {
       "name": "LSP Plugins",
@@ -329,11 +329,11 @@
           "size": 38793460,
           "sha256": "4ef3b2f63b29a522fdaf3a18f879c1c85c82f0bdd1e0b3c849a5f3c4b08d2550",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.35/lsp-plugins-1.2.35-Linux-x86_64.7z",
-          "downloads": 5454
+          "downloads": 5467
         }
       ],
       "verified": true,
-      "downloads": 5982
+      "downloads": 5995
     },
     "1.2.34": {
       "name": "LSP Plugins",
@@ -551,11 +551,11 @@
           "size": 38262669,
           "sha256": "61dbde3642f320728f0ca4128a6798f1e93bff9c9217791115f6970337132730",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.33/lsp-plugins-1.2.33-Linux-x86_64.7z",
-          "downloads": 4167
+          "downloads": 4168
         }
       ],
       "verified": true,
-      "downloads": 4544
+      "downloads": 4545
     },
     "1.2.31": {
       "name": "LSP Plugins",
@@ -662,11 +662,11 @@
           "size": 38247736,
           "sha256": "06fdfadf83d0c8d60c2d32173ce6a6584706bd1ff79274ccd5154d002d00d087",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.31/lsp-plugins-1.2.31-Linux-x86_64.7z",
-          "downloads": 87
+          "downloads": 88
         }
       ],
       "verified": true,
-      "downloads": 149
+      "downloads": 150
     },
     "1.2.29": {
       "name": "LSP Plugins",
@@ -773,11 +773,11 @@
           "size": 37205657,
           "sha256": "8467dbe83b1a12f0abccf3c197c208f07cc609d11023f2c38d855dafb799034a",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.29/lsp-plugins-1.2.29-Linux-x86_64.7z",
-          "downloads": 5529
+          "downloads": 5545
         }
       ],
       "verified": true,
-      "downloads": 6023
+      "downloads": 6039
     },
     "1.2.27": {
       "name": "LSP Plugins",
@@ -884,11 +884,11 @@
           "size": 37161173,
           "sha256": "8009e011dc7215136cd367f196417fc1b0e238f49792987af5444e8dc9ff2c79",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.27/lsp-plugins-1.2.27-Linux-x86_64.7z",
-          "downloads": 1410
+          "downloads": 1412
         }
       ],
       "verified": true,
-      "downloads": 1506
+      "downloads": 1508
     },
     "1.2.26": {
       "name": "LSP Plugins",
@@ -1328,12 +1328,12 @@
           "size": 9701176,
           "sha256": "bd99fd7d429e808f7090af8b054c401ea599178b9be738981ae6a93c96c2e824",
           "url": "https://github.com/lsp-plugins/lsp-plugins/releases/download/1.2.23/lsp-plugins-1.2.23-Linux-x86_64.7z",
-          "downloads": 3080
+          "downloads": 3082
         }
       ],
       "verified": true,
-      "downloads": 3445
+      "downloads": 3447
     }
   },
-  "downloads": 37562
+  "downloads": 38011
 }

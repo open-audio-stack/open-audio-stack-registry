@@ -35,7 +35,7 @@
             "size": 2569768,
             "sha256": "11ae8443b1a3606d59beb5ea3ca1e27a2a7aee444fe85af55b4b49291810efaf",
             "url": "https://github.com/mikeoliphant/Stompbox/releases/download/v0.2.2/StompboxVST3Plugin.zip",
-            "downloads": 224
+            "downloads": 231
           },
           {
             "systems": [
@@ -53,7 +53,7 @@
             "size": 930433,
             "sha256": "af4c45859eecea7fe58c48ba3ffb310bb4e0ffe81d6437db893000c7c3db76bd",
             "url": "https://github.com/mikeoliphant/Stompbox/releases/download/v0.2.2/stompbox-jack-rpi4.tgz",
-            "downloads": 33
+            "downloads": 34
           },
           {
             "systems": [
@@ -71,14 +71,14 @@
             "size": 930668,
             "sha256": "342551d57b261d4e57f0c4c8d5ff6e52dcf6ce19661cd008978a2101432e1ffc",
             "url": "https://github.com/mikeoliphant/Stompbox/releases/download/v0.2.2/stompbox-jack-rpi5.tgz",
-            "downloads": 33
+            "downloads": 34
           }
         ],
         "verified": true,
-        "downloads": 290
+        "downloads": 299
       }
     },
-    "downloads": 290
+    "downloads": 299
   },
   "mikeoliphant/neural-amp-modeler-lv2": {
     "slug": "mikeoliphant/neural-amp-modeler-lv2",
@@ -116,7 +116,7 @@
             "size": 2222822,
             "sha256": "b866d44f535b770f423f99d1083c03ddbafb07e63ed639d11e7f10c7dffb2f5e",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_linux_x64.tgz",
-            "downloads": 1884
+            "downloads": 1885
           },
           {
             "systems": [
@@ -134,7 +134,7 @@
             "size": 2285703,
             "sha256": "a9c5fbbd79624ef28d543c7aec5c511c32c6abc974524c0efb0e84c3811162ee",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_linux_x64v3.tgz",
-            "downloads": 1392
+            "downloads": 1393
           },
           {
             "systems": [
@@ -152,7 +152,7 @@
             "size": 4657435,
             "sha256": "f2ea68668621fbe2d12a710f4117d586224321ffdaa718735589fdbbc5f7a06a",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_rpi4.tgz",
-            "downloads": 102
+            "downloads": 104
           },
           {
             "systems": [
@@ -170,7 +170,7 @@
             "size": 4656022,
             "sha256": "80d1a711d573afb7323cbf2ea1a79e39386e58ba449d076c5d89e10b50de3212",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_rpi5.tgz",
-            "downloads": 126
+            "downloads": 127
           },
           {
             "systems": [
@@ -188,7 +188,7 @@
             "size": 1314539,
             "sha256": "d64aec201ae0285e0adb9f1ac22e720d62a15c9947b9506e61dd7c6f8e9ad0ef",
             "url": "https://github.com/mikeoliphant/neural-amp-modeler-lv2/releases/download/v0.2.3/neural_amp_modeler_lv2_win_x64.zip",
-            "downloads": 244
+            "downloads": 245
           },
           {
             "systems": [
@@ -210,7 +210,7 @@
           }
         ],
         "verified": true,
-        "downloads": 3956
+        "downloads": 3962
       },
       "0.2.2": {
         "name": "Neural Amp Modeler LV2",
@@ -341,6 +341,6 @@
         "downloads": 790
       }
     },
-    "downloads": 4746
+    "downloads": 4752
   }
 }

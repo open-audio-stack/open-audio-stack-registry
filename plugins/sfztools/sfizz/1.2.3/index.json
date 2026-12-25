@@ -1,15 +1,17 @@
 {
-  "name": "Sfizz UI",
+  "name": "Sfizz",
   "author": "SFZ Tools",
-  "description": "AU, LV2 and VST3 sample-player plugins for the sfizz SFZ engine. Packaged from the sfizz-ui repo, the successor to the now-archived sfizz repo's release binaries.",
+  "description": "SFZ sample-player plugin built on the sfizz SFZ parser and synth engine, providing AU, LV2 and VST3 plugins.",
   "license": "bsd-2-clause",
   "type": "sampler",
   "tags": [
-    "Sfz",
-    "Sampler"
+    "Instrument",
+    "Sampler",
+    "Sfz"
   ],
   "url": "https://github.com/sfztools/sfizz-ui",
-  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/sfztools/sfizz-ui/sfizz-ui.jpg",
+  "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/sfztools/sfizz/sfizz.flac",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/sfztools/sfizz/sfizz.jpg",
   "date": "2024-01-15T09:56:58Z",
   "changes": "Updated the engine to 1.2.3. Removed the sfizz engine version in the option panel.",
   "files": [
@@ -32,7 +34,7 @@
       "size": 11872790,
       "sha256": "62c76af58bfec05ca6ef199befca7c2508e15a5e63bca076198d94f085c14da7",
       "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-macos.pkg",
-      "downloads": 4939
+      "downloads": 5125
     },
     {
       "systems": [
@@ -51,7 +53,7 @@
       "size": 3453123,
       "sha256": "2589dfd93452bcd7ba296bad508c40e8b926ad6d2dd622d024e1c5dd01dd289b",
       "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win32.exe",
-      "downloads": 837
+      "downloads": 849
     },
     {
       "systems": [
@@ -70,9 +72,9 @@
       "size": 3626650,
       "sha256": "56f57dfe443018e947b82b8e2bf4c9d824a9c961ff2b8eb6c5e929030b71b937",
       "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe",
-      "downloads": 16202
+      "downloads": 16812
     }
   ],
   "verified": true,
-  "downloads": 21978
+  "downloads": 22786
 }
