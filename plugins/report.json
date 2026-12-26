@@ -5467,6 +5467,24 @@
       ]
     }
   },
+  "garebear99/spacemaid": {
+    "1.0.1-alpha": {
+      "recs": [
+        {
+          "field": "url",
+          "rec": "requires mounting step, consider .pkg instead"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Linux"
+        },
+        {
+          "field": "systems",
+          "rec": "should support Windows"
+        }
+      ]
+    }
+  },
   "garebear99/freeeq8": {
     "2.3.0": {
       "recs": [
