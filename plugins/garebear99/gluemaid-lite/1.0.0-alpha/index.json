@@ -1,0 +1,170 @@
+{
+  "name": "GlueMaid Lite",
+  "author": "GareBear99",
+  "description": "Free, open-source (MIT), zero-latency macro bus glue compressor for macOS, Windows and Linux, with Smart Glue pattern adaptation, CRUSH parallel compression and an exact Range cap. 1.0.0 Alpha pre-release.",
+  "license": "mit",
+  "type": "effect",
+  "tags": [
+    "Compressor",
+    "Dynamics"
+  ],
+  "url": "https://github.com/GareBear99/GlueMaid",
+  "audio": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/garebear99/gluemaid-lite/gluemaid-lite.flac",
+  "image": "https://open-audio-stack.github.io/open-audio-stack-registry/plugins/garebear99/gluemaid-lite/gluemaid-lite.jpg",
+  "date": "2026-12-23T00:00:00.000Z",
+  "changes": "GlueMaid Lite 1.0.0 Alpha pre-release for macOS, Windows and Linux (VST3/AU/Standalone). macOS ad-hoc signed and not notarized; Windows and Linux unsigned.",
+  "files": [
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3",
+        "component",
+        "app"
+      ],
+      "type": "installer",
+      "size": 23786378,
+      "sha256": "69cf07183724b5ba2eb03cc22e086e7f0ce4d32b5c937aac0d0199e5086df0b3",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-macOS-universal.dmg",
+      "downloads": 33
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "component"
+      ],
+      "type": "archive",
+      "size": 7815763,
+      "sha256": "74268827daf62f14c65eacc9c74c859c661509927428e73f1180cd15d116ac01",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-AU-macOS-universal.zip",
+      "downloads": 33
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 7998245,
+      "sha256": "bb2befce201c3e86dc6e90fdb5abebc8f1da7f94671832b845273cb164467baf",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-VST3-macOS-universal.zip",
+      "downloads": 34
+    },
+    {
+      "systems": [
+        {
+          "type": "mac"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "contains": [
+        "app"
+      ],
+      "type": "archive",
+      "size": 7978140,
+      "sha256": "bbeb917a44fcdf793b80d9bb78540c93902aab4c103125eae1bcfd1c2475280c",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-Standalone-macOS-universal.zip",
+      "downloads": 7
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 2141136,
+      "sha256": "a4b00c377a8e7a941a689a388cee0de94184d1008838c45dab86b69a06956d32",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-VST3-Windows-x86_64.zip",
+      "downloads": 10
+    },
+    {
+      "systems": [
+        {
+          "type": "win"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "exe"
+      ],
+      "type": "archive",
+      "size": 2377557,
+      "sha256": "e7bf853ecefec37c8fe8d15d4806a5c86c8c576098d700b43f08486199e88a66",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-Standalone-Windows-x86_64.zip",
+      "downloads": 6
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "vst3"
+      ],
+      "type": "archive",
+      "size": 5198757,
+      "sha256": "5acd12a5495b9cd9c49c4f4ac5453529b334f4307a078de397f4e50a7d41bcf6",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-VST3-Linux-x86_64.zip",
+      "downloads": 7
+    },
+    {
+      "systems": [
+        {
+          "type": "linux"
+        }
+      ],
+      "architectures": [
+        "x64"
+      ],
+      "contains": [
+        "elf"
+      ],
+      "type": "archive",
+      "size": 5164767,
+      "sha256": "84f0e2be5c1268ac0bed9d8c03be9ee7f5aaf8e5f430a296c7ef00bfd193d5e0",
+      "url": "https://github.com/GareBear99/GlueMaid/releases/download/v1.0.0-alpha/GlueMaid-v1.0.0-alpha-Standalone-Linux-x86_64.zip",
+      "downloads": 6
+    }
+  ],
+  "verified": true,
+  "downloads": 136
+}
